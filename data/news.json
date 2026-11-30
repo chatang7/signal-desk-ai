@@ -1,6 +1,6 @@
 {
   "schema": "signal-desk-public-feed-v1",
-  "generatedAt": "2026-11-30T08:38:52.843853+00:00",
+  "generatedAt": "2026-11-30T09:04:07.903424+00:00",
   "successfulSources": 22,
   "failedSources": 0,
   "sources": [
@@ -174,11 +174,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-9682dca84fe6825f3caa06",
@@ -206,11 +207,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-845a7222849ded8663f695",
@@ -238,11 +240,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-5f23eda1259d3297797f51",
@@ -270,11 +273,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-3cfd2168b6205819dcead4",
@@ -302,7 +306,40 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
+      "sourceType": "secondary",
+      "relatedSources": [
+        "AI타임스 (보도)"
+      ],
+      "duplicateCount": 1
+    },
+    {
+      "id": "feed-29a865fa0f6499b9e40cb3",
+      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=217947",
+      "title": "리퀴드 AI, 11일 만에 의사결정 모델 업데이트…가격 유지·성능 개선",
+      "topic": "미정",
+      "region": "한국",
+      "date": "2026-11-30",
+      "summary": "리퀴드 AI가 고객 문의 분류와 문서 정보 추출 등 반복적인 판단 업무에 특화한 ‘d1.3 울트라(d1.3-ultra)’를 출시했다. 아티피셜 애널리시스(AA)의 의사결정 모델 평가에서 1위에 올랐으며, 해당 평가 작업 기준 100만건당 평균 비용은 약 133달러(약 18만 원)로 집계됐다.리퀴드 AI는 27일(현지시간) X를 통해 기존 ‘d1.2 울트라’에서 판단 능력과 입력 처리 범위를 개선한 새 모델을 공개했다고 밝혔다.회사는 지난달 15일 ‘d1 울트라’와 이달 16일 ‘d1.2 울트라’를 공개할 때도 AA 의사결정 평가에서",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://www.aitimes.com/news/articleView.html?idxno=217947"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 2,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "AI타임스 (보도)",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
@@ -796,7 +833,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -861,10 +898,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-78f1467f19881217a2fc29",
@@ -892,10 +930,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-75e8e7e513b4762856f1ea",
@@ -923,10 +962,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-6008ac1a00dfe3a20f090b",
@@ -987,10 +1027,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-2ccce2e613d58788b400a7",
@@ -1051,10 +1092,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-f2ca082c6201f21fd77e84",
@@ -1115,10 +1157,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-d9e3e9aa619f2653d9f32a",
@@ -1210,7 +1253,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -1274,11 +1317,42 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
       "duplicateCount": 1
+    },
+    {
+      "id": "feed-7fff6ee1e0346b582a3a85",
+      "externalId": "arxiv:2611.35786",
+      "title": "GUI-JEV: Grounded Action Selection for Fast GUI Automation",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-11-26",
+      "summary": "Everyday type-free workflows, such as organizing files and adjusting settings, require interface understanding, progress tracking, and constraint-aware decisions. Strong GUI agents often rely on explicit reasoning for these decisions, adding decoding latency at each interaction. Yet type-free GUI execution uses fixed operation types and structured parameters. GUI-JEV turns this structured interface into single-pass grounded control, predicting executable action blocks without generating explicit",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2611.35786"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "나중에 검토",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
+      ]
     },
     {
       "id": "feed-7d899f03a45564d14c46ac",
@@ -1339,7 +1413,39 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
+      ],
+      "duplicateCount": 1
+    },
+    {
+      "id": "feed-7132f915c6f439a1c0818d",
+      "externalId": "arxiv:2611.36099",
+      "title": "Reconsolidatable Streaming 3D Reconstruction",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-11-26",
+      "summary": "In this work, we enhance LingBot-Map with a reconsolidation mechanism, yielding LingBot-Map 2.0. Underlying this design is the observation that popular streaming reconstruction systems process each frame in a single pass, which often causes errors to accumulate over time. Instead, we adopt a hierarchical strategy in which the lower layers inherit the streaming capability of LingBot-Map, while the upper layers can switch between a streaming mode and a reconsolidation mode. The two modes share ide",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2611.36099"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "나중에 검토",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
       ]
@@ -1403,7 +1509,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Ollama",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "GitHub · Ollama"
       ],
@@ -1435,10 +1541,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-5e4b1a31da10ad22bf9650",
@@ -1472,6 +1579,37 @@
         "AI타임스 (보도)"
       ],
       "duplicateCount": 1
+    },
+    {
+      "id": "feed-5a2620e775269d5903fa5c",
+      "externalId": "arxiv:2611.36480",
+      "title": "Ternix: Learning and Deploying Ternary Language Models with Shared Scaling",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-11-26",
+      "summary": "Demand for running large language models (LLMs) on edge devices has continued to grow recently. CPU-centric deployment extends on-device intelligence to hardware without dedicated GPUs, as CPUs are the most ubiquitous processors across these systems. We present Ternix-9B, which jointly learns ternary connections and shared group and source scales across all text parameters through online distillation from Qwen3.5-9B. To improve CPU inference efficiency, we combine compact weight encoding, table-",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2611.36480"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "나중에 검토",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
+      ]
     },
     {
       "id": "feed-5337ce2e9a27dbfb8cf021",
@@ -1530,7 +1668,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -1562,10 +1700,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-1372b050720572ed8ee37f",
@@ -1786,7 +1925,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Claude Code",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "GitHub · Claude Code"
       ],
@@ -1818,7 +1957,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -2042,7 +2181,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "네이버 D2",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "네이버 D2"
       ],
@@ -2297,7 +2436,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -2329,7 +2468,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -2424,7 +2563,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google Research",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "Google Research"
       ],
@@ -2647,7 +2786,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "네이버 D2",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "네이버 D2"
       ],
@@ -2710,7 +2849,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "네이버 D2",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "네이버 D2"
       ],
@@ -2742,7 +2881,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -2806,7 +2945,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Ollama",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "GitHub · Ollama"
       ],
@@ -2999,7 +3138,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "NVIDIA 개발자",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "NVIDIA 개발자"
       ],
@@ -3063,7 +3202,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Transformers",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "GitHub · Transformers"
       ],
@@ -3095,7 +3234,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -3127,7 +3266,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -3159,7 +3298,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -3191,7 +3330,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Codex",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "GitHub · Codex"
       ],
@@ -3287,7 +3426,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -3351,7 +3490,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -3415,7 +3554,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -3447,7 +3586,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Gemini CLI",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "GitHub · Gemini CLI"
       ],
@@ -3543,7 +3682,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google DeepMind",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "Google DeepMind"
       ],
@@ -3801,7 +3940,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Gemini CLI",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "GitHub · Gemini CLI"
       ],
@@ -3833,7 +3972,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "NVIDIA 개발자",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "NVIDIA 개발자"
       ],
@@ -4086,7 +4225,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Claude Code",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "GitHub · Claude Code"
       ],
@@ -4376,7 +4515,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -4505,7 +4644,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "NVIDIA 개발자",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "NVIDIA 개발자"
       ],
@@ -4537,7 +4676,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google Research",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "Google Research"
       ],
@@ -4569,7 +4708,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google DeepMind",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "Google DeepMind"
       ],
@@ -4698,7 +4837,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -4986,7 +5125,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "네이버 D2",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "네이버 D2"
       ],
@@ -5018,7 +5157,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "네이버 D2",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "네이버 D2"
       ],
@@ -5114,7 +5253,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -5146,7 +5285,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -5178,7 +5317,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "네이버 D2",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "네이버 D2"
       ],
@@ -5210,7 +5349,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-11-30T08:38:52.843853+00:00",
+      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -16016,132 +16155,6 @@
       "sourceCheckedAt": "2026-11-15T07:15:19.044199+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-4cffd33f5f657c39d9989a",
-      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=217264",
-      "title": "구글, AI 검색에 광고 수익성 악화…기업 인수까지 검토",
-      "topic": "AI 기업",
-      "region": "한국",
-      "date": "2026-11-11",
-      "summary": "구글이 AI 검색 이용 증가로 핵심 수익원인 검색 광고의 성장세가 둔화하자 대응책 마련에 나섰다. 일부 광고주가 실제로 광고비를 다른 플랫폼으로 옮기기 시작한 가운데, 구글 내부에서는 AI 광고 제작 기업 인수까지 검토하고 있는 것으로 알려졌다.디 인포메이션은 10일(현지시간) 광고주와 광고대행사, 업계 관계자들을 인용해 구글이 AI 검색의 낮은 광고 수익성과 광고주 이탈에 대응하기 위해 새로운 수익화 방식을 모색하고 있다고 보도했다.구글은 지난달 3분기 실적 발표에서 검색 광고 매출 증가율이 전년 동기 대비 12%로 둔화했다고 밝",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://www.aitimes.com/news/articleView.html?idxno=217264"
-      ],
-      "importance": 3,
-      "reliability": 2,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-11-11T07:11:42.754845+00:00",
-      "sourceType": "secondary",
-      "relatedSources": [
-        "AI타임스 (보도)"
-      ]
-    },
-    {
-      "id": "feed-4b30bf9e8a4d0303bec665",
-      "externalId": "https://developer.nvidia.com/blog/validating-gpu-platforms-with-runtime-ai-inventory-via-the-nvidia-dsx-ai-factory",
-      "title": "Validating GPU Platforms with Runtime AI Inventory via the NVIDIA DSX AI Factory",
-      "topic": "반도체",
-      "region": "해외",
-      "date": "2026-11-11",
-      "summary": "As teams deploy and scale AI workloads using NVIDIA Dynamo, Kubeflow, or Slurm, tracking what actually runs requires visibility beyond the platform...",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://developer.nvidia.com/blog/validating-gpu-platforms-with-runtime-ai-inventory-via-the-nvidia-dsx-ai-factory"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 4,
-      "pricing": "미정",
-      "status": "나중에 검토",
-      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "NVIDIA 개발자",
-      "sourceCheckedAt": "2026-11-18T07:58:48.166819+00:00",
-      "relatedSources": [
-        "NVIDIA 개발자"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-48342637fca56747f395ed",
-      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=217297",
-      "title": "'제미나이'가 기억하는 내 정보 한눈에 보여준다…수정·삭제도 가능",
-      "topic": "미정",
-      "region": "한국",
-      "date": "2026-11-11",
-      "summary": "구글이 '제미나이'가 이용자에 대해 기억하는 정보를 한눈에 보여주는 '메모리 요약(Memory summary)' 기능을 도입했다. 이용자는 AI가 파악한 자신의 직업과 관심사, 생활 습관 등을 직접 확인하고 잘못된 내용을 수정하거나 삭제할 수 있다. '챗GPT'와 '클로드'에 이어 구글도 개인화 AI의 기억을 이용자가 직접 관리하도록 하는 기능을 강화한 것이다.나인투파이브구글은 9일(현지시간) 구글이 제미나이에 '메모리 요약(Memory summary)' 기능을 제공하기 시작했다고 보도했다. 웹 버전의 설정에서 '개인 인텔리전스(P",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://www.aitimes.com/news/articleView.html?idxno=217297"
-      ],
-      "importance": 3,
-      "reliability": 2,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-11-11T19:53:04.036329+00:00",
-      "sourceType": "secondary",
-      "relatedSources": [
-        "AI타임스 (보도)"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-403902bb9a7078030fe851",
-      "externalId": "github:openai/codex:442267349",
-      "title": "Codex · 0.167.2",
-      "topic": "코딩 도구",
-      "region": "해외",
-      "date": "2026-11-11",
-      "summary": "## New Features - Codex now sends tool updates incrementally by default on Google Cloud Vertex AI. To opt out, set `incremental_tools_legacy_gcp = false` under `[features]` in `config.toml`. ([#60617](https://github.com/openai/codex/pull/60617), [#60848](https://github.com/openai/codex/pull/60848)) ## Changelog Full Changelog: https://github.com/openai/codex/compare/rust-v0.167.1...rust-v0.167.2",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://github.com/openai/codex/releases/tag/rust-v0.167.2"
-      ],
-      "importance": 3,
-      "reliability": 4,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "GitHub · Codex",
-      "sourceCheckedAt": "2026-11-12T20:28:33.262973+00:00",
-      "relatedSources": [
-        "GitHub · Codex"
       ],
       "duplicateCount": 1
     }
