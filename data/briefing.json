@@ -1,18 +1,51 @@
 {
   "schema": "signal-desk-briefing-v1",
-  "generatedAt": "2026-11-29T07:59:19.195290+00:00",
-  "newsGeneratedAt": "2026-11-29T07:58:55.644106+00:00",
+  "generatedAt": "2026-11-30T08:39:16.040805+00:00",
+  "newsGeneratedAt": "2026-11-30T08:38:52.843853+00:00",
   "headline": "AI 변화 브리핑 · 최근 7일",
   "coverage": "최근 7일 중 중요 후보, 뉴스 수집 대상 범위 내에서만 작성",
   "mode": "ai-assisted",
-  "aiAnalyzed": 8,
-  "aiCalls": 0,
-  "aiErrors": 0,
-  "aiFailureCode": null,
-  "cacheHits": 8,
+  "aiAnalyzed": 7,
+  "aiCalls": 3,
+  "aiErrors": 1,
+  "aiFailureCode": "TimeoutError",
+  "cacheHits": 5,
   "modelConfigured": true,
   "storyCount": 8,
   "items": [
+    {
+      "id": "feed-845a7222849ded8663f695",
+      "title": "엔비디아 GPU 배분 기준은...고객 구성·자금력·데이터센터 구축 능력",
+      "date": "2026-11-30",
+      "topic": "반도체",
+      "region": "한국",
+      "sourceLabel": "AI타임스 (보도)",
+      "sourceType": "secondary",
+      "urls": [
+        "https://www.aitimes.com/news/articleView.html?idxno=217945"
+      ],
+      "score": 62,
+      "majorLaunch": false,
+      "imageUrl": "",
+      "imageSource": "",
+      "summary": "엔비디아의 AI 클라우드 기업 대상 GPU 배분에는 최종 고객 구성과 자금 조달 능력, 데이터센터 구축 역량은 물론 개인적인 인맥까지 영향을 미치는 것으로 알려졌다. 젠슨 황 CEO의 사임과 복귀, 중국의 AI 칩 우회 확보 의혹을 계기로 엔비디아의 GPU 배분 방식이 새삼 주목받고 있다.디 인포메이션은 29일(현지시간) 황 CEO가 평소 클라우드 기업에 대한 GPU 배분을 면밀하게 관리해 왔다며, 구체적인 물량 배정 기준을 소개했다.특히 내년 AI 칩 공급 과",
+      "difference": "기존 기술 대비 구체적인 차이는 수집된 원문에서 미확인",
+      "why": "확인해야 하는 이유: 실제 효용은 구매 가능성·전력·소프트웨어 생태계에 따라 달라짐",
+      "usage": "실무 검증: 실측 성능·전력·가격·소프트웨어 지원 확인",
+      "cost": "가격·무료 여부 미확인",
+      "performance": "비교 가능한 성능 수치 미확인",
+      "strengths": "검증 전: 공식 소개에 실린 장점과 실제 효용을 구분해야 함",
+      "limitations": "독립 검증·실측 비교·사용 조건은 수집 요약만으로 확정할 수 없음",
+      "mode": "evidence-only",
+      "model": null,
+      "evidence": [
+        "엔비디아의 AI 클라우드 기업 대상 GPU 배분에는 최종 고객 구성과 자금 조달 능력, 데이터센터 구축 역량은 물론 개인적인 인맥까지 영향을 미치는 것으로 알려졌다. 젠슨 황 CEO의 사임과 복귀, 중국의 AI 칩 우회 확보 의혹을 계기로 엔비디아의 "
+      ],
+      "status": "자동 근거 정리 · 심층 추론 미실행",
+      "confidence": "미검증",
+      "imageCheckedAt": "2026-11-30T08:39:16.040805+00:00",
+      "fingerprint": "7765c93ecb089566ac4ca0a8"
+    },
     {
       "id": "feed-a734da9d3a1d876054f86e",
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
@@ -24,7 +57,7 @@
       "urls": [
         "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
       ],
-      "score": 66,
+      "score": 61,
       "majorLaunch": false,
       "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/67289c93ff90038d9a6e5675/tbIvyMSISXCm64WYP3atl.png",
       "imageSource": "공식 원문 대표 이미지",
@@ -61,7 +94,7 @@
       "urls": [
         "https://d2.naver.com/helloworld/6934862"
       ],
-      "score": 63,
+      "score": 58,
       "majorLaunch": false,
       "imageUrl": "",
       "imageSource": "",
@@ -84,7 +117,7 @@
       "voiceMood": "curious",
       "voiceHook": "운영 이슈가 닫히면 그대로 잊히는 게 아까웠는데, 이걸 지식 그래프로 엮어서 AI가 답변하게 만들었다니 꽤 흥미로운 시도네.",
       "voiceTake": "단순히 LLM에 질문을 던지는 걸 넘어, 운영 데이터를 그래프로 구조화해 검색 정확도를 높이려는 접근은 실무적으로 아주 영리해. 다만, 추출된 정보의 정확성을 어떻게 지속적으로 검증하고 데이터의 노후화를 관리할지가 이 에이전트의 성패를 가를 핵심이겠지.",
-      "imageCheckedAt": "2026-11-29T07:59:19.195290+00:00",
+      "imageCheckedAt": "2026-11-30T08:39:16.040805+00:00",
       "fingerprint": "eb74d58bb46fbac54a7af388"
     },
     {
@@ -98,7 +131,7 @@
       "urls": [
         "https://d2.naver.com/helloworld/4331341"
       ],
-      "score": 63,
+      "score": 58,
       "majorLaunch": false,
       "imageUrl": "",
       "imageSource": "",
@@ -121,82 +154,82 @@
       "voiceMood": "curious",
       "voiceHook": "네이버에서 멀티모달 모델 평가를 한데 묶는 프레임워크를 내놨다는데, 이게 정말 파편화된 평가 환경을 정리할 수 있을지 궁금해지네.",
       "voiceTake": "평가 툴마다 점수가 널뛰는 건 고질적인 문제였지. 단순히 툴을 통합하는 걸 넘어, 서로 다른 프레임워크 사이의 메트릭 불일치를 얼마나 정교하게 보정할 수 있을지가 이 프로젝트의 진짜 성패를 가를 거야.",
-      "imageCheckedAt": "2026-11-29T07:59:19.195290+00:00",
+      "imageCheckedAt": "2026-11-30T08:39:16.040805+00:00",
       "fingerprint": "ebf6b16ce95a08e06ed1f92e"
     },
     {
-      "id": "feed-70bbc7b3ecb12c17b8d622",
-      "title": "프리즘ML, 5.9GB AI 모델 '본사이 2.5' 출시...코딩·에이전트 성능 대폭 향상",
-      "date": "2026-11-28",
-      "topic": "에이전트",
+      "id": "feed-c70a79a261c3744f64cf75",
+      "title": "보이스루, 크리에이터 채널 운영 대신하는 'AI 매니저' 출시",
+      "date": "2026-11-30",
+      "topic": "미정",
       "region": "한국",
       "sourceLabel": "AI타임스 (보도)",
       "sourceType": "secondary",
       "urls": [
-        "https://www.aitimes.com/news/articleView.html?idxno=217893"
+        "https://www.aitimes.com/news/articleView.html?idxno=217941"
       ],
-      "score": 62,
+      "score": 57,
       "majorLaunch": false,
       "imageUrl": "",
       "imageSource": "",
-      "summary": "프리즘ML이 270억 개 매개변수를 5.9GB로 압축한 오픈웨이트 모델 '터너리 본사이 2.5 27B'를 공개했습니다.",
-      "difference": "본사이 2 27B 대비 도구 호출 및 에이전트 코딩 성능이 향상되었습니다.",
-      "why": "개인용 기기에서 AI 에이전트 실행 가능성을 높이기 위해 압축 기술을 적용했습니다.",
-      "usage": "실제 로컬 환경에서 에이전트 작업 수행 시 추론 속도와 정확도를 벤치마크하여 실질적인 자원 효율성을 검증해보세요.",
+      "summary": "보이스루가 기존 영상 멀티포스팅 서비스 '포스트림'을 확장하여 채널 운영 전반을 자동화하는 '포스트림 AI 에이전트'를 출시함.",
+      "difference": "미확인",
+      "why": "크리에이터의 반복적인 채널 운영 업무를 자동화하고 데이터 기반의 콘텐츠 기획을 지원하기 위함.",
+      "usage": "영상 게시, 댓글 관리, 숏폼 제작, 성과 분석 및 차기 콘텐츠 제안 자동화.",
       "cost": "미확인",
-      "performance": "도구 호출 성능은 원본의 99%, 에이전트 코딩 성능은 90% 수준을 구현했습니다.",
-      "strengths": "기존과 동일한 용량을 유지하면서도 특정 작업에서의 성능 향상을 달성했습니다.",
-      "limitations": "원본 모델 대비 100% 성능을 유지하지 못하며, 전체적인 범용 성능에 대한 정보는 부족합니다.",
+      "performance": "미확인",
+      "strengths": "영상 분석 결과와 성과 지표를 결합한 콘텐츠 제안 기능 및 크리에이터의 최종 의사결정권 보장.",
+      "limitations": "원문에 근거 없음",
       "mode": "ai-assisted",
       "model": "gemini-3.1-flash-lite",
       "evidence": [
-        "270억개 매개변수 규모의 AI 모델을 5.9GB로 압축한 오픈웨이트 모델을 출시했다",
-        "원본 모델의 99%에 달하는 도구 호출 성능과 90% 수준의 에이전트 코딩 성능을 구현"
+        "보이스루(대표 이상헌)는 크리에이터의 채널 운영 업무를 대신 수행하는 AI 매니저 서비스 '포스트림 AI 에이전트'를 출시했다고 30일 밝혔다.",
+        "영상 분석 결과와 조회수·좋아요·댓글 등 성과 지표를 결합해 반응이 좋았던 주제와 형식을 다음 콘텐츠 제안에 반영하며"
       ],
       "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
       "confidence": "검토 필요",
-      "imageCheckedAt": "2026-11-29T07:59:19.195290+00:00",
-      "fingerprint": "4fd4e6cae6bde97d7dc87ccd",
       "voiceMood": "curious",
-      "voiceHook": "프리즘ML이 270억 개 매개변수를 고작 5.9GB로 줄였다는데, 이게 정말 실사용 환경에서도 그만한 성능이 나올지 궁금하지 않아?",
-      "voiceTake": "단순히 용량을 줄이는 걸 넘어 에이전트 성능까지 챙겼다고 주장하는데, 실제 복잡한 코딩 작업에서 원본 대비 성능 저하가 얼마나 체감될지가 관건이겠네. 로컬 환경에서의 실질적인 추론 속도와 정확도를 직접 테스트해보는 게 좋겠어."
+      "voiceHook": "보이스루에서 채널 운영까지 대신해준다는 AI 에이전트를 내놨다는데, 과연 크리에이터의 손길을 얼마나 덜어줄 수 있을지 궁금해지네.",
+      "voiceTake": "단순 게시나 댓글 응대를 넘어 데이터 기반의 콘텐츠 기획까지 제안한다니 꽤 야심 찬 시도야. 다만 AI가 제안하는 형식이 크리에이터 고유의 색깔을 제대로 유지할 수 있을지가 성패를 가를 핵심이겠지.",
+      "imageCheckedAt": "2026-11-30T08:39:16.040805+00:00",
+      "fingerprint": "000989c231a5cf0aa5703edb"
     },
     {
-      "id": "feed-6cc107d3161c5998c6e66b",
-      "title": "바이트댄스, AI 에이전트 강화학습 도구 '라미나' 공개...GPU 사용 시간 64% 절감",
-      "date": "2026-11-28",
-      "topic": "반도체",
-      "region": "한국",
-      "sourceLabel": "AI타임스 (보도)",
-      "sourceType": "secondary",
+      "id": "feed-819f2bb8e324e5e7f3ab17",
+      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+      "date": "2026-11-26",
+      "topic": "에이전트",
+      "region": "해외",
+      "sourceLabel": "Hugging Face 블로그",
+      "sourceType": "primary",
       "urls": [
-        "https://www.aitimes.com/news/articleView.html?idxno=217894"
+        "https://huggingface.co/blog/training-swarms"
       ],
-      "score": 62,
+      "score": 56,
       "majorLaunch": false,
-      "imageUrl": "",
-      "imageSource": "",
-      "summary": "바이트댄스와 홍콩대학교가 AI 에이전트 강화학습 효율을 높이는 오픈소스 프레임워크 '라미나(Laminar)'를 공개함.",
-      "difference": "기존 방식 대비 GPU 사용 시간 64%, 학습 샘플 33% 절감 및 모델 성능 향상.",
-      "why": "LLM 및 장시간 작업 수행 AI 에이전트의 강화학습 효율성 개선을 위해 개발됨.",
-      "usage": "깃허브에 공개된 소스 코드를 활용하여 코딩 에이전트 학습 실험 환경에 적용 가능함.",
-      "cost": "미확인",
-      "performance": "코딩 에이전트 학습 시 GPU 사용 시간 64%, 학습 샘플 33% 감소.",
-      "strengths": "강화학습 자원 소모를 줄이면서도 모델 성능을 개선함.",
-      "limitations": "원문에 근거 없음.",
+      "imageUrl": "https://huggingface.co/blog/assets/training-swarms/thumbnail.png",
+      "imageSource": "공식 원문 대표 이미지",
+      "summary": "다중 에이전트 시스템(Multi-Agent Systems)의 구축, 학습 및 평가 방법을 다루는 교육용 블로그 시리즈의 첫 번째 게시물입니다.",
+      "difference": "미확인",
+      "why": "다중 에이전트 시스템은 에이전트 추가 시 문맥과 예산, 전체 시스템 복잡도가 변하며, 통신이 반드시 성능 향상을 보장하지 않기 때문입니다.",
+      "usage": "공유 언어 모델과 검증 가능한 단순 작업을 활용해 4개의 에이전트로 구성된 소규모 시스템을 직접 구현하고 재현하는 방식입니다.",
+      "cost": "원문에서 확인 가능한 수치 없음",
+      "performance": "미확인",
+      "strengths": "재현 가능한 예제를 제공하며, 에이전트 수와 토큰 사용량에 따른 실제 효율성을 검증하는 방법론을 제시합니다.",
+      "limitations": "통신이 실제로 성능 향상에 기여하는지, 아니면 단순히 더 많은 컴퓨팅 자원을 소모하는 것인지에 대한 명확한 결론은 아직 없습니다.",
       "mode": "ai-assisted",
       "model": "gemini-3.1-flash-lite",
       "evidence": [
-        "코딩 에이전트 학습 실험에서 기존 방식 대비 GPU 사용 시간을 64%, 학습 샘플을 33% 줄이면서도 모델 성능을 높였다.",
-        "대형언어모델(LLM)과 장시간 작업을 수행하는 AI 에이전트의 강화학습을 위한 프레임워크 '라미나(Laminar)'를 깃허브에 오픈소스로 공개했다."
+        "This post's example takes about five hours on two H200s, which costs roughly $50.",
+        "Mixing agents' context together through communication is not an inherent performance boost compared to a single agent."
       ],
       "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
       "confidence": "검토 필요",
-      "voiceMood": "curious",
-      "voiceHook": "바이트댄스가 이번엔 강화학습 효율을 잡겠다며 '라미나'를 들고 나왔는데, 정말 GPU 비용 고민을 덜어줄 수 있을지 궁금하지 않아?",
-      "voiceTake": "GPU 사용 시간을 64%나 줄였다는 수치는 꽤 매력적이지만, 실제 복잡한 실무 환경에서도 동일한 효율이 나올지는 직접 벤치마크를 돌려봐야 알겠지. 단순 코딩 실험을 넘어 범용적인 에이전트 학습으로 확장할 수 있을지가 이번 기술의 진짜 시험대가 될 거야.",
-      "imageCheckedAt": "2026-11-29T07:59:19.195290+00:00",
-      "fingerprint": "4dd04197fafb828f6c860025"
+      "voiceMood": "skeptical",
+      "voiceHook": "다중 에이전트가 대단한 성과를 낸다는 말, 정말 믿어도 되는 걸까? 화려한 수식어 뒤에 숨겨진 실제 효율성을 냉정하게 파헤쳐 볼 시간이야.",
+      "voiceTake": "에이전트가 많아진다고 무조건 똑똑해지는 건 아니야. 단순히 컴퓨팅 자원만 낭비하는 건 아닌지, 예산 대비 성능을 엄격하게 따져봐야 할 문제라고 봐.",
+      "imageCheckedAt": "2026-11-30T08:39:16.040805+00:00",
+      "fingerprint": "9bbbec86a0e0ed48b5995f64"
     },
     {
       "id": "feed-e5470c885808e84662dfe0",
@@ -209,7 +242,7 @@
       "urls": [
         "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
       ],
-      "score": 61,
+      "score": 56,
       "majorLaunch": false,
       "imageUrl": "",
       "imageSource": "",
@@ -232,7 +265,7 @@
       "voiceMood": "serious",
       "voiceHook": "Claude Code가 이번엔 MCP 서버 연동이랑 자잘한 프리징 문제들을 잔뜩 들고 왔네, 꽤 꼼꼼하게 손본 것 같아.",
       "voiceTake": "단순 기능 추가보다 터미널 프리징이나 세션 복구 같은 안정성 패치가 훨씬 눈에 띄는군. 실무에서 굴리기 전에 쉘 커맨드 훅이 의도대로 차단되는지부터 직접 테스트해 봐.",
-      "imageCheckedAt": "2026-11-29T07:59:19.195290+00:00",
+      "imageCheckedAt": "2026-11-30T08:39:16.040805+00:00",
       "fingerprint": "ba86910864f459fd81d6c64c"
     },
     {
@@ -246,7 +279,7 @@
       "urls": [
         "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization"
       ],
-      "score": 61,
+      "score": 56,
       "majorLaunch": false,
       "imageUrl": "",
       "imageSource": "",
@@ -268,44 +301,8 @@
       "voiceMood": "serious",
       "voiceHook": "GitHub에서 Copilot 코드 리뷰 비용 청구 방식을 바꾼다는데, 관리자라면 당장 설정부터 확인해 보는 게 좋을 거야.",
       "voiceTake": "결제 기본값이 조직으로 넘어간다는 건데, 이게 비용 관리 측면에서 어떤 파장을 일으킬지 꼼꼼히 따져봐야 해. 무심코 지나쳤다간 예산 계획이 완전히 꼬일 수도 있으니까.",
-      "imageCheckedAt": "2026-11-29T07:59:19.195290+00:00",
+      "imageCheckedAt": "2026-11-30T08:39:16.040805+00:00",
       "fingerprint": "4059ca60aaee5e50bf865b83"
-    },
-    {
-      "id": "feed-6e4f69ac4625ebf958a9a0",
-      "title": "Gemini CLI · Release v0.71.0",
-      "date": "2026-11-24",
-      "topic": "코딩 도구",
-      "region": "해외",
-      "sourceLabel": "GitHub · Gemini CLI",
-      "sourceType": "primary",
-      "urls": [
-        "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0"
-      ],
-      "score": 61,
-      "majorLaunch": false,
-      "imageUrl": "",
-      "imageSource": "",
-      "summary": "Gemini CLI v0.71.0 릴리스는 PowerShell 명령어 비동기 파싱 도입을 통해 UI 스피너 멈춤 현상을 개선했습니다.",
-      "difference": "PowerShell 명령어 파싱 방식을 동기식에서 비동기식으로 변경하여 UI 응답성을 개선함.",
-      "why": "기존 동기식 파싱 과정에서 발생하던 UI 스피너 멈춤 문제를 해결하기 위함.",
-      "usage": "PowerShell 환경에서 Gemini CLI를 사용할 때 UI 멈춤 현상이 발생하는지 테스트 환경에서 재현하여 개선 여부를 확인하십시오.",
-      "cost": "미확인",
-      "performance": "미확인",
-      "strengths": "PowerShell 명령어 처리 시 UI 스피너 멈춤 현상 방지.",
-      "limitations": "원문에 근거 없음.",
-      "mode": "ai-assisted",
-      "model": "gemini-3.1-flash-lite",
-      "evidence": [
-        "fix(core,cli): parse PowerShell commands asynchronously to prevent UI spinner freeze"
-      ],
-      "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
-      "confidence": "검토 필요",
-      "voiceMood": "serious",
-      "voiceHook": "Gemini CLI v0.71.0 업데이트 소식 가져왔어. 이번엔 PowerShell 명령어 처리할 때 UI가 멈추던 고질적인 문제를 비동기 방식으로 손본 모양인데, 얼마나 매끄러워졌는지 직접 따져봐야겠지?",
-      "voiceTake": "단순한 버전 업데이트 같아 보여도 UI 응답성 개선은 실사용 체감에 직결되는 문제야. 비동기 처리로 전환하면서 다른 의존성 충돌은 없는지, 실제 터미널 환경에서 파싱 속도와 안정성을 꼼꼼히 검증해 볼 필요가 있어.",
-      "imageCheckedAt": "2026-11-29T07:59:19.195290+00:00",
-      "fingerprint": "fec749f20deeee61a150b0d2"
     }
   ],
   "disclaimer": "원문 기반 정보 정리입니다. AI 보조 분석은 사실 검증을 대체하지 않으며 가격·성능·이전 기술과의 차이가 확인되지 않으면 미확인으로 표시합니다."
