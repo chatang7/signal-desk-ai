@@ -783,17 +783,21 @@ def post(endpoint: str, payload: dict) -> str:
 def process(
     now: dt.datetime, state: dict, steam: list[dict], youtube: list[dict],
     community: list[dict], secret: str = "", preview: bool = True, sender=post,
+    include_image: bool = False,
 ) -> dict:
     key = week_key(now)
     if not preview and state.get("lastWeek") == key:
         return {"status": "already_sent", "stories": 0}
-    payload, chosen = build_payload(steam, youtube, community, now)
+    payload, chosen = build_payload(steam, youtube, community, now,
+                                    include_image=include_image)
     if not payload:
         return {"status": "no_official_news", "stories": 0}
     if preview:
         return {"status": "preview", "stories": len(chosen),
-                "official": len(steam) + len(youtube), "community": len(community),
-                "characters": 3, "message": payload, "titles": [x["title"] for x in chosen]}
+                "official": len(steam) + len(youtube),
+                "community": min(MAX_COMMUNITY, len(community)),
+                "characters": MAX_FAN_COMMENTS, "message": payload,
+                "titles": [korean_headline(x) for x in chosen]}
     if not secret:
         return {"status": "missing_webhook", "stories": 0}
     message_id = sender(webhook_endpoint(secret), payload)
@@ -838,12 +842,13 @@ def main(argv: list[str] | None = None) -> int:
     output = process(now, state, inputs["steam"], inputs["youtube"],
                      inputs["community"],
                      secret=os.environ.get("PROJECT_MOON_DISCORD_WEBHOOK_URL", ""),
-                     preview=not send)
+                     preview=not send, include_image=True)
     if output["status"] == "preview":
         body = output["message"]["embeds"][0]["description"]
-        print(f"Weekly preview: {output['stories']} stories, "
-              f"{output['community']} community topics, {len(body)}/4096 chars; "
-              "1 Discord message; no post")
+        image = output["message"]["embeds"][0].get("image", {}).get("url", "")
+        print(f"Weekly preview: {output['stories']} Korean briefs, "
+              f"{output['community']} fan topics, {len(body)}/{MAX_EMBED_DESCRIPTION} chars; "
+              f"image {'attached' if image else 'none'}; 1 Discord message; no post")
         print(body[:MAX_EMBED_DESCRIPTION])
     else:
         print(f"Project Moon status: {output['status']} ({output['stories']} stories)")
