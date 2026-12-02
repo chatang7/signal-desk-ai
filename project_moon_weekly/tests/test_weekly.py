@@ -85,6 +85,39 @@ class WeeklyTests(unittest.TestCase):
         with patch.object(w, "fetch", side_effect=OSError("blocked")) as f:
             self.assertEqual(w.collect_reddit(NOW, fetcher=f), [])
 
+    def test_steam_forum_is_visible_community_fallback(self):
+        sample = ('<div class="forum_topic">'
+                  '<a class="forum_topic_overlay" href="https://steamcommunity.com/app/'
+                  '1973530/discussions/0/123456789001/"></a>'
+                  '<div class="forum_topic_name">Players discuss the latest update</div>'
+                  '</div>').encode("utf-8")
+        def get(url):
+            if "xml=1" in url:
+                return b"<html>no rss</html>"
+            return sample
+        topics = w.collect_steam_forum(NOW, fetcher=get)
+        self.assertEqual(len(topics), 1)
+        self.assertEqual(topics[0]["source"], "steam_forum")
+        self.assertIn("Players discuss", topics[0]["title"])
+        self.assertTrue(w.official_url(topics[0]["url"], "steam_forum"))
+
+    def test_forum_discussion_titles_are_not_fake_comments(self):
+        official = [story(100, "steam", title="2026 Patch Announcement")]
+        forum = [{"title": "Fan questions about the update", "source": "steam_forum",
+                  "url": "https://steamcommunity.com/app/1973530/discussions/0/1000000001/"}]
+        payload, items = w.build_payload(official, [], forum, NOW)
+        text = payload["embeds"][0]["description"]
+        self.assertIn("Steam 토론", text)
+        self.assertIn("최근 활동 토론", text)
+        self.assertIn("전체 유저 여론", text)
+        self.assertIn("실제 유저 댓글 아님", text)
+
+    def test_official_steam_cdn_url_from_api_is_allowed(self):
+        official = "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/12345"
+        self.assertTrue(w.official_url(official, "steam"))
+        self.assertFalse(w.official_url(
+            "https://steamstore-a.akamaihd.net.evil.org/news/externalpost/1", "steam"))
+
     def test_weekly_post_is_one_discord_message_with_multiple_official_items(self):
         notices = [story(i, title=f"Update No {i} for players") for i in range(5)]
         streams = [story(8, "youtube", title="[DevStream] Roadmap")]
@@ -97,7 +130,7 @@ class WeeklyTests(unittest.TestCase):
         description = payload["embeds"][0]["description"]
         for i in range(1, 6):
             self.assertIn(f"**{i}.", description)
-        self.assertIn("실제 커뮤니티 반응", description)
+        self.assertIn("실제 커뮤니티에서 나온 이야기", description)
         self.assertIn("창작 댓글 극장", description)
         self.assertIn("실제 유저 댓글 아님", description)
         self.assertIn("돈키호테", description)
@@ -109,7 +142,7 @@ class WeeklyTests(unittest.TestCase):
     def test_unavailable_community_is_not_replaced_with_fake_opinions(self):
         payload, selected = w.build_payload([story(1)], [], [], NOW)
         self.assertEqual(len(selected), 1)
-        self.assertIn("확인 가능한 Reddit 게시물을 확보하지 못했어",
+        self.assertIn("확인 가능한 Reddit/Steam 토론 자료를 확보하지 못했어",
                       payload["embeds"][0]["description"])
         self.assertIn("실제 유저 댓글 아님", payload["embeds"][0]["description"])
 
