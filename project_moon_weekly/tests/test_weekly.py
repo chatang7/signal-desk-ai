@@ -21,6 +21,9 @@ def story(ident, source="steam", category=None, age=1, title=None, summary=None)
         "category": category or ("공식 업데이트" if source == "steam" else "공식 방송"),
         "title": title or f"Project Moon update {ident}",
         "summary": summary or "Official change description with concrete patch context.",
+        # Fixture-only, already verified points; production must extract these
+        # from the official notice or visual evidence before publishing.
+        "keyPoints": ["공식 패치에서 특정 대상의 스킬 조준 오류가 수정될 예정이라고 안내했습니다."],
         "url": (f"https://store.steampowered.com/news/app/1973530/view/{ident}"
                 if source == "steam" else f"https://www.youtube.com/watch?v=aaaaaaaa{ident:03d}"),
         "published": date.isoformat(),
@@ -121,6 +124,7 @@ class WeeklyTests(unittest.TestCase):
     def test_weekly_post_is_one_discord_message_with_multiple_official_items(self):
         notices = [story(i, title=f"Update No {i} for players") for i in range(5)]
         streams = [story(8, "youtube", title="[DevStream] Roadmap")]
+        streams[0]["verifiedBroadcastPoints"] = ["공식 방송 발언을 검증한 내용"]
         community = [{"title": "Players discuss roadmap",
                       "url": "https://www.reddit.com/r/limbuscompany/comments/abcd123/thread/"}]
         payload, selected = w.build_payload(notices, streams, community, NOW)
@@ -235,16 +239,19 @@ class WeeklyTests(unittest.TestCase):
         item = story(20, title="2026, Dec. 3rd Scheduled Update Notice",
                      summary="{STEAM_CLAN_IMAGE}/43587230/abcd1234.png")
         self.assertIn("12월 3일", w.korean_headline(item))
-        self.assertIn("정기 업데이트", w.korean_summary(item))
+        item.pop("keyPoints")
+        self.assertEqual(w.korean_summary(item), "")  # no made-up details for image-only notices
         self.assertNotIn("Scheduled", w.korean_headline(item))
         self.assertNotIn("STEAM", w.korean_summary(item))
         stream = story(21, source="youtube", title="[DevStream] 도상구축 – 향후 장기적 개선 방향 설명")
         self.assertIn("도상구축", w.korean_headline(stream))
-        self.assertIn("실제 발언", w.korean_summary(stream))
+        stream.pop("keyPoints")
+        self.assertEqual(w.korean_summary(stream), "")  # no invented stream transcription
         ego = story(22, title="Notice: Upcoming Updates to Identity Trait Keywords and E.G.O Synergies",
                     summary="The E.G.O Threadspinning Tier 5 content will be updated every 2 weeks.")
         self.assertIn("E.G.O", w.korean_headline(ego))
-        self.assertIn("2주 간격", w.korean_summary(ego))
+        ego.pop("keyPoints")
+        self.assertEqual(w.korean_summary(ego), "")  # older plan cannot stand alone
 
     def test_prioritize_two_updates_and_one_broadcast_over_repeated_stream_notice(self):
         update = story(23, title="2026 Dec. 3 Scheduled Update Notice")
@@ -253,6 +260,7 @@ class WeeklyTests(unittest.TestCase):
                                  category="공식 방송·공지")
         broadcast = story(26, source="youtube", title="[DevStream] Roadmap",
                           category="공식 방송")
+        broadcast["verifiedBroadcastPoints"] = ["검증된 방송 요점"]
         selected = w.choose_news([announced_stream, update, ego], [broadcast])
         self.assertEqual(len(selected), 3)
         self.assertEqual(sum(x["source"] == "steam" for x in selected), 2)
