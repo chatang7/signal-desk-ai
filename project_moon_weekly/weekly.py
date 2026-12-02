@@ -427,6 +427,8 @@ def korean_headline(item: dict) -> str:
         return authored
     title = clean(item.get("title"), 170)
     t = title.casefold()
+    if ("regarding schemacraft" in t or "도상구축과 e.g.o 시너지의 방향성" in t):
+        return "도상구축·E.G.O 개편안 철회 및 후속 방향"
     if ("trait" in t and "ego" in t) or ("keyword" in t and "synerg" in t):
         return "인격 특성 키워드·E.G.O 시너지 변경"
     if "schemacraft" in t or "도상구축" in title:
@@ -454,30 +456,25 @@ def korean_headline(item: dict) -> str:
 
 
 def korean_summary(item: dict) -> str:
-    """Short evidence-constrained Korean fallback; never copy raw English text."""
-    factual = clean(item.get("summary"), 800)
-    # Successful AI summaries must be Korean and explicitly labeled as such.
-    if (item.get("summaryMethod") == "Gemini 근거 대조 한국어 요약"
-            and len(re.findall(r"[가-힣]", factual)) >= 10):
-        return clean(factual, 115)
-    t = (clean(item.get("title"), 170) + " " + factual).casefold()
-    if item.get("source") == "youtube":
-        return "프로젝트 문 공식 영상이 공개됐어. 방송의 실제 발언은 원문 영상을 확인해야 해."
-    if "threadspinning tier 5" in t and ("every 2 weeks" in t or "every two weeks" in t):
-        return "E.G.O 동기화 5단계가 일괄이 아닌 2주 간격으로 순차 적용될 예정이라고 안내했어."
-    if "known issues" in t or "hotfix" in t:
-        return "최근 버전의 추가 오류와 수정 예정 사항이 공지됐어. 적용 시간은 공식 공지를 확인해."
-    if "livestream scheduled" in t or "i will be hosting a livestream" in t:
-        return "공식 생방송이 예고됐어. 향후 계획에 관한 설명을 예고했지만 실제 발언은 영상에서 확인해야 해."
-    if "schemacraft" in t or "도상구축" in t:
-        return "도상구축 개선 방향에 관한 공식 소식이야. 실제 변경 사항은 후속 공지로 확인해야 해."
-    if ("scheduled" in t and "update" in t) or "정기 업데이트" in t:
-        return "정기 업데이트 공지가 나왔어. 세부 내용이 이미지 중심이면 원문 이미지에서 확인해야 해."
-    if "synerg" in t or "ego" in t:
-        return "E.G.O 관련 변경을 예고했어. 적용 대상과 세부 일정은 원문을 확인해야 해."
-    if "identity" in t or "인격" in t:
-        return "인격 관련 변경 사항이 공지됐어. 실제 적용 범위는 공식 공지 기준으로 확인해."
-    return "공식 소식이 게시됐어. 확인되지 않은 세부 내용은 덧붙이지 않고 원문을 연결했어."
+    """Publish reportable facts only; a notice title is not news content."""
+    points = item.get("keyPoints")
+    if isinstance(points, list) and points:
+        verified = [clean(point, 125) for point in points[:3] if actionable_detail(point)]
+        if verified:
+            return "\n".join("• " + p for p in verified)
+    title = clean(item.get("title"), 170)
+    original = clean(item.get("summary"), 900)
+    t = (title + " " + original).casefold()
+    # Text-only fallback is permitted only when the announcement *itself*
+    # supplies a verifiable decision, not an empty statement of intention.
+    if (("regarding schemacraft and e.g.o synergies" in t or
+         "도상구축과 e.g.o 시너지의 방향성" in t)
+            and ("cancel the changes" in t or "철회" in t)):
+        return "• 11월 26일 발표한 인격 키워드·E.G.O 시너지 초안을 철회하고 방향을 다시 검토한다고 밝혔어."
+    if ("known issues" in t or "hotfix" in t) and "will be fixed" in t:
+        return "• 공지에 명시된 오류의 핫픽스를 예고했어. 구체적인 대상은 원문에 제시된 항목을 확인해야 해."
+    # No generic "update announced", "video posted", or stale Tier-5 promises.
+    return ""
 
 
 def korean_community_topic(post: dict) -> str:
@@ -808,7 +805,8 @@ def build_payload(
     steam: list[dict], youtube: list[dict], community: list[dict],
     now: dt.datetime, include_image: bool = False, image_resolver=None,
 ) -> tuple[dict | None, list[dict]]:
-    chosen = choose_news(steam, youtube)
+    candidates = choose_news(steam, youtube)
+    chosen = [item for item in candidates if korean_summary(item).strip()]
     if not chosen:
         return None, []
     since = (now - dt.timedelta(days=7)).strftime("%m.%d")
