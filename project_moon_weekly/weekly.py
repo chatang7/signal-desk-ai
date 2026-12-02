@@ -996,6 +996,7 @@ def main(argv: list[str] | None = None) -> int:
     print("Project Moon candidate audit: " + json.dumps([
         {"title": x["title"], "length": len(x.get("summary", "")),
          "images": len(x.get("officialImages", [])),
+         "imageUrls": x.get("officialImages", [])[:4],
          "category": x.get("category")}
         for x in selected], ensure_ascii=False))
     if key:
