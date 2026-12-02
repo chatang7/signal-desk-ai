@@ -43,9 +43,10 @@ REDDIT_RSS = (
     "https://www.reddit.com/r/limbuscompany/top/.rss?t=week&limit=75",
 )
 WEBHOOK_USERNAME = "[가시춘의 홍원 주간 보고]"
-MAX_STORIES = 5
-MAX_COMMUNITY = 3
-MAX_EMBED_DESCRIPTION = 4000  # Discord maximum 4096; reserve a margin.
+MAX_STORIES = 3
+MAX_COMMUNITY = 1
+MAX_FAN_COMMENTS = 2
+MAX_EMBED_DESCRIPTION = 1500  # concise weekly editorial, Discord accepts 4096
 HEADERS = {
     "User-Agent": "ProjectMoonWeeklyBrief/1.0 (+public editorial RSS reader)",
     "Accept": "application/json, application/atom+xml, application/rss+xml, text/xml, */*",
@@ -159,6 +160,27 @@ def score_item(item: dict) -> int:
     return score
 
 
+OFFICIAL_STEAM_ART = "https://clan.akamai.steamstatic.com/images"
+GAME_HEADER_ART = ("https://shared.fastly.steamstatic.com/store_item_assets/"
+                   "steam/apps/1973530/header.jpg")
+
+
+def steam_image_candidates(raw: str) -> list[str]:
+    """Images directly embedded by Project Moon in its official Steam notices."""
+    urls = []
+    for match in re.finditer(
+        r"\{STEAM_CLAN_IMAGE\}/(\d{6,12})/([a-zA-Z0-9_-]{8,100}\.(?:png|jpg|jpeg|webp))",
+        raw, re.I,
+    ):
+        group, filename = match.groups()
+        url = f"{OFFICIAL_STEAM_ART}/{group}/{filename}"
+        if url not in urls:
+            urls.append(url)
+        if len(urls) >= 4:
+            break
+    return urls
+
+
 def collect_steam(now: dt.datetime, fetcher=fetch) -> list[dict]:
     data = json.loads(fetcher(STEAM_API))
     rows = data.get("appnews", {}).get("newsitems", [])
@@ -177,11 +199,12 @@ def collect_steam(now: dt.datetime, fetcher=fetch) -> list[dict]:
         title = clean(item.get("title"), 170)
         if not title:
             continue
-        desc = clean(item.get("contents"), 760)
+        desc = clean(item.get("contents"), 850)
         results.append({
             "id": "steam:" + str(item.get("gid") or url),
             "source": "steam", "category": "공식 방송·공지" if OFFICIAL_BROADCAST.search(title) else "공식 업데이트",
             "title": title, "summary": desc, "url": url,
+            "officialImages": steam_image_candidates(str(item.get("contents") or "")),
             "published": when.isoformat(), "timestamp": when,
         })
     if rows and not results:
