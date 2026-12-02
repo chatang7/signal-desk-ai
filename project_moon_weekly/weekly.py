@@ -499,7 +499,9 @@ def build_payload(
         if story["source"] == "youtube":
             factual = overview
         else:
-            factual = overview if overview else "공식 공지 제목을 확인했으며 상세 본문은 원문에서 확인해야 함."
+            factual = (overview if overview else
+                       "공식 공지의 발표 사실은 확인했지만, 본문이 이미지 중심이라 "
+                       "자동 추출로는 세부 변경사항을 확인하지 못했어. 공식 이미지를 직접 확인해 줘.")
         why = ("공식 영상 확인이 필요하며, 방송 제목을 발표 내용 전체로 해석하면 안 됨."
                if story["source"] == "youtube" else
                "방송 예고와 실제 방송 발언은 다르니 영상과 후속 공식 공지를 확인해야 함."
@@ -657,7 +659,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"Weekly preview: {output['stories']} stories, "
               f"{output['community']} community topics, {len(body)}/4096 chars; "
               "1 Discord message; no post")
-        print(body[:2100])
+        print(body[:MAX_EMBED_DESCRIPTION])
     else:
         print(f"Project Moon status: {output['status']} ({output['stories']} stories)")
     if output["status"] == "sent":
