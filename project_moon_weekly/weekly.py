@@ -347,8 +347,8 @@ def collect_community(now: dt.datetime) -> list[dict]:
     reddit = collect_reddit(now)
     # Reddit public RSS was discontinued / rate-limited in late 2026.
     # Steam discussion titles are a free, accessible fallback; never claim consensus.
-    if len(reddit) >= MAX_COMMUNITY:
-        return [{**x, "source": "reddit"} for x in reddit[:MAX_COMMUNITY]]
+    if len(reddit) >= 12:
+        return [{**x, "source": "reddit"} for x in reddit[:12]]
     try:
         topics = collect_steam_forum(now)
         print("Project Moon Steam forum topics: " + str(len(topics)))
@@ -357,7 +357,7 @@ def collect_community(now: dt.datetime) -> list[dict]:
         print("Project Moon Steam forum unavailable: " + type(exc).__name__)
     known = {x["url"] for x in reddit}
     return ([{**x, "source": "reddit"} for x in reddit] +
-            [x for x in topics if x["url"] not in known])[:MAX_COMMUNITY]
+            [x for x in topics if x["url"] not in known])[:15]
 
 
 def choose_news(steam: list[dict], youtube: list[dict], max_stories=MAX_STORIES) -> list[dict]:
