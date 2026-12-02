@@ -222,6 +222,12 @@ def collect_youtube(now: dt.datetime, fetcher=fetch) -> list[dict]:
         explanation = ("공식 방송 영상이 게시됨. 자동 수집 데이터로는 방송 중 개별 발언의 "
                        "사실 여부를 확인할 수 없어 구체적 발언은 요약하지 않음."
                        if cat == "공식 방송" else "프로젝트 문 공식 채널에서 영상이 공개됨.")
+        # YouTube's official media:description is an official description,
+        # not a transcript or evidence of what was spoken during a livestream.
+        media = "{http://search.yahoo.com/mrss/}"
+        details = clean(xmltext(entry, media + "group/" + media + "description"), 380)
+        if len(details) >= 55:
+            explanation = "공식 영상 설명란: " + details + " (방송 발언 전사가 아님)"
         results.append({
             "id": "youtube:" + vid, "source": "youtube", "category": cat,
             "title": title, "summary": explanation,
@@ -613,6 +619,10 @@ def main(argv: list[str] | None = None) -> int:
         return 1
     now = now_kst()
     state = load_state()
+    # Backup scheduled event must not consume model API calls or resend a weekly issue.
+    if send and state.get("lastWeek") == week_key(now):
+        print("Project Moon status: already_sent (0 stories)")
+        return 0
     inputs = {}
     for name, collector in (
         ("steam", collect_steam), ("youtube", collect_youtube),
@@ -624,7 +634,7 @@ def main(argv: list[str] | None = None) -> int:
         except (OSError, ValueError, ET.ParseError, TimeoutError) as exc:
             print(f"Project Moon {name}: unavailable ({type(exc).__name__})")
             inputs[name] = []
-    key = os.environ.get("PROJECT_MOON_GEMINI_API_KEY", "").strip()
+    key = os.environ.get("PROJECT_MOON_GEMINI_API_KEY", "").strip() if send else ""
     if key:
         selected = choose_news(inputs["steam"], inputs["youtube"])
         assisted = enrich_korean_summaries(selected, key)
