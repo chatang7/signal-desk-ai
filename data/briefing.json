@@ -1,15 +1,15 @@
 {
   "schema": "signal-desk-briefing-v1",
-  "generatedAt": "2026-12-02T10:55:48.721477+00:00",
-  "newsGeneratedAt": "2026-12-02T10:55:27.200918+00:00",
+  "generatedAt": "2026-12-02T10:57:25.983322+00:00",
+  "newsGeneratedAt": "2026-12-02T10:57:04.632592+00:00",
   "headline": "AI 변화 브리핑 · 최근 7일",
   "coverage": "최근 7일 중 중요 후보, 뉴스 수집 대상 범위 내에서만 작성",
   "mode": "ai-assisted",
-  "aiAnalyzed": 1,
+  "aiAnalyzed": 3,
   "aiCalls": 4,
-  "aiErrors": 3,
-  "aiFailureCode": "HTTP 503",
-  "cacheHits": 0,
+  "aiErrors": 2,
+  "aiFailureCode": "TimeoutError",
+  "cacheHits": 1,
   "modelConfigured": true,
   "storyCount": 8,
   "items": [
@@ -47,7 +47,7 @@
       "voiceMood": "serious",
       "voiceHook": "Gemini CLI가 v0.72.0으로 업데이트됐어. 이번엔 편의성 개선뿐만 아니라 보안 인증까지 건드렸더라고. 실무 환경에서 세션 복구 방식이 바뀌었으니 다들 꼼꼼히 체크해 봐.",
       "voiceTake": "단순한 버그 수정인 줄 알았더니 서버 측 인증 강화까지 포함되어 있네. 편의성만 챙기다가 보안 정책 변경으로 워크플로우가 꼬이지 않게 세션 복구 로직부터 직접 테스트해 보는 게 좋겠어.",
-      "imageCheckedAt": "2026-12-02T10:55:48.721477+00:00",
+      "imageCheckedAt": "2026-12-02T10:57:25.983322+00:00",
       "fingerprint": "fc57e1e654cc17a87d88b72f"
     },
     {
@@ -65,22 +65,26 @@
       "majorLaunch": false,
       "imageUrl": "",
       "imageSource": "",
-      "summary": "## New Features - Custom status lines can align items left, center, or right, or spread them across the terminal width. (#62569, #62637) - Terminal Markdown now renders multiline labels on Mermaid flowchart arrows, labeled underbraces in display equations, and",
-      "difference": "기존 기술 대비 구체적인 차이는 수집된 원문에서 미확인",
-      "why": "확인해야 하는 이유: 코딩 에이전트의 작업 흐름·생산성에 영향을 줄 수 있어 변경 범위를 확인할 필요가 있음",
-      "usage": "실무 검증: 작은 샘플 프로젝트로 이전 버전과 테스트 통과율·수정량 비교",
-      "cost": "가격·무료 여부 미확인",
-      "performance": "비교 가능한 성능 수치 미확인",
-      "strengths": "검증 전: 공식 소개에 실린 장점과 실제 효용을 구분해야 함",
-      "limitations": "독립 검증·실측 비교·사용 조건은 수집 요약만으로 확정할 수 없음",
-      "mode": "evidence-only",
-      "model": null,
+      "summary": "Codex 0.173.0 업데이트는 터미널 상태 표시줄 커스텀, Mermaid 및 LaTeX 렌더링 개선, MCP 연결 공유 기본값 설정 및 관리자 제어 기능 등을 포함합니다.",
+      "difference": "미확인",
+      "why": "터미널 인터페이스의 가독성 향상, MCP 프로토콜의 호환성 및 연결성 강화, 그리고 관리자 수준의 업데이트 제어권 확보를 위해 변경되었습니다.",
+      "usage": "터미널 상태 표시줄의 정렬 옵션이나 Mermaid 차트 렌더링 기능을 사용하여 개발 환경의 시각적 요소를 최적화할 수 있습니다.",
+      "cost": "미확인",
+      "performance": "미확인",
+      "strengths": "터미널 내 마크다운 렌더링 기능 확대와 MCP 연결 공유 기본값 설정으로 개발 생산성을 높였습니다.",
+      "limitations": "원문에 근거 없음",
+      "mode": "ai-assisted",
+      "model": "gemini-3.1-flash-lite",
       "evidence": [
-        "## New Features - Custom status lines can align items left, center, or right, or spread them across the terminal width. (#62569, #62637) - T"
+        "Custom status lines can align items left, center, or right, or spread them across the terminal width.",
+        "Terminal Markdown now renders multiline labels on Mermaid flowchart arrows, labeled underbraces in display equations"
       ],
-      "status": "자동 근거 정리 · 심층 추론 미실행",
-      "confidence": "미검증",
-      "imageCheckedAt": "2026-12-02T10:55:48.721477+00:00",
+      "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
+      "confidence": "검토 필요",
+      "voiceMood": "curious",
+      "voiceHook": "Codex 0.173.0 업데이트 소식을 가져왔어. 터미널 환경을 꽤 세밀하게 만질 수 있게 된 것 같은데, 네 작업 환경에선 어떻게 활용될지 궁금하지 않아?",
+      "voiceTake": "단순한 기능 추가를 넘어 터미널 내 시각화와 MCP 연결성까지 챙긴 건 꽤 야심 찬 행보네. 다만 이런 변화가 실제 워크플로우의 복잡도를 낮춰줄지, 아니면 설정값만 늘리는 건 아닐지 직접 검증해 볼 필요가 있겠어.",
+      "imageCheckedAt": "2026-12-02T10:57:25.983322+00:00",
       "fingerprint": "38dee5f014dbe58a7b78fcb9"
     },
     {
@@ -131,21 +135,25 @@
       "majorLaunch": false,
       "imageUrl": "https://blog.github.com/changelog-social/deprecations.jpg",
       "imageSource": "공식 원문 대표 이미지",
-      "summary": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12… The post Targeted organization model rules are closing down",
-      "difference": "기존 기술 대비 구체적인 차이는 수집된 원문에서 미확인",
-      "why": "확인해야 하는 이유: 새 모델의 실용성은 벤치마크뿐 아니라 가격·지연·제한사항에 좌우됨",
-      "usage": "실무 검증: 기존 모델과 동일 프롬프트로 품질·가격·속도를 비교",
-      "cost": "가격·무료 여부 미확인",
-      "performance": "비교 가능한 성능 수치 미확인",
-      "strengths": "검증 전: 공식 소개에 실린 장점과 실제 효용을 구분해야 함",
-      "limitations": "독립 검증·실측 비교·사용 조건은 수집 요약만으로 확정할 수 없음",
-      "mode": "evidence-only",
-      "model": null,
+      "summary": "GitHub이 Copilot Business 및 Enterprise에서 제공하던 'Targeted organization model rules' 미리보기 기능을 종료하고 관련 설정을 통합 관리 방식으로 전환합니다.",
+      "difference": "미확인",
+      "why": "기존의 조직별 모델 규칙을 폐지하고, 기업 단위의 모델 설정 및 조직별 개별 설정을 통해 모델 접근 권한을 일원화하기 위함입니다.",
+      "usage": "관리자는 2027년 1월 12일 이전에 각 조직의 모델 설정에서 직접 설정을 변경하거나 기업 모델 설정을 조정하여 사전 마이그레이션을 수행해야 합니다.",
+      "cost": "미확인",
+      "performance": "미확인",
+      "strengths": "원문에 근거 없음",
+      "limitations": "2027년 1월 12일 이후에는 기존 규칙이 모두 삭제되며, 기업 팀 모드 사용 시 규칙이 무효화되는 등 설정 환경에 따라 마이그레이션 방식이 달라집니다.",
+      "mode": "ai-assisted",
+      "model": "gemini-3.1-flash-lite",
       "evidence": [
-        "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. "
+        "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com.",
+        "Support for Copilot targeted model rules ends on January 12, 2027."
       ],
-      "status": "자동 근거 정리 · 심층 추론 미실행",
-      "confidence": "미검증",
+      "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
+      "confidence": "검토 필요",
+      "voiceMood": "serious",
+      "voiceHook": "GitHub이 Copilot 모델 관리 방식을 갑자기 정리하기 시작했어, 기업 환경에서 정책을 운영 중이라면 마이그레이션 일정을 미리 확인해두는 게 좋을 거야.",
+      "voiceTake": "기존의 복잡한 규칙을 없애고 통합 관리로 돌리는 건데, 자동 마이그레이션이 제공된다 해도 설정이 의도대로 적용될지는 직접 검증해봐야 해. 기업 정책이 꼬이지 않게 관리자가 미리 수동으로 정리하는 편이 훨씬 안전할 거야.",
       "imageCheckedAt": "2026-12-02T10:55:48.721477+00:00",
       "fingerprint": "747a60929cbde5cdbe700638"
     },
@@ -179,7 +187,7 @@
       ],
       "status": "자동 근거 정리 · 심층 추론 미실행",
       "confidence": "미검증",
-      "imageCheckedAt": "2026-12-02T10:55:48.721477+00:00",
+      "imageCheckedAt": "2026-12-02T10:57:25.983322+00:00",
       "fingerprint": "5df73e6179c191fb69ce67de"
     },
     {
@@ -212,7 +220,7 @@
       ],
       "status": "자동 근거 정리 · 심층 추론 미실행",
       "confidence": "미검증",
-      "imageCheckedAt": "2026-12-02T10:55:48.721477+00:00",
+      "imageCheckedAt": "2026-12-02T10:57:25.983322+00:00",
       "fingerprint": "9367618b9105ea512aba2532"
     },
     {
@@ -245,7 +253,7 @@
       ],
       "status": "자동 근거 정리 · 심층 추론 미실행",
       "confidence": "미검증",
-      "imageCheckedAt": "2026-12-02T10:55:48.721477+00:00",
+      "imageCheckedAt": "2026-12-02T10:57:25.983322+00:00",
       "fingerprint": "b839c3506b54b2dae0da9927"
     },
     {
@@ -278,7 +286,7 @@
       ],
       "status": "자동 근거 정리 · 심층 추론 미실행",
       "confidence": "미검증",
-      "imageCheckedAt": "2026-12-02T10:55:48.721477+00:00",
+      "imageCheckedAt": "2026-12-02T10:57:25.983322+00:00",
       "fingerprint": "dcbeefed1bf9b34dda5887a6"
     }
   ],
