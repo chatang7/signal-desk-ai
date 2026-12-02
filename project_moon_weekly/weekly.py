@@ -944,7 +944,11 @@ def process(
 
 def main(argv: list[str] | None = None) -> int:
     args = list(sys.argv[1:] if argv is None else argv)
+    ai_preview = "--ai-preview" in args
     send = "--send" in args
+    if ai_preview and os.environ.get("PROJECT_MOON_ALLOW_AI_PREVIEW") != "1":
+        print("Gemini preview blocked: explicit authorization required")
+        return 1
     # Extra authorization prevents any accidental production post on a code push.
     if send and os.environ.get("PROJECT_MOON_ALLOW_SEND") != "1":
         print("Project Moon send blocked: explicit workflow permission missing")
@@ -966,11 +970,22 @@ def main(argv: list[str] | None = None) -> int:
         except (OSError, ValueError, ET.ParseError, TimeoutError) as exc:
             print(f"Project Moon {name}: unavailable ({type(exc).__name__})")
             inputs[name] = []
-    key = os.environ.get("PROJECT_MOON_GEMINI_API_KEY", "").strip() if send else ""
+    key = os.environ.get("PROJECT_MOON_GEMINI_API_KEY", "").strip() if (send or ai_preview) else ""
+    selected = choose_news(inputs["steam"], inputs["youtube"])
+    print("Project Moon candidate audit: " + json.dumps([
+        {"title": x["title"], "length": len(x.get("summary", "")),
+         "images": len(x.get("officialImages", [])),
+         "category": x.get("category")}
+        for x in selected], ensure_ascii=False))
     if key:
-        selected = choose_news(inputs["steam"], inputs["youtube"])
         assisted = enrich_korean_summaries(selected, key)
-        print(f"Project Moon Korean evidence-backed summaries: {assisted}/{len(selected)}")
+        print(f"Project Moon Korean actionable summaries: {assisted}/{len(selected)}")
+        for item in selected:
+            print("Project Moon fact check: " + json.dumps({
+                "title": korean_headline(item), "source": item["source"],
+                "points": item.get("keyPoints", []),
+                "evidenceSource": item.get("evidenceSource", ""),
+            }, ensure_ascii=False))
     output = process(now, state, inputs["steam"], inputs["youtube"],
                      inputs["community"],
                      secret=os.environ.get("PROJECT_MOON_DISCORD_WEBHOOK_URL", ""),
