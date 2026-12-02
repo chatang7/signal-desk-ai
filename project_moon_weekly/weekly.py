@@ -12,6 +12,7 @@ All staged character comments are clearly labeled original fan fiction.
 from __future__ import annotations
 
 import datetime as dt
+import base64
 import email.utils
 import html
 from html.parser import HTMLParser
@@ -141,6 +142,12 @@ def score_item(item: dict) -> int:
     title = item["title"]
     if item["source"] == "steam":
         score = 50
+        combined = (title + " " + item.get("summary", "")).casefold()
+        if re.search(r"regarding schemacraft and e\.g\.o synergies|도상구축과 e\.g\.o.*방향성|"
+                     r"cancel the changes|철회하고|전면.*재검토|revision|correction", combined, re.I):
+            score += 125  # Later official correction overrides earlier proposal
+        if item.get("summary") and len(item["summary"]) > 140:
+            score += 5  # Prefer concrete notices over image-only empty introductions
         if re.search(r"roadmap|로드맵|방송|livestream|개발\s*방향", title, re.I):
             score += 42
         if re.search(r"update|scheduled|패치|점검|업데이트|변경", title, re.I):
@@ -360,28 +367,57 @@ def collect_community(now: dt.datetime) -> list[dict]:
             [x for x in topics if x["url"] not in known])[:15]
 
 
-def choose_news(steam: list[dict], youtube: list[dict], max_stories=MAX_STORIES) -> list[dict]:
-    """Updates first, then one official stream, without repeating stream notices."""
-    ranked = sorted(steam + youtube,
-                    key=lambda x: (score_item(x), x["published"]), reverse=True)
-    chosen, ids = [], set()
-    def add(item):
-        if item and item["id"] not in ids and len(chosen) < max_stories:
-            chosen.append(item)
-            ids.add(item["id"])
+def superseded_by_followup(item: dict, steam: list[dict]) -> bool:
+    """Old 2026 Schemacraft proposal must not outrank later official reversal.
 
-    # Two actual game updates are more useful than two announcements for one stream.
-    updates = [x for x in ranked if x["source"] == "steam"
-               and x["category"] != "공식 방송·공지"]
-    streams = [x for x in ranked if x["source"] == "youtube"
-               and x["category"] == "공식 방송"]
-    for item in updates[:2]:
-        add(item)
-    if streams:
-        add(streams[0])
-    for item in ranked:
-        add(item)
-    return chosen
+    Also works for later notices: only a later, matching official correction
+    suppresses a proposal. Never suppress a correction itself.
+    """
+    if item.get("source") != "steam":
+        return False
+    title = str(item.get("title", "")).lower()
+    old = ("upcoming updates to identity trait keywords" in title or
+           "인격 키워드 세분화 및 e.g.o 시너지 업데이트 예정" in title)
+    if not old:
+        return False
+    for newer in steam:
+        if newer.get("id") == item.get("id") or newer.get("timestamp") is None:
+            continue
+        if item.get("timestamp") is None or newer["timestamp"] <= item["timestamp"]:
+            continue
+        heading = str(newer.get("title", "")).lower()
+        body = str(newer.get("summary", "")).lower()
+        if (("regarding schemacraft and e.g.o synergies" in heading or
+             "도상구축과 e.g.o 시너지의 방향성" in heading or
+             "cancel the changes" in body or "공지했던" in body and "철회" in body)):
+            return True
+    return False
+
+
+def choose_news(steam: list[dict], youtube: list[dict], max_stories=MAX_STORIES) -> list[dict]:
+    """Prioritize corrected official decisions and actionable updates."""
+    candidates = [x for x in steam if not superseded_by_followup(x, steam)]
+    # News scores are editorial estimates, not claims about the game.
+    updates = sorted(
+        (x for x in candidates if x["category"] != "공식 방송·공지"),
+        key=lambda x: (score_item(x), x["published"]), reverse=True)
+    streams = sorted(
+        (x for x in youtube if x["category"] == "공식 방송"),
+        key=lambda x: (score_item(x), x["published"]), reverse=True)
+    chosen = []
+    for item in updates[:max_stories]:
+        if item["id"] not in {x["id"] for x in chosen}:
+            chosen.append(item)
+    if streams and len(chosen) >= 2:
+        # Include broadcast only if we obtained specific reportable details.
+        specific = next((x for x in streams if x.get("verifiedBroadcastPoints")), None)
+        if specific:
+            chosen[-1] = specific
+    elif streams and len(chosen) < max_stories:
+        specific = next((x for x in streams if x.get("verifiedBroadcastPoints")), None)
+        if specific:
+            chosen.append(specific)
+    return chosen[:max_stories]
 
 
 def korean_headline(item: dict) -> str:
