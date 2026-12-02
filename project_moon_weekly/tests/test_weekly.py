@@ -378,6 +378,94 @@ class WeeklyTests(unittest.TestCase):
                     requester=lambda req, timeout=0: MockResponse(text)), 0)
             self.assertEqual(original["summary"], sample["summary"])
 
+    def test_later_official_correction_supersedes_original_synergy_proposal(self):
+        old = story(51, title="Notice: Upcoming Updates to Identity Trait Keywords and E.G.O Synergies",
+                    age=5)
+        replacement = story(
+            52, title="Regarding Schemacraft and E.G.O Synergies Going Forward.",
+            summary="After an internal discussion, we have decided to cancel the changes shared with the Nov. 26th update.",
+            age=4)
+        self.assertTrue(w.superseded_by_followup(old, [old, replacement]))
+        self.assertFalse(w.superseded_by_followup(replacement, [old, replacement]))
+        selected = w.choose_news([old, replacement], [])
+        self.assertIn(replacement["id"], [i["id"] for i in selected])
+        self.assertNotIn(old["id"], [i["id"] for i in selected])
+
+    def test_metadata_only_announcements_cannot_fill_article_quota(self):
+        notice = story(53, title="2026 Dec. 3rd Scheduled Update Notice",
+                       summary="")
+        notice.pop("keyPoints")
+        stream = story(54, source="youtube", title="[DevStream] New gameplay")
+        stream.pop("keyPoints")
+        self.assertFalse(w.korean_summary(notice))
+        self.assertFalse(w.korean_summary(stream))
+        article, chosen = w.build_payload([notice], [stream], [], NOW)
+        self.assertIsNone(article)
+        self.assertEqual(chosen, [])
+
+    def test_multimodal_official_image_yields_actionable_fact_and_evidence(self):
+        notice = story(55, title="2026 Dec. 3rd Scheduled Update Notice", summary="")
+        notice.pop("keyPoints")
+        notice["officialImages"] = [
+            "https://clan.akamai.steamstatic.com/images/43587230/abcdef1234567890.png"]
+        response = {"summaries": [{
+            "id": notice["id"],
+            "headline": "12월 3일 도상구축에 새 보스와 도상 추가",
+            "points": [
+                "12월 3일 정기 점검에서 도상구축에 신규 보스와 제6도상을 추가합니다.",
+                "도상구축 패스 상한을 40레벨로 확장하고 추가 업적을 제공합니다."
+            ],
+            "evidence": "12월 3일 제6도상 신규 보스 패스 40레벨",
+            "evidenceSource": "image"
+        }]}
+        class Fake:
+            def __enter__(self):
+                return self
+            def __exit__(self, *args):
+                return False
+            def read(self, limit):
+                return json.dumps({"candidates": [{"content": {"parts": [
+                    {"text": json.dumps(response, ensure_ascii=False)}
+                ]}}]}, ensure_ascii=False).encode()
+        transmitted = []
+        def fake_request(req, timeout):
+            transmitted.append(json.loads(req.data))
+            return Fake()
+        accepted = w.enrich_korean_summaries(
+            [notice], "key", requester=fake_request,
+            image_loader=lambda url: ("image/png", "AQIDBA=="))
+        self.assertEqual(accepted, 1)
+        self.assertEqual(len(notice["keyPoints"]), 2)
+        self.assertEqual(notice["evidenceSource"], "image")
+        self.assertTrue(w.actionable_detail(w.korean_summary(notice).split("\n")[0][2:]))
+        self.assertTrue(any("inline_data" in part for part in
+                            transmitted[0]["contents"][0]["parts"]))
+
+    def test_image_evidence_cannot_introduce_unquoted_numbers(self):
+        item = story(56, title="Patch Notice", summary="")
+        item.pop("keyPoints")
+        item["officialImages"] = [
+            "https://clan.akamai.steamstatic.com/images/43587230/abcdef1234567890.png"]
+        reply = {"summaries": [{
+            "id": item["id"], "headline": "도상구축 신규 진행 방식",
+            "points": ["도상구축 패스 상한을 확인되지 않은 777레벨로 늘립니다."],
+            "evidence": "도상구축 패스 레벨 확장 안내",
+            "evidenceSource": "image",
+        }]}
+        class Fake:
+            def __enter__(self):
+                return self
+            def __exit__(self, *args):
+                return False
+            def read(self, limit):
+                return json.dumps({"candidates": [{"content": {"parts": [
+                    {"text": json.dumps(reply, ensure_ascii=False)}
+                ]}}]}, ensure_ascii=False).encode()
+        self.assertEqual(w.enrich_korean_summaries(
+            [item], "key", requester=lambda req, timeout: Fake(),
+            image_loader=lambda url: ("image/png", "AQIDBA==")), 0)
+        self.assertNotIn("keyPoints", item)
+
     def test_korean_api_disabled_by_default(self):
         original = story(15)
         def no_network(*args, **kwargs):
