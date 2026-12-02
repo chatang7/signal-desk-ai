@@ -361,22 +361,115 @@ def collect_community(now: dt.datetime) -> list[dict]:
 
 
 def choose_news(steam: list[dict], youtube: list[dict], max_stories=MAX_STORIES) -> list[dict]:
-    pool = sorted(steam + youtube,
-                  key=lambda x: (score_item(x), x["published"]), reverse=True)
+    """Updates first, then one official stream, without repeating stream notices."""
+    ranked = sorted(steam + youtube,
+                    key=lambda x: (score_item(x), x["published"]), reverse=True)
     chosen, ids = [], set()
-    # Keep both the game notices and official stream coverage whenever available.
-    for preferred in ("steam", "youtube"):
-        match = next((x for x in pool if x["source"] == preferred), None)
-        if match is not None and len(chosen) < max_stories:
-            chosen.append(match)
-            ids.add(match["id"])
-    for item in pool:
-        if len(chosen) >= max_stories:
-            break
-        if item["id"] not in ids:
+    def add(item):
+        if item and item["id"] not in ids and len(chosen) < max_stories:
             chosen.append(item)
             ids.add(item["id"])
-    return sorted(chosen, key=lambda x: (score_item(x), x["published"]), reverse=True)
+
+    # Two actual game updates are more useful than two announcements for one stream.
+    updates = [x for x in ranked if x["source"] == "steam"
+               and x["category"] != "공식 방송·공지"]
+    streams = [x for x in ranked if x["source"] == "youtube"
+               and x["category"] == "공식 방송"]
+    for item in updates[:2]:
+        add(item)
+    if streams:
+        add(streams[0])
+    for item in ranked:
+        add(item)
+    return chosen
+
+
+def korean_headline(item: dict) -> str:
+    authored = clean(item.get("koreanTitle"), 45)
+    if len(re.findall(r"[가-힣]", authored)) >= 5:
+        return authored
+    title = clean(item.get("title"), 170)
+    t = title.casefold()
+    if ("trait" in t and "ego" in t) or ("keyword" in t and "synerg" in t):
+        return "인격 특성 키워드·E.G.O 시너지 변경"
+    if "schemacraft" in t or "도상구축" in title:
+        return "도상구축의 향후 개선 방향"
+    if "known issues" in t or "hotfix" in t:
+        return "추가 오류 및 핫픽스 일정"
+    if "livestream scheduled" in t:
+        match = re.search(r"nov\.?\s*(\d+)", t)
+        return f"11월 {match.group(1)}일 공식 방송 예고" if match else "공식 생방송 일정 예고"
+    if ("scheduled" in t and "update" in t) or "정기 업데이트" in title:
+        match = re.search(r"dec\.?\s*(\d+)", t)
+        return f"12월 {match.group(1)}일 정기 업데이트" if match else "정기 업데이트 예고"
+    if "roadmap" in t or "로드맵" in title:
+        return "프로젝트 문 개발 로드맵 발표"
+    if "identity" in t or "인격" in title:
+        return "신규 인격 관련 공식 안내"
+    if "ego" in t or "e.g.o" in t:
+        return "E.G.O 관련 공식 안내"
+    if "event" in t or "이벤트" in title:
+        return "림버스 컴퍼니 이벤트 소식"
+    if re.search(r"[\uac00-\ud7a3]{5,}", title):
+        cleaned = re.sub(r"\[[^\]]{1,30}\]", "", title).strip()
+        return clean(cleaned, 45)
+    return "공식 업데이트 안내" if item.get("source") == "steam" else "공식 영상 공개"
+
+
+def korean_summary(item: dict) -> str:
+    """Short evidence-constrained Korean fallback; never copy raw English text."""
+    factual = clean(item.get("summary"), 800)
+    # Successful AI summaries must be Korean and explicitly labeled as such.
+    if (item.get("summaryMethod") == "Gemini 근거 대조 한국어 요약"
+            and len(re.findall(r"[가-힣]", factual)) >= 10):
+        return clean(factual, 115)
+    t = (clean(item.get("title"), 170) + " " + factual).casefold()
+    if item.get("source") == "youtube":
+        return "프로젝트 문 공식 영상이 공개됐어. 방송의 실제 발언은 원문 영상을 확인해야 해."
+    if "threadspinning tier 5" in t and ("every 2 weeks" in t or "every two weeks" in t):
+        return "E.G.O 동기화 5단계가 일괄이 아닌 2주 간격으로 순차 적용될 예정이라고 안내했어."
+    if "known issues" in t or "hotfix" in t:
+        return "최근 버전의 추가 오류와 수정 예정 사항이 공지됐어. 적용 시간은 공식 공지를 확인해."
+    if "livestream scheduled" in t or "i will be hosting a livestream" in t:
+        return "공식 생방송이 예고됐어. 향후 계획에 관한 설명을 예고했지만 실제 발언은 영상에서 확인해야 해."
+    if "schemacraft" in t or "도상구축" in t:
+        return "도상구축 개선 방향에 관한 공식 소식이야. 실제 변경 사항은 후속 공지로 확인해야 해."
+    if ("scheduled" in t and "update" in t) or "정기 업데이트" in t:
+        return "정기 업데이트 공지가 나왔어. 세부 내용이 이미지 중심이면 원문 이미지에서 확인해야 해."
+    if "synerg" in t or "ego" in t:
+        return "E.G.O 관련 변경을 예고했어. 적용 대상과 세부 일정은 원문을 확인해야 해."
+    if "identity" in t or "인격" in t:
+        return "인격 관련 변경 사항이 공지됐어. 실제 적용 범위는 공식 공지 기준으로 확인해."
+    return "공식 소식이 게시됐어. 확인되지 않은 세부 내용은 덧붙이지 않고 원문을 연결했어."
+
+
+def korean_community_topic(post: dict) -> str:
+    """Discussion title paraphrase, never a quote or community-wide sentiment."""
+    title = clean(post.get("title"), 140)
+    t = title.casefold()
+    if "kr fans" in t and "en fans" in t:
+        return "방송을 둘러싼 한국·해외 팬의 반응 차이를 논의한 글"
+    if "pr man" in t or "communication" in t:
+        return "제작사의 소통 방식에 관한 토론"
+    if "ryoshu" in t or "료슈" in title:
+        return "료슈 관련 설정 해석을 논의한 글"
+    if "stream" in t or "방송" in title:
+        return "공식 방송에 관한 팬 토론"
+    if "ego" in t or "identity" in t:
+        return "E.G.O·인격 변화에 관한 팬 토론"
+    if "patch" in t or "update" in t:
+        return "최근 업데이트를 다룬 팬 토론"
+    if len(re.findall(r"[가-힣]", title)) >= 6:
+        return clean(title, 60)
+    return "Steam·Reddit에서 공개된 팬 토론"
+
+
+def pick_community(community: list[dict]) -> list[dict]:
+    def score(post):
+        t = str(post.get("title", "")).lower()
+        return (8 if "kr fans" in t and "en fans" in t else 0) + (
+            5 if re.search(r"stream|broadcast|update|patch|ego|identity|roadmap", t) else 0)
+    return sorted(community, key=score, reverse=True)[:MAX_COMMUNITY]
 
 
 def enrich_korean_summaries(
