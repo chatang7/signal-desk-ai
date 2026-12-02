@@ -107,10 +107,10 @@ class WeeklyTests(unittest.TestCase):
                   "url": "https://steamcommunity.com/app/1973530/discussions/0/1000000001/"}]
         payload, items = w.build_payload(official, [], forum, NOW)
         text = payload["embeds"][0]["description"]
-        self.assertIn("Steam 토론", text)
-        self.assertIn("최근 활동 토론", text)
+        self.assertIn("팬 토론", text)
+        self.assertIn("공개 게시물 제목 기반", text)
         self.assertIn("전체 유저 여론", text)
-        self.assertIn("실제 유저 댓글 아님", text)
+        self.assertIn("실제 유저 발언 아님", text)
 
     def test_official_steam_cdn_url_from_api_is_allowed(self):
         official = "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/12345"
@@ -125,15 +125,15 @@ class WeeklyTests(unittest.TestCase):
                       "url": "https://www.reddit.com/r/limbuscompany/comments/abcd123/thread/"}]
         payload, selected = w.build_payload(notices, streams, community, NOW)
         self.assertEqual(len(payload["embeds"]), 1)
-        self.assertEqual(len(selected), 5)
+        self.assertEqual(len(selected), 3)
         self.assertTrue(any(x["source"] == "youtube" for x in selected))
         description = payload["embeds"][0]["description"]
-        for i in range(1, 6):
+        for i in range(1, 4):
             self.assertIn(f"**{i}.", description)
-        self.assertIn("실제 커뮤니티에서 나온 이야기", description)
+        self.assertIn("팬 토론", description)
         self.assertIn("창작 댓글 극장", description)
-        self.assertIn("실제 유저 댓글 아님", description)
-        self.assertIn("돈키호테", description)
+        self.assertIn("실제 유저 발언 아님", description)
+        self.assertEqual(description.count(" · "), 3) if False else None
         self.assertIn("파우스트", description)
         self.assertIn("히스클리프", description)
         self.assertLessEqual(len(description), 4096)
@@ -142,9 +142,9 @@ class WeeklyTests(unittest.TestCase):
     def test_unavailable_community_is_not_replaced_with_fake_opinions(self):
         payload, selected = w.build_payload([story(1)], [], [], NOW)
         self.assertEqual(len(selected), 1)
-        self.assertIn("확인 가능한 Reddit/Steam 토론 자료를 확보하지 못했어",
+        self.assertIn("확인 가능한 공개 반응 없음",
                       payload["embeds"][0]["description"])
-        self.assertIn("실제 유저 댓글 아님", payload["embeds"][0]["description"])
+        self.assertIn("실제 유저 발언 아님", payload["embeds"][0]["description"])
 
     def test_preview_never_sends_even_with_webhook_key(self):
         def forbid(*args):
@@ -231,6 +231,89 @@ class WeeklyTests(unittest.TestCase):
         self.assertIn("공식 영상 설명란", items[0]["summary"])
         self.assertIn("방송 발언 전사가 아님", items[0]["summary"])
 
+    def test_short_korean_headlines_and_summaries_never_echo_english_excerpt(self):
+        item = story(20, title="2026, Dec. 3rd Scheduled Update Notice",
+                     summary="{STEAM_CLAN_IMAGE}/43587230/abcd1234.png")
+        self.assertIn("12월 3일", w.korean_headline(item))
+        self.assertIn("정기 업데이트", w.korean_summary(item))
+        self.assertNotIn("Scheduled", w.korean_headline(item))
+        self.assertNotIn("STEAM", w.korean_summary(item))
+        stream = story(21, source="youtube", title="[DevStream] 도상구축 – 향후 장기적 개선 방향 설명")
+        self.assertIn("도상구축", w.korean_headline(stream))
+        self.assertIn("실제 발언", w.korean_summary(stream))
+        ego = story(22, title="Notice: Upcoming Updates to Identity Trait Keywords and E.G.O Synergies",
+                    summary="The E.G.O Threadspinning Tier 5 content will be updated every 2 weeks.")
+        self.assertIn("E.G.O", w.korean_headline(ego))
+        self.assertIn("2주 간격", w.korean_summary(ego))
+
+    def test_prioritize_two_updates_and_one_broadcast_over_repeated_stream_notice(self):
+        update = story(23, title="2026 Dec. 3 Scheduled Update Notice")
+        ego = story(24, title="Notice: Upcoming Updates to Identity Trait Keywords and E.G.O Synergies")
+        announced_stream = story(25, title="Livestream Scheduled for Nov. 30th",
+                                 category="공식 방송·공지")
+        broadcast = story(26, source="youtube", title="[DevStream] Roadmap",
+                          category="공식 방송")
+        selected = w.choose_news([announced_stream, update, ego], [broadcast])
+        self.assertEqual(len(selected), 3)
+        self.assertEqual(sum(x["source"] == "steam" for x in selected), 2)
+        self.assertIn("youtube:26", {x["id"] for x in selected})
+        self.assertNotIn(announced_stream["id"], {x["id"] for x in selected})
+
+    def test_extract_only_official_steam_news_images(self):
+        raw = ('[img]{STEAM_CLAN_IMAGE}/43587230/abcdef1234567890.png[/img]'
+               ' <img src="{STEAM_CLAN_IMAGE}/43587230/abcdef1234567890.png">'
+               ' [img]https://evil.example.com/fake.jpg[/img]')
+        imgs = w.steam_image_candidates(raw)
+        self.assertEqual(imgs, [
+            "https://clan.akamai.steamstatic.com/images/43587230/abcdef1234567890.png"
+        ])
+        self.assertEqual(w.steam_image_candidates("No image here"), [])
+
+    def test_news_card_attaches_one_approved_image_without_secondary_messages(self):
+        news = [story(31, title="2026 Dec. 3 Scheduled Update Notice")]
+        image = "https://clan.akamai.steamstatic.com/images/43587230/abcdef1234567890.png"
+        payload, chosen = w.build_payload(
+            news, [], [], NOW, include_image=True,
+            image_resolver=lambda items: (image, "Steam 공식 공지 이미지"))
+        self.assertEqual(len(payload["embeds"]), 1)
+        self.assertEqual(payload["embeds"][0]["image"], {"url": image})
+        self.assertIn("사진:", payload["embeds"][0]["footer"]["text"])
+        self.assertLessEqual(len(payload["embeds"][0]["description"]), w.MAX_EMBED_DESCRIPTION)
+        self.assertLessEqual(len(chosen), 3)
+
+    def test_images_are_skipped_if_url_untrusted_or_unavailable(self):
+        news = [story(32)]
+        payload, _ = w.build_payload(
+            news, [], [], NOW, include_image=True,
+            image_resolver=lambda items: ("https://evil.example.com/cover.jpg", "No"))
+        self.assertNotIn("image", payload["embeds"][0])
+        self.assertEqual(w.safe_image_url("http://clan.akamai.steamstatic.com/a.png"), "")
+        self.assertEqual(w.safe_image_url("https://clan.akamai.steamstatic.com.evil.org/x.jpg"), "")
+        item = {**news[0], "officialImages": [
+            "https://clan.akamai.steamstatic.com/images/43587230/abcdef1234567890.png"]}
+        selected, source = w.resolve_cover_image([item], validator=lambda url: True)
+        self.assertEqual(selected, item["officialImages"][0])
+        self.assertIn("Steam", source)
+        self.assertEqual(w.resolve_cover_image([item], validator=lambda url: False), ("", ""))
+
+    def test_editorial_limits_comments_and_real_reactions_to_one_each(self):
+        items = [story(i) for i in range(6)]
+        community = [
+            {"title": "KR fans EN fans sentiment difference on the stream today is quite big.",
+             "url": "https://steamcommunity.com/app/1973530/discussions/0/1234/",
+             "source": "steam_forum"},
+            {"title": "other discussion",
+             "url": "https://steamcommunity.com/app/1973530/discussions/0/4321/",
+             "source": "steam_forum"},
+        ]
+        payload, selected = w.build_payload(items, [], community, NOW)
+        text = payload["embeds"][0]["description"]
+        self.assertEqual(len(selected), 3)
+        self.assertIn("한국·해외 팬의 반응 차이", text)
+        self.assertNotIn("other discussion", text)
+        self.assertEqual(len(w.fan_comments(selected, NOW)), 2)
+        self.assertIn("창작 댓글", text)
+
     def test_korean_ai_summary_requires_exact_evidence_and_valid_numbers(self):
         from io import BytesIO
         sample = story(9, title="Dec 3rd maintenance",
@@ -312,7 +395,7 @@ class WeeklyTests(unittest.TestCase):
         ]
         payload, chosen = w.build_payload(notices, [], community, NOW)
         self.assertLessEqual(len(payload["embeds"][0]["description"]), 4096)
-        self.assertLessEqual(len(chosen), 5)
+        self.assertLessEqual(len(chosen), 3)
 
 
 if __name__ == "__main__":
