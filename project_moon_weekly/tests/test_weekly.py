@@ -206,6 +206,93 @@ class WeeklyTests(unittest.TestCase):
         self.assertFalse(w.within_week(NOW-dt.timedelta(days=9), NOW))
         self.assertFalse(w.within_week(NOW+dt.timedelta(days=1), NOW))
 
+    def test_steam_image_placeholders_are_removed_from_news_excerpt(self):
+        text = ("[img]{STEAM_CLAN_IMAGE}/43587230/image.png[/img] "
+                "{STEAM_CLAN_IMAGE}/43587230/second.webp "
+                "[b]Balance[/b] changes are listed below.")
+        cleaned = w.clean(text)
+        self.assertNotIn("STEAM_CLAN_IMAGE", cleaned)
+        self.assertNotIn(".png", cleaned)
+        self.assertIn("Balance changes", cleaned)
+
+    def test_youtube_official_description_is_not_a_transcript(self):
+        xml = b'''<feed xmlns="http://www.w3.org/2005/Atom"
+            xmlns:yt="http://www.youtube.com/xml/schemas/2015"
+            xmlns:media="http://search.yahoo.com/mrss/">
+            <entry><title>[DevStream] Future content</title>
+            <yt:videoId>abcde123456</yt:videoId>
+            <published>2026-12-03T10:00:00+00:00</published>
+            <media:group><media:description>Official stream announcement:
+              Future content direction and plans for the game's management
+              will be discussed. These are official description details.
+            </media:description></media:group></entry></feed>'''
+        items = w.collect_youtube(NOW, fetcher=lambda url: xml)
+        self.assertEqual(len(items), 1)
+        self.assertIn("공식 영상 설명란", items[0]["summary"])
+        self.assertIn("방송 발언 전사가 아님", items[0]["summary"])
+
+    def test_korean_ai_summary_requires_exact_evidence_and_valid_numbers(self):
+        from io import BytesIO
+        sample = story(9, title="Dec 3rd maintenance",
+                       summary="The official patch will fix an issue with skill targeting. "
+                               "Maintenance is scheduled for December 3rd.")
+        excerpt = sample["summary"][:49]
+        summary = "공식 공지에 따르면 스킬 조준 문제를 수정하는 패치가 예정되어 있어요."
+        response = json.dumps({"summaries": [{
+            "id": sample["id"], "summary": summary,
+            "evidence": excerpt
+        }]}, ensure_ascii=False)
+        wrapper = {"candidates": [{"content": {"parts": [{"text": response}]}}]}
+        class MockResponse:
+            def __enter__(self):
+                return self
+            def __exit__(self, *args):
+                return False
+            def read(self, limit):
+                return json.dumps(wrapper, ensure_ascii=False).encode()
+        calls = []
+        def fake(req, timeout=0):
+            calls.append(req)
+            return MockResponse()
+        self.assertEqual(w.enrich_korean_summaries([sample], "test-key", requester=fake), 1)
+        self.assertEqual(sample["summary"], summary)
+        self.assertEqual(len(calls), 1)
+
+    def test_korean_summary_rejects_fake_evidence_and_invented_benchmark(self):
+        sample = story(10, summary="The official update adjusts one character skill.")
+        sample_id = sample["id"]
+        first = json.dumps({"summaries": [{
+            "id": sample_id,
+            "summary": "공식 공지에서 확인되지 않은 성능 27퍼센트 향상이 발표됐다고 합니다.",
+            "evidence": sample["summary"][:35]
+        }]}, ensure_ascii=False)
+        second = json.dumps({"summaries": [{
+            "id": sample_id, "summary": "공식 공지가 스킬 조정을 언급하고 있어요.",
+            "evidence": "Unrelated made-up evidence phrase"
+        }]}, ensure_ascii=False)
+        class MockResponse:
+            def __init__(self, data):
+                self.data = data
+            def __enter__(self):
+                return self
+            def __exit__(self, *args):
+                return False
+            def read(self, limit):
+                return json.dumps({"candidates": [{"content": {"parts": [
+                    {"text": self.data}]}}]}, ensure_ascii=False).encode()
+        for text in (first, second):
+            original = dict(sample)
+            self.assertEqual(
+                w.enrich_korean_summaries([original], "test-key",
+                    requester=lambda req, timeout=0: MockResponse(text)), 0)
+            self.assertEqual(original["summary"], sample["summary"])
+
+    def test_korean_api_disabled_by_default(self):
+        original = story(15)
+        def no_network(*args, **kwargs):
+            raise AssertionError("No request permitted")
+        self.assertEqual(w.enrich_korean_summaries([original], "", requester=no_network), 0)
+
     def test_message_mentions_are_neutralized(self):
         item = story(2, title="Urgent @everyone announcement",
                      summary="This update mentions @here and <@123456>.")
