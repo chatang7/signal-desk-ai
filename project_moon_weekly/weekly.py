@@ -672,82 +672,75 @@ def resolve_cover_image(stories: list[dict], validator=confirm_official_image) -
 
 def build_payload(
     steam: list[dict], youtube: list[dict], community: list[dict],
-    now: dt.datetime,
+    now: dt.datetime, include_image: bool = False, image_resolver=None,
 ) -> tuple[dict | None, list[dict]]:
     chosen = choose_news(steam, youtube)
     if not chosen:
         return None, []
     since = (now - dt.timedelta(days=7)).strftime("%m.%d")
     until = now.strftime("%m.%d")
-    sections = [
-        f"**취재 범위:** {since}–{until} KST · 공식 공지/영상 확인",
-        "**가시춘 한마디:** 이번 주 홍원 주변에서 무슨 소란이 있었는지 추려봤어. "
-        "공식 발표와 팬들의 이야기는 섞지 않을 테니까.",
-    ]
-    for idx, story in enumerate(chosen, 1):
-        overview = clean(story["summary"], 260)
-        label = story["category"]
-        date = story["timestamp"].strftime("%m.%d")
-        if story["source"] == "youtube":
-            factual = overview
-        else:
-            factual = (overview if overview else
-                       "공식 공지의 발표 사실은 확인했지만, 본문이 이미지 중심이라 "
-                       "자동 추출로는 세부 변경사항을 확인하지 못했어. 공식 이미지를 직접 확인해 줘.")
-        why = ("공식 영상 확인이 필요하며, 방송 제목을 발표 내용 전체로 해석하면 안 됨."
-               if story["source"] == "youtube" else
-               "방송 예고와 실제 방송 발언은 다르니 영상과 후속 공식 공지를 확인해야 함."
-               if label == "공식 방송·공지" else
-               "업데이트 범위·적용 날짜·이용자 영향은 공식 공지 원문 기준으로 판단해야 함.")
-        sections.append(
-            f"**{idx}. [{label}] {clean(story['title'], 105)}** · {date}\n"
-            f"{factual}\n"
-            f"*확인할 점:* {why}\n"
-            f"[공식 원문]({story['url']})"
-        )
-    if community:
-        sections.append(
-            "**💭 실제 커뮤니티에서 나온 이야기 — 공개 토론 제목 기준**\n"
-            "아래는 Reddit 게시물 또는 Steam 최근 활동 토론에서 확인한 화제야. "
-            "전체 유저 여론, 실제 댓글 인용이나 찬반 비율을 뜻하지 않아.\n"
-            + "\n".join(
-                f"• {'Steam 토론' if x.get('source') == 'steam_forum' else 'Reddit'}: "
-                f"[{clean(x['title'], 90)}]({x['url']})"
-                for x in community[:MAX_COMMUNITY]
+
+    def compose(items: list[dict]) -> str:
+        entries = []
+        for idx, story in enumerate(items, 1):
+            headline = korean_headline(story)
+            factual = korean_summary(story)
+            date = story["timestamp"].strftime("%m.%d")
+            category = "방송" if story["source"] == "youtube" else "공지"
+            url = story["url"]
+            entries.append(
+                f"**{idx}. [{category}] {headline}** · {date}\n"
+                f"{factual} [공식 원문]({url})"
             )
+        rows = ["**이번 주 핵심만 추렸어.**"]
+        rows.extend(entries)
+
+        relevant = pick_community(community)
+        if relevant:
+            x = relevant[0]
+            title = korean_community_topic(x)
+            rows.append(
+                "**💬 팬 토론 (공개 게시물 제목 기반)**\n"
+                f"[{title}]({x['url']}) · 전체 이용자 여론은 아님"
+            )
+        else:
+            rows.append("**💬 팬 토론:** 확인 가능한 공개 반응 없음")
+
+        voices = fan_comments(items, now)
+        rows.append(
+            "**🎭 창작 댓글 — 실제 유저 발언 아님**\n"
+            + "\n".join(f"**{clean(name, 23)}:** {clean(line, 80)}"
+                        for name, line in voices)
         )
-    else:
-        sections.append(
-            "**💭 실제 커뮤니티 반응:** 이번 회차에는 확인 가능한 Reddit/Steam 토론 "
-            "자료를 확보하지 못했어. 여론을 추측해서 채우지는 않을게."
-        )
-    voices = fan_comments(chosen, now)
-    sections.append(
-        "**🎭 창작 댓글 극장 — AI가 연출한 비공식 대사, 실제 유저 댓글 아님**\n"
-        + "\n".join(f"**{clean(name, 36)}:** {clean(line, 145)}" for name, line in voices)
-    )
-    # One cohesive editorial article inside ONE Discord embed.
-    description = "\n\n".join(sections)
+        return "\n\n".join(rows)
+
+    description = compose(chosen)
+    # Keep article and source links intact; reduce story count rather than cut links.
+    while len(description) > MAX_EMBED_DESCRIPTION and len(chosen) > 1:
+        chosen = chosen[:-1]
+        description = compose(chosen)
     if len(description) > MAX_EMBED_DESCRIPTION:
-        # Preserve opening, key sources, and clear boundary between fact and fiction;
-        # shorten individual official summaries before dropping references.
-        def shortened(s: str) -> str:
-            return s[:MAX_EMBED_DESCRIPTION]
-        # Prefer removing the least important official sections, not the labels.
-        while len(description) > MAX_EMBED_DESCRIPTION and len(chosen) > 1:
-            chosen.pop()
-            return build_payload(chosen, [], community, now)
-        description = shortened(description)
+        # Every component is already bounded. Fail closed rather than truncating a link.
+        raise ValueError("Project Moon editorial exceeds concise Discord budget")
+
+    embed = {
+        "title": f"🌸 가시춘의 홍원 주간 보고 | {since}–{until}",
+        "description": description,
+        "color": 0xB76D9B,
+        "footer": {
+            "text": "비공식 팬 브리핑 · 공식 공지/영상, 실제 토론, 창작 댓글 분리"
+        },
+    }
+    if include_image:
+        finder = image_resolver if image_resolver is not None else resolve_cover_image
+        image_url, image_source = finder(chosen)
+        if safe_image_url(image_url):
+            embed["image"] = {"url": image_url}
+            embed["footer"]["text"] += " · 사진: " + clean(image_source, 36)
     payload = {
         "username": WEBHOOK_USERNAME,
-        "content": f"🌸 **프로젝트 문 주간 보고 · {week_key(now)}**\n"
-                   "공식 업데이트, 방송, 팬 커뮤니티의 이번 주 이슈를 한 편으로 정리했어.",
-        "embeds": [{
-            "title": f"가시춘의 홍원 주간 보고 | {since}–{until}",
-            "description": description,
-            "color": 0xB76D9B,
-            "footer": {"text": "비공식 팬 브리핑 · 실제 반응과 창작 댓글을 구분해 표기"}
-        }],
+        "content": f"🌸 **프로젝트 문 주간 보고 · {week_key(now)}**",
+        "embeds": [embed],  # ONE compact article, with at most ONE image.
         "allowed_mentions": {"parse": []},
         "tts": False,
     }
