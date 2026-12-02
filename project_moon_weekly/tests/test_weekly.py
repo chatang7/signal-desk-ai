@@ -109,7 +109,7 @@ class WeeklyTests(unittest.TestCase):
         text = payload["embeds"][0]["description"]
         self.assertIn("팬 토론", text)
         self.assertIn("공개 게시물 제목 기반", text)
-        self.assertIn("전체 유저 여론", text)
+        self.assertIn("전체 이용자 여론은 아님", text)
         self.assertIn("실제 유저 발언 아님", text)
 
     def test_official_steam_cdn_url_from_api_is_allowed(self):
@@ -131,9 +131,9 @@ class WeeklyTests(unittest.TestCase):
         for i in range(1, 4):
             self.assertIn(f"**{i}.", description)
         self.assertIn("팬 토론", description)
-        self.assertIn("창작 댓글 극장", description)
+        self.assertIn("창작 댓글", description)
         self.assertIn("실제 유저 발언 아님", description)
-        self.assertEqual(description.count(" · "), 3) if False else None
+        self.assertLessEqual(len(w.fan_comments(selected, NOW)), 2)
         self.assertIn("파우스트", description)
         self.assertIn("히스클리프", description)
         self.assertLessEqual(len(description), 4096)
