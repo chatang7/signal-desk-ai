@@ -175,6 +175,38 @@ class WeeklyTests(unittest.TestCase):
         self.assertEqual(len(sent), 1)
         self.assertEqual(len(state["history"]), 1)
 
+    def test_explicit_one_time_revised_issue_posts_once_without_changing_weekly_cap(self):
+        state = w.empty_state()
+        state["lastWeek"] = w.week_key(NOW)
+        state["history"] = [{"week": w.week_key(NOW), "at": NOW.isoformat(),
+                             "messageId": "1577644535998062684", "ids": ["steam:old"]}]
+        sent = []
+        def fake_sender(url, payload):
+            sent.append(payload)
+            return "1577644535998062999"
+        secret = "https://discord.com/api/webhooks/12345678/test_token"
+        prior_count = len(state["history"])
+        item = story(77, title="2026 Dec. 3 Scheduled Update Notice")
+        first = w.process(NOW, state, [item], [], [], secret=secret, preview=False,
+                          sender=fake_sender, special_edition=w.ONE_TIME_EDITION)
+        self.assertEqual(first["status"], "sent")
+        self.assertEqual(len(sent), 1)
+        self.assertEqual(len(state["history"]), prior_count + 1)
+        self.assertEqual(state["history"][-1]["edition"], w.ONE_TIME_EDITION)
+        self.assertEqual(state["lastWeek"], w.week_key(NOW))
+        duplicate = w.process(NOW, state, [item], [], [], secret=secret, preview=False,
+                              sender=fake_sender, special_edition=w.ONE_TIME_EDITION)
+        self.assertEqual(duplicate["status"], "edition_already_sent")
+        normal = w.process(NOW, state, [item], [], [], secret=secret, preview=False,
+                           sender=fake_sender)
+        self.assertEqual(normal["status"], "already_sent")
+        self.assertEqual(len(sent), 1)
+        self.assertEqual(len(state["history"]), prior_count + 1)
+
+    def test_one_time_send_requires_separate_authorization(self):
+        with patch.dict(w.os.environ, {"PROJECT_MOON_ALLOW_SEND": "1"}, clear=True):
+            self.assertEqual(w.main(["--one-time-send"]), 1)
+
     def test_unconfirmed_delivery_does_not_write_weekly_state(self):
         state = w.empty_state()
         def fail(*args):
