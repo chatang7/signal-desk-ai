@@ -74,7 +74,7 @@ def clean(raw: object, limit: int = 500) -> str:
     text = re.sub(r"\{STEAM_CLAN_IMAGE\}/[^\s\]\[]+", " ", text, flags=re.I)
     text = re.sub(r"https?://[^\s]+\.(?:jpe?g|png|webp|gif)(?:\?[^\s]+)?", " ", text, flags=re.I)
     text = html.unescape(re.sub(r"<[^>]+>", " ", text))
-    text = re.sub(r"\[(?:/?[a-z]+)(?:=[^]]+)?\]", " ", text, flags=re.I)
+    text = re.sub(r"\[/?(?:b|i|u|url|img|quote|h1|h2|h3|list|spoiler|table|tr|td|previewyoutube)(?:=[^]]+)?\]", " ", text, flags=re.I)
     text = re.sub(r"\s+", " ", text)
     text = UNTRUSTED.sub("@ 멘션", text)
     return text.strip()[:limit]
@@ -214,10 +214,11 @@ def collect_youtube(now: dt.datetime, fetcher=fetch) -> list[dict]:
         when = parse_date(xmltext(entry, atom + "published"))
         if not within_week(when, now):
             continue
-        title = clean(xmltext(entry, atom + "title"), 170)
+        source_title = xmltext(entry, atom + "title")
+        title = clean(source_title, 170)
         if not title:
             continue
-        cat = "공식 방송" if OFFICIAL_BROADCAST.search(title) else "공식 영상"
+        cat = "공식 방송" if OFFICIAL_BROADCAST.search(source_title) else "공식 영상"
         # RSS does not provide an independently verified transcript.
         explanation = ("공식 방송 영상이 게시됨. 자동 수집 데이터로는 방송 중 개별 발언의 "
                        "사실 여부를 확인할 수 없어 구체적 발언은 요약하지 않음."
