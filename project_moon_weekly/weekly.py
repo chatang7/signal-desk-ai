@@ -409,15 +409,13 @@ def choose_news(steam: list[dict], youtube: list[dict], max_stories=MAX_STORIES)
     for item in updates[:max_stories]:
         if item["id"] not in {x["id"] for x in chosen}:
             chosen.append(item)
-    if streams and len(chosen) >= 2:
+    if streams:
         # Include broadcast only if we obtained specific reportable details.
         specific = next((x for x in streams if x.get("verifiedBroadcastPoints")), None)
-        if specific:
-            chosen[-1] = specific
-    elif streams and len(chosen) < max_stories:
-        specific = next((x for x in streams if x.get("verifiedBroadcastPoints")), None)
-        if specific:
+        if specific and len(chosen) < max_stories:
             chosen.append(specific)
+        elif specific and chosen:
+            chosen[-1] = specific
     return chosen[:max_stories]
 
 
