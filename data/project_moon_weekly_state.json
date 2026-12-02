@@ -1,5 +1,18 @@
 {
   "schema": "project-moon-weekly-v1",
-  "lastWeek": "",
-  "history": []
+  "lastWeek": "2026-W49",
+  "history": [
+    {
+      "week": "2026-W49",
+      "at": "2026-12-02T20:16:07.575029+09:00",
+      "messageId": "1577644535998062684",
+      "ids": [
+        "steam:1850460852997361",
+        "youtube:L4UMpV5eVfQ",
+        "steam:1850460852998168",
+        "steam:1850460852985051",
+        "steam:1850460852984423"
+      ]
+    }
+  ]
 }
