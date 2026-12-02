@@ -45,7 +45,7 @@ jobs:
       - name: Preview Project Moon report without sending
         run: python project_moon_weekly/weekly.py
       - name: Preview substantive Korean facts from official text and images (no send)
-        if: ${{ github.event_name == 'push' && github.event.head_commit.message == 'diagnose-project-moon-ai-fact-extraction-once-20261202' }}
+        if: ${{ github.event_name == 'push' && github.event.head_commit.message == 'verify-project-moon-per-article-facts-once-20261202' }}
         env:
           PROJECT_MOON_GEMINI_API_KEY: ${{ secrets.PROJECT_MOON_GEMINI_API_KEY || secrets.GEMINI_API_KEY }}
           PROJECT_MOON_ALLOW_AI_PREVIEW: '1'
