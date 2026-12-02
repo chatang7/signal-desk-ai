@@ -48,7 +48,7 @@ jobs:
         if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.send_now) }}
         env:
           PROJECT_MOON_DISCORD_WEBHOOK_URL: ${{ secrets.PROJECT_MOON_DISCORD_WEBHOOK_URL }}
-          PROJECT_MOON_GEMINI_API_KEY: ${{ secrets.PROJECT_MOON_GEMINI_API_KEY }}
+          PROJECT_MOON_GEMINI_API_KEY: ${{ secrets.PROJECT_MOON_GEMINI_API_KEY || secrets.GEMINI_API_KEY }}
           PROJECT_MOON_ALLOW_SEND: '1'
         run: python project_moon_weekly/weekly.py --send
       - name: Save only the Project Moon weekly delivery ledger
