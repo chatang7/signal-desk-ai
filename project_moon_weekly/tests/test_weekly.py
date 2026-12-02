@@ -1,0 +1,199 @@
+"""Offline tests. No Reddit, Steam, YouTube or Discord network is contacted."""
+import datetime as dt
+import importlib.util
+import json
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+SOURCE = Path(__file__).resolve().parents[1] / "weekly.py"
+SPEC = importlib.util.spec_from_file_location("project_moon_weekly", SOURCE)
+w = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(w)
+NOW = dt.datetime(2026, 12, 6, 20, 23, tzinfo=w.KST)
+
+
+def story(ident, source="steam", category=None, age=1, title=None, summary=None):
+    date = NOW - dt.timedelta(days=age)
+    return {
+        "id": f"{source}:{ident}",
+        "source": source,
+        "category": category or ("공식 업데이트" if source == "steam" else "공식 방송"),
+        "title": title or f"Project Moon update {ident}",
+        "summary": summary or "Official change description with concrete patch context.",
+        "url": (f"https://store.steampowered.com/news/app/1973530/view/{ident}"
+                if source == "steam" else f"https://www.youtube.com/watch?v=aaaaaaaa{ident:03d}"),
+        "published": date.isoformat(),
+        "timestamp": date,
+    }
+
+
+class WeeklyTests(unittest.TestCase):
+    def test_no_official_updates_means_no_fabricated_digest(self):
+        result = w.process(NOW, w.empty_state(), [], [], [], preview=True)
+        self.assertEqual(result["status"], "no_official_news")
+
+    def test_official_steam_news_parsed_without_guessing_dates(self):
+        fresh = NOW - dt.timedelta(days=2)
+        older = NOW - dt.timedelta(days=10)
+        packet = {"appnews": {"newsitems": [
+            {"gid": "100", "title": "2026 Winter Update",
+             "contents": "Added new content and fixed <b>several bugs</b>.",
+             "date": fresh.timestamp(),
+             "url": "https://store.steampowered.com/news/app/1973530/view/100"},
+            {"gid": "old", "title": "Older patch",
+             "contents": "Old", "date": older.timestamp(),
+             "url": "https://store.steampowered.com/news/app/1973530/view/old"},
+            {"gid": "evil", "title": "Fake external notice",
+             "contents": "Bad link", "date": fresh.timestamp(),
+             "url": "https://evil.example.net/phishing"},
+        ]}}
+        with patch.object(w, "fetch", return_value=json.dumps(packet).encode()) as f:
+            items = w.collect_steam(NOW, fetcher=f)
+        self.assertEqual(len(items), 1)
+        self.assertIn("fixed several bugs", items[0]["summary"])
+        self.assertEqual(items[0]["id"], "steam:100")
+
+    def test_youtube_video_rss_does_not_claim_it_read_the_transcript(self):
+        xml = b'''<feed xmlns="http://www.w3.org/2005/Atom"
+            xmlns:yt="http://www.youtube.com/xml/schemas/2015">
+            <entry><title>[DevStream] New upcoming roadmap</title>
+            <yt:videoId>abcde123456</yt:videoId>
+            <published>2026-12-03T10:00:00+00:00</published></entry>
+            <entry><title>old PV</title><yt:videoId>abcde654321</yt:videoId>
+            <published>2026-11-01T10:00:00+00:00</published></entry>
+            </feed>'''
+        items = w.collect_youtube(NOW, fetcher=lambda url: xml)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["category"], "공식 방송")
+        self.assertIn("확인할 수 없어", items[0]["summary"])
+        self.assertEqual(items[0]["url"], "https://www.youtube.com/watch?v=abcde123456")
+
+    def test_reddit_posts_are_from_public_community_not_generated_quotes(self):
+        xml = b'''<feed xmlns="http://www.w3.org/2005/Atom">
+          <entry><title>Players discuss the new patch</title>
+          <published>2026-12-04T00:00:00+00:00</published>
+          <link href="https://www.reddit.com/r/limbuscompany/comments/abcd123/thread/" /></entry>
+          <entry><title>Phishing link</title>
+          <published>2026-12-04T00:00:00+00:00</published>
+          <link href="https://bad.example.com/comments/abc" /></entry></feed>'''
+        items = w.collect_reddit(NOW, fetcher=lambda url: xml)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["title"], "Players discuss the new patch")
+
+    def test_reddit_failure_is_optional(self):
+        with patch.object(w, "fetch", side_effect=OSError("blocked")) as f:
+            self.assertEqual(w.collect_reddit(NOW, fetcher=f), [])
+
+    def test_weekly_post_is_one_discord_message_with_multiple_official_items(self):
+        notices = [story(i, title=f"Update No {i} for players") for i in range(5)]
+        streams = [story(8, "youtube", title="[DevStream] Roadmap")]
+        community = [{"title": "Players discuss roadmap",
+                      "url": "https://www.reddit.com/r/limbuscompany/comments/abcd123/thread/"}]
+        payload, selected = w.build_payload(notices, streams, community, NOW)
+        self.assertEqual(len(payload["embeds"]), 1)
+        self.assertEqual(len(selected), 5)
+        self.assertTrue(any(x["source"] == "youtube" for x in selected))
+        description = payload["embeds"][0]["description"]
+        for i in range(1, 6):
+            self.assertIn(f"**{i}.", description)
+        self.assertIn("실제 커뮤니티 반응", description)
+        self.assertIn("창작 댓글 극장", description)
+        self.assertIn("실제 유저 댓글 아님", description)
+        self.assertIn("돈키호테", description)
+        self.assertIn("파우스트", description)
+        self.assertIn("히스클리프", description)
+        self.assertLessEqual(len(description), 4096)
+        self.assertEqual(payload["allowed_mentions"], {"parse": []})
+
+    def test_unavailable_community_is_not_replaced_with_fake_opinions(self):
+        payload, selected = w.build_payload([story(1)], [], [], NOW)
+        self.assertEqual(len(selected), 1)
+        self.assertIn("확인 가능한 Reddit 게시물을 확보하지 못했어",
+                      payload["embeds"][0]["description"])
+        self.assertIn("실제 유저 댓글 아님", payload["embeds"][0]["description"])
+
+    def test_preview_never_sends_even_with_webhook_key(self):
+        def forbid(*args):
+            raise AssertionError("Preview must never send")
+        state = w.empty_state()
+        result = w.process(NOW, state, [story(1)], [], [], secret="not-used",
+                           preview=True, sender=forbid)
+        self.assertEqual(result["status"], "preview")
+        self.assertEqual(state, w.empty_state())
+
+    def test_real_send_is_once_per_korean_iso_week(self):
+        state = w.empty_state()
+        sent = []
+        def fake(url, payload):
+            sent.append(payload)
+            return "123456789012345678"
+        key = "https://discord.com/api/webhooks/123456789/secure_token"
+        result = w.process(NOW, state, [story(1), story(2)], [], [],
+                           secret=key, preview=False, sender=fake)
+        self.assertEqual(result["status"], "sent")
+        self.assertEqual(result["stories"], 2)
+        self.assertEqual(len(sent), 1)
+        self.assertEqual(state["lastWeek"], w.week_key(NOW))
+        self.assertEqual(len(state["history"]), 1)
+        repeated = w.process(NOW+dt.timedelta(minutes=30), state, [story(3)], [], [],
+                             secret=key, preview=False, sender=fake)
+        self.assertEqual(repeated["status"], "already_sent")
+        self.assertEqual(len(sent), 1)
+        self.assertEqual(len(state["history"]), 1)
+
+    def test_unconfirmed_delivery_does_not_write_weekly_state(self):
+        state = w.empty_state()
+        def fail(*args):
+            raise RuntimeError("Discord timeout")
+        with self.assertRaises(RuntimeError):
+            w.process(NOW, state, [story(1)], [], [],
+                      secret="https://discord.com/api/webhooks/123456789/token",
+                      preview=False, sender=fail)
+        self.assertEqual(state["history"], [])
+        self.assertEqual(state["lastWeek"], "")
+
+    def test_input_link_domains_and_webhook_are_strict(self):
+        self.assertTrue(w.official_url(
+            "https://store.steampowered.com/news/app/1973530/view/1", "steam"))
+        self.assertFalse(w.official_url("https://steamcommunity.com.evil.com/news", "steam"))
+        self.assertFalse(w.official_url("http://www.youtube.com/watch?v=abc", "youtube"))
+        self.assertFalse(w.official_url("https://reddit.com/r/other/comments/abc", "reddit"))
+        for bad in (
+            "https://discord.com.evil.org/api/webhooks/123/token",
+            "http://discord.com/api/webhooks/123/token",
+            "https://discord.com/api/webhooks/123/token?extra=1",
+        ):
+            with self.assertRaises(ValueError):
+                w.webhook_endpoint(bad)
+
+    def test_only_verified_dates_are_used(self):
+        self.assertFalse(w.within_week(None, NOW))
+        self.assertTrue(w.within_week(NOW-dt.timedelta(days=6), NOW))
+        self.assertFalse(w.within_week(NOW-dt.timedelta(days=9), NOW))
+        self.assertFalse(w.within_week(NOW+dt.timedelta(days=1), NOW))
+
+    def test_message_mentions_are_neutralized(self):
+        item = story(2, title="Urgent @everyone announcement",
+                     summary="This update mentions @here and <@123456>.")
+        payload, _ = w.build_payload([item], [], [], NOW)
+        rendered = json.dumps(payload, ensure_ascii=False)
+        self.assertNotIn("@everyone", rendered)
+        self.assertNotIn("@here", rendered)
+        self.assertNotIn("<@123456>", rendered)
+
+    def test_long_editorial_stays_within_discord_embed_budget(self):
+        notices = [story(i, title="PATCH "*40, summary="This is the official patch text. "*45)
+                   for i in range(10)]
+        community = [
+            {"title": "Discussion "*25,
+             "url": f"https://www.reddit.com/r/limbuscompany/comments/abcd{i}/thread/"}
+            for i in range(5)
+        ]
+        payload, chosen = w.build_payload(notices, [], community, NOW)
+        self.assertLessEqual(len(payload["embeds"][0]["description"]), 4096)
+        self.assertLessEqual(len(chosen), 5)
+
+
+if __name__ == "__main__":
+    unittest.main()
