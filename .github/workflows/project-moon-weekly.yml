@@ -1,0 +1,83 @@
+name: Project Moon weekly Discord briefing
+
+on:
+  schedule:
+    # Every Sunday at 20:23 Korea Standard Time (UTC 11:23).
+    - cron: '23 11 * * 0'
+    # Backup execution at 20:53 KST if GitHub misses the first schedule.
+    # The independent ISO-week ledger prevents another normal send.
+    - cron: '53 11 * * 0'
+  workflow_dispatch:
+    inputs:
+      send_now:
+        description: 'Send a real weekly Project Moon briefing to its separate Discord webhook'
+        type: boolean
+        default: false
+        required: false
+  push:
+    branches: [main]
+    paths:
+      - 'project_moon_weekly/**'
+      - '.github/workflows/project-moon-weekly.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: project-moon-weekly-discord
+  cancel-in-progress: false
+
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Use Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test isolated weekly bot
+        run: python -m unittest discover -s project_moon_weekly/tests -p 'test_*.py' -v
+      - name: Preview Project Moon report without sending
+        run: python project_moon_weekly/weekly.py
+      - name: Send one weekly Project Moon Discord article
+        if: \${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.send_now) }}
+        env:
+          PROJECT_MOON_DISCORD_WEBHOOK_URL: \${{ secrets.PROJECT_MOON_DISCORD_WEBHOOK_URL }}
+          PROJECT_MOON_ALLOW_SEND: '1'
+        run: python project_moon_weekly/weekly.py --send
+      - name: Save only the Project Moon weekly delivery ledger
+        if: \${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.send_now) }}
+        run: |
+          if git diff --quiet -- data/project_moon_weekly_state.json; then
+            echo "No Project Moon message sent; delivery record unchanged"
+            exit 0
+          fi
+          git config user.name "project-moon-weekly-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          snapshot="$(mktemp)"
+          cp data/project_moon_weekly_state.json "$snapshot"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            cp "$snapshot" data/project_moon_weekly_state.json
+            if git diff --quiet -- data/project_moon_weekly_state.json; then
+              echo "Project Moon ledger already up to date"
+              rm -f "$snapshot"
+              exit 0
+            fi
+            git add data/project_moon_weekly_state.json
+            git commit -m "chore: record weekly Project Moon Discord post [skip ci]"
+            if git push origin main; then
+              rm -f "$snapshot"
+              exit 0
+            fi
+            echo "Concurrent repository update; retry $attempt/3"
+            sleep "$attempt"
+          done
+          rm -f "$snapshot"
+          exit 1
