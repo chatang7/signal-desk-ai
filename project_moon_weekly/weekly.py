@@ -207,10 +207,12 @@ def collect_steam(now: dt.datetime, fetcher=fetch) -> list[dict]:
         title = clean(item.get("title"), 170)
         if not title:
             continue
-        desc = clean(item.get("contents"), 850)
+        desc = clean(item.get("contents"), 2400)
         results.append({
             "id": "steam:" + str(item.get("gid") or url),
-            "source": "steam", "category": "공식 방송·공지" if OFFICIAL_BROADCAST.search(title) else "공식 업데이트",
+            "source": "steam", "category": "공식 방송·공지" if re.search(
+                r"livestream|live stream|live broadcast|생방송|방송 예정|방송 안내", title, re.I)
+                else "공식 업데이트",
             "title": title, "summary": desc, "url": url,
             "officialImages": steam_image_candidates(str(item.get("contents") or "")),
             "published": when.isoformat(), "timestamp": when,
@@ -561,7 +563,7 @@ def enrich_korean_summaries(
     loader = image_loader if image_loader is not None else load_verified_notice_image
     image_parts = []
     for item in stories[:MAX_STORIES]:
-        excerpt = clean(item.get("summary"), 1050)
+        excerpt = clean(item.get("summary"), 2300)
         title = clean(item.get("title"), 160)
         if not title:
             continue
