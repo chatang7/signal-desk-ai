@@ -51,16 +51,8 @@ jobs:
           PROJECT_MOON_GEMINI_API_KEY: ${{ secrets.PROJECT_MOON_GEMINI_API_KEY || secrets.GEMINI_API_KEY }}
           PROJECT_MOON_ALLOW_SEND: '1'
         run: python project_moon_weekly/weekly.py --send
-      - name: Send one user-requested compact Korean Project Moon edition
-        if: ${{ github.event_name == 'push' && github.event.head_commit.message == 'send-project-moon-compact-korean-once-20261202' }}
-        env:
-          PROJECT_MOON_DISCORD_WEBHOOK_URL: ${{ secrets.PROJECT_MOON_DISCORD_WEBHOOK_URL }}
-          PROJECT_MOON_GEMINI_API_KEY: ${{ secrets.PROJECT_MOON_GEMINI_API_KEY || secrets.GEMINI_API_KEY }}
-          PROJECT_MOON_ALLOW_SEND: '1'
-          PROJECT_MOON_ALLOW_ONE_TIME: '1'
-        run: python project_moon_weekly/weekly.py --one-time-send
       - name: Save only the Project Moon weekly delivery ledger
-        if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.send_now) || (github.event_name == 'push' && github.event.head_commit.message == 'send-project-moon-compact-korean-once-20261202') }}
+        if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.send_now) }}
         run: |
           if git diff --quiet -- data/project_moon_weekly_state.json; then
             echo "No Project Moon message sent; delivery record unchanged"
