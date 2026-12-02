@@ -112,7 +112,8 @@ def official_url(url: str, kind: str) -> bool:
         if p.scheme != "https" or p.username or p.password or p.port not in (None, 443):
             return False
         if kind == "steam":
-            return host in {"store.steampowered.com", "steamcommunity.com"}
+            return host in {"store.steampowered.com", "steamcommunity.com",
+                            "steamstore-a.akamaihd.net"}
         if kind == "youtube":
             return host in {"www.youtube.com", "youtube.com"}
         if kind == "reddit":
@@ -156,6 +157,10 @@ def collect_steam(now: dt.datetime, fetcher=fetch) -> list[dict]:
         when = parse_date(item.get("date"))
         url = str(item.get("url") or "")
         if not within_week(when, now) or not official_url(url, "steam"):
+            continue
+        feed_name = str(item.get("feedname") or "").lower()
+        # Steam news API also exposes third-party editorial feeds. Only official announcements.
+        if feed_name and "steam_community_announcements" not in feed_name:
             continue
         title = clean(item.get("title"), 170)
         if not title:
