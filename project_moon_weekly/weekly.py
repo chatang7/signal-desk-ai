@@ -46,6 +46,8 @@ WEBHOOK_USERNAME = "[가시춘의 홍원 주간 보고]"
 MAX_STORIES = 3
 MAX_COMMUNITY = 1
 MAX_FAN_COMMENTS = 2
+# One user-requested replacement-format test this week. Permanently guarded by the ledger.
+ONE_TIME_EDITION = "2026-12-02-compact-korean-illustrated"
 MAX_EMBED_DESCRIPTION = 1500  # concise weekly editorial, Discord accepts 4096
 HEADERS = {
     "User-Agent": "ProjectMoonWeeklyBrief/1.0 (+public editorial RSS reader)",
@@ -784,9 +786,13 @@ def process(
     now: dt.datetime, state: dict, steam: list[dict], youtube: list[dict],
     community: list[dict], secret: str = "", preview: bool = True, sender=post,
     include_image: bool = False,
+    special_edition: str = "",
 ) -> dict:
     key = week_key(now)
-    if not preview and state.get("lastWeek") == key:
+    if not preview and special_edition:
+        if any(entry.get("edition") == special_edition for entry in state.get("history", [])):
+            return {"status": "edition_already_sent", "stories": 0}
+    elif not preview and state.get("lastWeek") == key:
         return {"status": "already_sent", "stories": 0}
     payload, chosen = build_payload(steam, youtube, community, now,
                                     include_image=include_image)
@@ -802,17 +808,24 @@ def process(
         return {"status": "missing_webhook", "stories": 0}
     message_id = sender(webhook_endpoint(secret), payload)
     state["lastWeek"] = key
-    state["history"].append({
+    entry = {
         "week": key, "at": now.isoformat(), "messageId": message_id,
         "ids": [x["id"] for x in chosen],
-    })
+    }
+    if special_edition:
+        entry["edition"] = special_edition
+    state["history"].append(entry)
     state["history"] = state["history"][-52:]
     return {"status": "sent", "stories": len(chosen)}
 
 
 def main(argv: list[str] | None = None) -> int:
     args = list(sys.argv[1:] if argv is None else argv)
-    send = "--send" in args
+    special_send = "--one-time-send" in args
+    send = "--send" in args or special_send
+    if special_send and os.environ.get("PROJECT_MOON_ALLOW_ONE_TIME") != "1":
+        print("One-time Project Moon send blocked: explicit authorization required")
+        return 1
     # Extra authorization prevents any accidental production post on a code push.
     if send and os.environ.get("PROJECT_MOON_ALLOW_SEND") != "1":
         print("Project Moon send blocked: explicit workflow permission missing")
@@ -820,7 +833,7 @@ def main(argv: list[str] | None = None) -> int:
     now = now_kst()
     state = load_state()
     # Backup scheduled event must not consume model API calls or resend a weekly issue.
-    if send and state.get("lastWeek") == week_key(now):
+    if send and not special_send and state.get("lastWeek") == week_key(now):
         print("Project Moon status: already_sent (0 stories)")
         return 0
     inputs = {}
@@ -842,7 +855,8 @@ def main(argv: list[str] | None = None) -> int:
     output = process(now, state, inputs["steam"], inputs["youtube"],
                      inputs["community"],
                      secret=os.environ.get("PROJECT_MOON_DISCORD_WEBHOOK_URL", ""),
-                     preview=not send, include_image=True)
+                     preview=not send, include_image=True,
+                     special_edition=ONE_TIME_EDITION if special_send else "")
     if output["status"] == "preview":
         body = output["message"]["embeds"][0]["description"]
         image = output["message"]["embeds"][0].get("image", {}).get("url", "")
