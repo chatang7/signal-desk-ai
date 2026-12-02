@@ -456,18 +456,26 @@ def load_state(path: Path = STATE_FILE) -> dict:
 
 
 def fan_comments(chosen: list[dict], now: dt.datetime) -> list[tuple[str, str]]:
-    """Original fan-fiction personas, not game dialogue or real user quotations."""
+    """Three original, distinct character-voice fan comments, not player quotes."""
     if not chosen:
         return []
-    headline = clean(chosen[0]["title"], 49)
-    templates = [
-        ("돈키호테 · 열혈", f"이런 소식이라니! 『{headline}』부터 살펴보겠소. 정확한 일정은 공지를 따르겠소!"),
-        ("파우스트 · 분석", "공지와 실제 적용 결과는 별개입니다. 변경 사항의 범위부터 검증하겠습니다."),
-        ("히스클리프 · 직설", "떠들썩한 제목보단 실제로 뭐가 달라지는지가 중요하지. 나오면 확인하면 돼."),
-    ]
-    # Stable weekly rotation without copying real players' comments.
-    n = now.isocalendar().week % len(templates)
-    return templates[n:] + templates[:n]
+    first = clean(chosen[0]["title"], 42)
+    second = clean(chosen[min(1, len(chosen) - 1)]["title"], 42)
+    third = clean(chosen[min(2, len(chosen) - 1)]["title"], 42)
+    if now.isocalendar().week % 2:
+        comments = [
+            ("돈키호테 · 열혈", f"『{first}』이라니, 이 어찌 가만있을 소식이겠소! 다만 진정한 변화는 정식 공지로 확인해야 하오!"),
+            ("파우스트 · 분석", f"『{second}』은 발표와 적용 결과를 구분할 필요가 있습니다. 아직 확인되지 않은 부분은 판단을 보류하죠."),
+            ("히스클리프 · 직설", f"『{third}』? 말만 거창해서야 소용없지. 직접 플레이해 보면 금방 알게 될 거야."),
+        ]
+    else:
+        comments = [
+            ("돈키호테 · 열혈", f"『{first}』라니! 다음 주도 소식이 넘쳐흐르겠구려. 일정만큼은 확실히 챙겨두겠소!"),
+            ("파우스트 · 분석", f"『{second}』의 핵심은 검증 가능한 변경 범위입니다. 제목보다 원문 조건을 먼저 보겠습니다."),
+            ("히스클리프 · 직설", f"『{third}』도 좋지만, 실제로 바뀌는 게 뭔지부터 봐야지. 기대는 그 다음이야."),
+        ]
+    n = now.isocalendar().week % len(comments)
+    return comments[n:] + comments[:n]
 
 
 def build_payload(
