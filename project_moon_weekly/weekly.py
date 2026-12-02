@@ -167,6 +167,16 @@ def collect_steam(now: dt.datetime, fetcher=fetch) -> list[dict]:
             "title": title, "summary": desc, "url": url,
             "published": when.isoformat(), "timestamp": when,
         })
+    if rows and not results:
+        sample = []
+        for raw in rows[:4]:
+            stamp = parse_date(raw.get("date"))
+            url = str(raw.get("url") or "")
+            sample.append({"date": stamp.isoformat() if stamp else "missing",
+                           "host": urllib.parse.urlsplit(url).hostname or "",
+                           "headline": clean(raw.get("title"), 70)})
+        print("Project Moon Steam diagnostics: " + json.dumps(
+            {"raw_count": len(rows), "samples": sample}, ensure_ascii=False))
     return results
 
 
@@ -222,7 +232,9 @@ def collect_reddit(now: dt.datetime, fetcher=fetch) -> list[dict]:
                     continue
                 seen.add(url)
                 results.append({"title": title, "url": url, "published": when.isoformat()})
-        except (OSError, ValueError, ET.ParseError, TimeoutError):
+        except (OSError, ValueError, ET.ParseError, TimeoutError) as exc:
+            kind = "HTTP " + str(exc.code) if isinstance(exc, urllib.error.HTTPError) else type(exc).__name__
+            print("Project Moon Reddit feed unavailable: " + kind)
             continue
     return sorted(results, key=lambda x: x["published"], reverse=True)
 
