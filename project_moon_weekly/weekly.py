@@ -463,7 +463,7 @@ def korean_summary(item: dict) -> str:
         if verified:
             return "\n".join("• " + p for p in verified)
     title = clean(item.get("title"), 170)
-    original = clean(item.get("summary"), 900)
+    original = clean(item.get("summary"), 2300)
     t = (title + " " + original).casefold()
     # Text-only fallback is permitted only when the announcement *itself*
     # supplies a verifiable decision, not an empty statement of intention.
@@ -559,6 +559,12 @@ def enrich_korean_summaries(
     """
     if not api_key or not stories:
         return 0
+    if len(stories) > 1:
+        # Images dominate multi-item prompts: one source per request prevents
+        # the model from silently omitting most of a weekly briefing.
+        return sum(enrich_korean_summaries(
+            [item], api_key, requester=requester, image_loader=image_loader)
+                   for item in stories[:MAX_STORIES])
     docs, image_ids = [], set()
     loader = image_loader if image_loader is not None else load_verified_notice_image
     image_parts = []
@@ -572,7 +578,7 @@ def enrich_korean_summaries(
                      "official_url": item.get("url", "")})
         if item.get("source") != "steam":
             continue
-        for url in item.get("officialImages", [])[:2]:
+        for url in item.get("officialImages", [])[:4]:
             if len(image_parts) >= 8:
                 break
             try:
