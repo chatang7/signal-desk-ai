@@ -576,26 +576,98 @@ def load_state(path: Path = STATE_FILE) -> dict:
 
 
 def fan_comments(chosen: list[dict], now: dt.datetime) -> list[tuple[str, str]]:
-    """Three original, distinct character-voice fan comments, not player quotes."""
+    """Two rotating, clearly invented reactions (not real reviews or game dialogue)."""
     if not chosen:
         return []
-    first = clean(chosen[0]["title"], 42)
-    second = clean(chosen[min(1, len(chosen) - 1)]["title"], 42)
-    third = clean(chosen[min(2, len(chosen) - 1)]["title"], 42)
-    if now.isocalendar().week % 2:
-        comments = [
-            ("돈키호테 · 열혈", f"『{first}』이라니, 이 어찌 가만있을 소식이겠소! 다만 진정한 변화는 정식 공지로 확인해야 하오!"),
-            ("파우스트 · 분석", f"『{second}』은 발표와 적용 결과를 구분할 필요가 있습니다. 아직 확인되지 않은 부분은 판단을 보류하죠."),
-            ("히스클리프 · 직설", f"『{third}』? 말만 거창해서야 소용없지. 직접 플레이해 보면 금방 알게 될 거야."),
-        ]
-    else:
-        comments = [
-            ("돈키호테 · 열혈", f"『{first}』라니! 다음 주도 소식이 넘쳐흐르겠구려. 일정만큼은 확실히 챙겨두겠소!"),
-            ("파우스트 · 분석", f"『{second}』의 핵심은 검증 가능한 변경 범위입니다. 제목보다 원문 조건을 먼저 보겠습니다."),
-            ("히스클리프 · 직설", f"『{third}』도 좋지만, 실제로 바뀌는 게 뭔지부터 봐야지. 기대는 그 다음이야."),
-        ]
-    n = now.isocalendar().week % len(comments)
-    return comments[n:] + comments[:n]
+    headline = korean_headline(chosen[0])
+    voices = [
+        ("돈키호테 · 열혈", f"『{headline}』이라니! 공지가 더욱 기다려지는구려!"),
+        ("파우스트 · 분석", "발표와 실제 적용은 구분해야 합니다. 원문부터 확인하겠습니다."),
+        ("히스클리프 · 직설", "떠드는 건 됐고, 플레이에서 뭐가 달라질지 보면 되겠지."),
+    ]
+    rotate = now.isocalendar().week % len(voices)
+    return (voices[rotate:] + voices[:rotate])[:MAX_FAN_COMMENTS]
+
+
+OFFICIAL_IMAGE_HOSTS = {
+    "clan.akamai.steamstatic.com", "cdn.cloudflare.steamstatic.com",
+    "shared.fastly.steamstatic.com", "shared.steamstatic.com",
+    "i.ytimg.com", "img.youtube.com",
+}
+
+
+def safe_image_url(url: str) -> str:
+    """Only trusted official Steam/YouTube image endpoints."""
+    try:
+        p = urllib.parse.urlsplit(url)
+        host = (p.hostname or "").lower()
+        if (p.scheme != "https" or p.username or p.password or
+                host not in OFFICIAL_IMAGE_HOSTS or p.port not in (None, 443) or
+                p.fragment or len(url) > 500):
+            return ""
+        if not re.search(r"\.(?:png|jpg|jpeg|webp)(?:$|[?])", p.path, re.I):
+            return ""
+        return url
+    except (TypeError, ValueError):
+        return ""
+
+
+class OfficialImageRedirectGuard(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if not safe_image_url(newurl):
+            raise ValueError("Untrusted image redirect")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+def confirm_official_image(url: str) -> bool:
+    if not safe_image_url(url):
+        return False
+    try:
+        opener = urllib.request.build_opener(OfficialImageRedirectGuard())
+        headers = {"User-Agent": HEADERS["User-Agent"],
+                   "Accept": "image/jpeg,image/png,image/webp"}
+        try:
+            req = urllib.request.Request(url, headers=headers, method="HEAD")
+            with opener.open(req, timeout=6) as resp:
+                mime = (resp.headers.get("Content-Type") or "").split(";")[0].lower().strip()
+                length = resp.headers.get("Content-Length")
+                return (bool(safe_image_url(resp.geturl())) and
+                        mime in {"image/png", "image/jpeg", "image/webp"} and
+                        (not length or (length.isdecimal() and int(length) <= 8_000_000)))
+        except urllib.error.HTTPError as err:
+            if err.code not in (403, 405, 406, 501):
+                return False
+        # Some Steam image CDNs reject HEAD; request a tiny range, not a download.
+        get = urllib.request.Request(
+            url, headers={**headers, "Range": "bytes=0-31"}, method="GET")
+        with opener.open(get, timeout=6) as resp:
+            mime = (resp.headers.get("Content-Type") or "").split(";")[0].lower().strip()
+            length = resp.headers.get("Content-Length")
+            return (bool(safe_image_url(resp.geturl())) and
+                    mime in {"image/png", "image/jpeg", "image/webp"} and
+                    (not length or (length.isdecimal() and int(length) <= 8_000_000)))
+    except (OSError, TypeError, ValueError, TimeoutError):
+        return False
+
+
+def resolve_cover_image(stories: list[dict], validator=confirm_official_image) -> tuple[str, str]:
+    """Actual article picture > official YouTube thumbnail > Steam store cover."""
+    candidates = []
+    for x in stories:
+        if x.get("source") == "steam":
+            for url in x.get("officialImages", [])[:2]:
+                candidates.append((url, "Steam 공식 공지 이미지"))
+    for x in stories:
+        if x.get("source") == "youtube":
+            video_id = str(x.get("id") or "").removeprefix("youtube:")
+            if re.fullmatch(r"[\w-]{11}", video_id):
+                candidates.append((f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg",
+                                   "공식 YouTube 방송 썸네일"))
+    candidates.append((GAME_HEADER_ART, "림버스 컴퍼니 공식 Steam 대표 이미지"))
+    for image, label in candidates[:8]:
+        if safe_image_url(image) and validator(image):
+            return image, label
+    return "", ""
 
 
 def build_payload(
