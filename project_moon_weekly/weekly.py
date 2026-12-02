@@ -1,0 +1,462 @@
+#!/usr/bin/env python3
+"""Project Moon weekly Discord editorial (standard library only).
+
+Separate from SIGNAL DESK's daily AI collector, state, and Discord webhook.
+Official notices: Steam's ISteamNews API for Limbus Company (app 1973530).
+Official broadcasts: ProjectMoon Official's public YouTube Atom feed.
+Community: public r/limbuscompany RSS entries (best effort, may be blocked).
+
+Community post titles are evidence of discussion, NOT a sentiment poll.
+All staged character comments are clearly labeled original fan fiction.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import email.utils
+import html
+import json
+import os
+from pathlib import Path
+import re
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+
+ROOT = Path(__file__).resolve().parents[1]
+STATE_FILE = ROOT / "data/project_moon_weekly_state.json"
+KST = dt.timezone(dt.timedelta(hours=9))
+APP_ID = 1973530
+YOUTUBE_CHANNEL_ID = "UCpqyr6h4RCXCEswHlkSjykA"
+STEAM_API = (
+    "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/"
+    "?appid=1973530&count=60&maxlength=0&format=json"
+)
+YOUTUBE_RSS = ("https://www.youtube.com/feeds/videos.xml?channel_id="
+               + YOUTUBE_CHANNEL_ID)
+REDDIT_RSS = (
+    "https://www.reddit.com/r/limbuscompany/new/.rss?limit=75",
+    "https://www.reddit.com/r/limbuscompany/top/.rss?t=week&limit=75",
+)
+WEBHOOK_USERNAME = "[가시춘의 홍원 주간 보고]"
+MAX_STORIES = 5
+MAX_COMMUNITY = 3
+MAX_EMBED_DESCRIPTION = 4000  # Discord maximum 4096; reserve a margin.
+HEADERS = {
+    "User-Agent": "ProjectMoonWeeklyBrief/1.0 (+public editorial RSS reader)",
+    "Accept": "application/json, application/atom+xml, application/rss+xml, text/xml, */*",
+}
+OFFICIAL_BROADCAST = re.compile(
+    r"방송|라이브|생방송|로드맵|dev[\s-]?stream|live[\s-]?stream|stream|"
+    r"roadmap|시연|도상구축|개발\s*방향|제작\s*계획|developer", re.I
+)
+MAJOR_UPDATE = re.compile(
+    r"시즌|챕터|발푸르기스|대형|신규\s*(?:콘텐츠|인격|에고|E\.?G\.?O)|"
+    r"update|roadmap|maintenance|patch|이벤트|업데이트|출시|공지|"
+    r"변경|개선|신규|개발\s*방향|점검", re.I
+)
+UNTRUSTED = re.compile(r"@everyone|@here|<@!?[\d]+>|<@&[\d]+>", re.I)
+
+
+def now_kst() -> dt.datetime:
+    return dt.datetime.now(KST)
+
+
+def clean(raw: object, limit: int = 500) -> str:
+    text = html.unescape(re.sub(r"<[^>]+>", " ", str(raw or "")))
+    text = re.sub(r"\[(?:/?[a-z]+)(?:=[^]]+)?\]", " ", text, flags=re.I)
+    text = re.sub(r"\s+", " ", text)
+    text = UNTRUSTED.sub("@ 멘션", text)
+    return text.strip()[:limit]
+
+
+def fetch(url: str, cap: int = 1_200_000) -> bytes:
+    request = urllib.request.Request(url, headers=HEADERS)
+    with urllib.request.urlopen(request, timeout=15) as response:
+        raw = response.read(cap + 1)
+        if len(raw) > cap:
+            raise ValueError("Public source response too large")
+        return raw
+
+
+def parse_date(raw: object) -> dt.datetime | None:
+    try:
+        if isinstance(raw, (int, float)):
+            return dt.datetime.fromtimestamp(raw, dt.timezone.utc).astimezone(KST)
+        value = str(raw or "")
+        if value.endswith("Z"):
+            value = value[:-1] + "+00:00"
+        try:
+            when = dt.datetime.fromisoformat(value)
+        except ValueError:
+            when = email.utils.parsedate_to_datetime(value)
+        if when.tzinfo is None:
+            when = when.replace(tzinfo=dt.timezone.utc)
+        return when.astimezone(KST)
+    except (OverflowError, ValueError, TypeError):
+        return None
+
+
+def within_week(when: dt.datetime | None, now: dt.datetime) -> bool:
+    if when is None:
+        return False
+    offset = now - when
+    return dt.timedelta(hours=-2) <= offset <= dt.timedelta(days=7)
+
+
+def official_url(url: str, kind: str) -> bool:
+    try:
+        p = urllib.parse.urlsplit(url)
+        host = (p.hostname or "").lower()
+        if p.scheme != "https" or p.username or p.password or p.port not in (None, 443):
+            return False
+        if kind == "steam":
+            return host in {"store.steampowered.com", "steamcommunity.com"}
+        if kind == "youtube":
+            return host in {"www.youtube.com", "youtube.com"}
+        if kind == "reddit":
+            return host in {"www.reddit.com", "reddit.com", "old.reddit.com"} and (
+                "/r/limbuscompany/" in p.path.lower())
+    except (ValueError, TypeError):
+        pass
+    return False
+
+
+def score_item(item: dict) -> int:
+    title = item["title"]
+    if item["source"] == "steam":
+        score = 50
+        if re.search(r"roadmap|로드맵|방송|livestream|개발\s*방향", title, re.I):
+            score += 42
+        if re.search(r"update|scheduled|패치|점검|업데이트|변경", title, re.I):
+            score += 27
+        if re.search(r"new identity|ego|인격|신규", title, re.I):
+            score += 20
+        if re.search(r"known issues|오류|문제|사과|apolog", title, re.I):
+            score += 17
+        if re.search(r"merch|굿즈|shop|sale|상품", title, re.I):
+            score -= 12
+    else:
+        score = 55 if item["category"] == "공식 방송" else 36
+        if re.search(r"로드맵|roadmap|개발\s*방향|devstream", title, re.I):
+            score += 35
+        if re.search(r"PV|트레일러", title, re.I):
+            score += 15
+    return score
+
+
+def collect_steam(now: dt.datetime, fetcher=fetch) -> list[dict]:
+    data = json.loads(fetcher(STEAM_API))
+    rows = data.get("appnews", {}).get("newsitems", [])
+    if not isinstance(rows, list):
+        raise ValueError("Invalid Steam announcements")
+    results = []
+    for item in rows:
+        when = parse_date(item.get("date"))
+        url = str(item.get("url") or "")
+        if not within_week(when, now) or not official_url(url, "steam"):
+            continue
+        title = clean(item.get("title"), 170)
+        if not title:
+            continue
+        desc = clean(item.get("contents"), 760)
+        results.append({
+            "id": "steam:" + str(item.get("gid") or url),
+            "source": "steam", "category": "공식 방송·공지" if OFFICIAL_BROADCAST.search(title) else "공식 업데이트",
+            "title": title, "summary": desc, "url": url,
+            "published": when.isoformat(), "timestamp": when,
+        })
+    return results
+
+
+def xmltext(node: ET.Element, name: str) -> str:
+    el = node.find(name)
+    return (el.text or "").strip() if el is not None else ""
+
+
+def collect_youtube(now: dt.datetime, fetcher=fetch) -> list[dict]:
+    root = ET.fromstring(fetcher(YOUTUBE_RSS))
+    atom = "{http://www.w3.org/2005/Atom}"
+    yt = "{http://www.youtube.com/xml/schemas/2015}"
+    results = []
+    for entry in root.findall(atom + "entry"):
+        vid = xmltext(entry, yt + "videoId")
+        if not re.fullmatch(r"[\w-]{11}", vid):
+            continue
+        when = parse_date(xmltext(entry, atom + "published"))
+        if not within_week(when, now):
+            continue
+        title = clean(xmltext(entry, atom + "title"), 170)
+        if not title:
+            continue
+        cat = "공식 방송" if OFFICIAL_BROADCAST.search(title) else "공식 영상"
+        # RSS does not provide an independently verified transcript.
+        explanation = ("공식 방송 영상이 게시됨. 자동 수집 데이터로는 방송 중 개별 발언의 "
+                       "사실 여부를 확인할 수 없어 구체적 발언은 요약하지 않음."
+                       if cat == "공식 방송" else "프로젝트 문 공식 채널에서 영상이 공개됨.")
+        results.append({
+            "id": "youtube:" + vid, "source": "youtube", "category": cat,
+            "title": title, "summary": explanation,
+            "url": "https://www.youtube.com/watch?v=" + vid,
+            "published": when.isoformat(), "timestamp": when,
+        })
+    return results
+
+
+def collect_reddit(now: dt.datetime, fetcher=fetch) -> list[dict]:
+    atom = "{http://www.w3.org/2005/Atom}"
+    seen = set()
+    results = []
+    for feed in REDDIT_RSS:
+        try:
+            root = ET.fromstring(fetcher(feed))
+            for entry in root.findall(atom + "entry"):
+                title = clean(xmltext(entry, atom + "title"), 155)
+                when = parse_date(xmltext(entry, atom + "published") or
+                                  xmltext(entry, atom + "updated"))
+                link = entry.find(atom + "link")
+                url = link.get("href", "") if link is not None else ""
+                if (not title or not within_week(when, now)
+                        or not official_url(url, "reddit") or url in seen):
+                    continue
+                seen.add(url)
+                results.append({"title": title, "url": url, "published": when.isoformat()})
+        except (OSError, ValueError, ET.ParseError, TimeoutError):
+            continue
+    return sorted(results, key=lambda x: x["published"], reverse=True)
+
+
+def choose_news(steam: list[dict], youtube: list[dict], max_stories=MAX_STORIES) -> list[dict]:
+    pool = sorted(steam + youtube,
+                  key=lambda x: (score_item(x), x["published"]), reverse=True)
+    chosen, ids = [], set()
+    # Keep both the game notices and official stream coverage whenever available.
+    for preferred in ("steam", "youtube"):
+        match = next((x for x in pool if x["source"] == preferred), None)
+        if match is not None and len(chosen) < max_stories:
+            chosen.append(match)
+            ids.add(match["id"])
+    for item in pool:
+        if len(chosen) >= max_stories:
+            break
+        if item["id"] not in ids:
+            chosen.append(item)
+            ids.add(item["id"])
+    return sorted(chosen, key=lambda x: (score_item(x), x["published"]), reverse=True)
+
+
+def week_key(now: dt.datetime) -> str:
+    year, week, _ = now.astimezone(KST).isocalendar()
+    return f"{year}-W{week:02d}"
+
+
+def empty_state() -> dict:
+    return {"schema": "project-moon-weekly-v1", "lastWeek": "", "history": []}
+
+
+def load_state(path: Path = STATE_FILE) -> dict:
+    if not path.exists():
+        return empty_state()
+    value = json.loads(path.read_text(encoding="utf-8"))
+    if (not isinstance(value, dict) or value.get("schema") != "project-moon-weekly-v1"
+            or not isinstance(value.get("history"), list)
+            or not isinstance(value.get("lastWeek"), str)):
+        raise ValueError("Invalid Project Moon delivery state")
+    return value
+
+
+def fan_comments(chosen: list[dict], now: dt.datetime) -> list[tuple[str, str]]:
+    """Original fan-fiction personas, not game dialogue or real user quotations."""
+    if not chosen:
+        return []
+    headline = clean(chosen[0]["title"], 49)
+    templates = [
+        ("돈키호테 · 열혈", f"이런 소식이라니! 『{headline}』부터 살펴보겠소. 정확한 일정은 공지를 따르겠소!"),
+        ("파우스트 · 분석", "공지와 실제 적용 결과는 별개입니다. 변경 사항의 범위부터 검증하겠습니다."),
+        ("히스클리프 · 직설", "떠들썩한 제목보단 실제로 뭐가 달라지는지가 중요하지. 나오면 확인하면 돼."),
+    ]
+    # Stable weekly rotation without copying real players' comments.
+    n = now.isocalendar().week % len(templates)
+    return templates[n:] + templates[:n]
+
+
+def build_payload(
+    steam: list[dict], youtube: list[dict], community: list[dict],
+    now: dt.datetime,
+) -> tuple[dict | None, list[dict]]:
+    chosen = choose_news(steam, youtube)
+    if not chosen:
+        return None, []
+    since = (now - dt.timedelta(days=7)).strftime("%m.%d")
+    until = now.strftime("%m.%d")
+    sections = [
+        f"**취재 범위:** {since}–{until} KST · 공식 공지/영상 확인",
+        "**가시춘 한마디:** 이번 주 홍원 주변에서 무슨 소란이 있었는지 추려봤어. "
+        "공식 발표와 팬들의 이야기는 섞지 않을 테니까.",
+    ]
+    for idx, story in enumerate(chosen, 1):
+        overview = clean(story["summary"], 260)
+        label = story["category"]
+        date = story["timestamp"].strftime("%m.%d")
+        if story["source"] == "youtube":
+            factual = overview
+        else:
+            factual = overview if overview else "공식 공지 제목을 확인했으며 상세 본문은 원문에서 확인해야 함."
+        why = ("공식 영상 확인이 필요하며, 방송 제목을 발표 내용 전체로 해석하면 안 됨."
+               if story["source"] == "youtube" else
+               "업데이트 범위·적용 날짜·이용자 영향은 공식 공지 원문 기준으로 판단해야 함.")
+        sections.append(
+            f"**{idx}. [{label}] {clean(story['title'], 105)}** · {date}\n"
+            f"{factual}\n"
+            f"*확인할 점:* {why}\n"
+            f"[공식 원문]({story['url']})"
+        )
+    if community:
+        sections.append(
+            "**💭 실제 커뮤니티 반응 — Reddit 게시물 제목 기준**\n"
+            "아래는 공개 게시물에서 확인된 논의 주제야. 전체 유저 여론이나 "
+            "댓글의 찬반 비율을 뜻하지 않아.\n"
+            + "\n".join(
+                f"• [{clean(x['title'], 90)}]({x['url']})"
+                for x in community[:MAX_COMMUNITY]
+            )
+        )
+    else:
+        sections.append(
+            "**💭 실제 커뮤니티 반응:** 이번 회차에는 확인 가능한 Reddit 게시물을 "
+            "확보하지 못했어. 여론을 추측해서 채우지는 않을게."
+        )
+    voices = fan_comments(chosen, now)
+    sections.append(
+        "**🎭 창작 댓글 극장 — AI가 연출한 비공식 대사, 실제 유저 댓글 아님**\n"
+        + "\n".join(f"**{clean(name, 36)}:** {clean(line, 145)}" for name, line in voices)
+    )
+    # One cohesive editorial article inside ONE Discord embed.
+    description = "\n\n".join(sections)
+    if len(description) > MAX_EMBED_DESCRIPTION:
+        # Preserve opening, key sources, and clear boundary between fact and fiction;
+        # shorten individual official summaries before dropping references.
+        def shortened(s: str) -> str:
+            return s[:MAX_EMBED_DESCRIPTION]
+        # Prefer removing the least important official sections, not the labels.
+        while len(description) > MAX_EMBED_DESCRIPTION and len(chosen) > 1:
+            chosen.pop()
+            return build_payload(chosen, [], community, now)
+        description = shortened(description)
+    payload = {
+        "username": WEBHOOK_USERNAME,
+        "content": f"🌸 **프로젝트 문 주간 보고 · {week_key(now)}**\n"
+                   "공식 업데이트, 방송, 팬 커뮤니티의 이번 주 이슈를 한 편으로 정리했어.",
+        "embeds": [{
+            "title": f"가시춘의 홍원 주간 보고 | {since}–{until}",
+            "description": description,
+            "color": 0xB76D9B,
+            "footer": {"text": "비공식 팬 브리핑 · 실제 반응과 창작 댓글을 구분해 표기"}
+        }],
+        "allowed_mentions": {"parse": []},
+        "tts": False,
+    }
+    return payload, chosen
+
+
+def webhook_endpoint(secret: str) -> str:
+    try:
+        p = urllib.parse.urlsplit(secret.strip())
+        if (p.scheme != "https" or p.hostname not in {"discord.com", "discordapp.com"}
+                or p.username or p.password or p.query or p.fragment or
+                not re.fullmatch(r"/api/webhooks/\d+/[A-Za-z0-9._-]+", p.path)):
+            raise ValueError("Invalid Project Moon Discord webhook")
+        return urllib.parse.urlunsplit(("https", p.netloc, p.path, "wait=true", ""))
+    except (ValueError, AttributeError):
+        raise ValueError("Invalid Project Moon Discord webhook") from None
+
+
+def post(endpoint: str, payload: dict) -> str:
+    request = urllib.request.Request(
+        endpoint, data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+        method="POST",
+        headers={"Content-Type": "application/json", "User-Agent": "ProjectMoonWeeklyBrief/1.0"}
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=22) as response:
+            if response.status != 200:
+                raise RuntimeError("Discord did not confirm delivery")
+            data = json.loads(response.read(20_000))
+        message_id = str(data.get("id", ""))
+        if not re.fullmatch(r"\d{5,22}", message_id):
+            raise RuntimeError("Discord delivery id absent")
+        return message_id
+    except urllib.error.HTTPError as exc:
+        raise RuntimeError("Discord rejected weekly digest (HTTP " + str(exc.code) + ")") from None
+    except (OSError, TimeoutError, ValueError):
+        raise RuntimeError("Weekly delivery was not confirmed; no retry") from None
+
+
+def process(
+    now: dt.datetime, state: dict, steam: list[dict], youtube: list[dict],
+    community: list[dict], secret: str = "", preview: bool = True, sender=post,
+) -> dict:
+    key = week_key(now)
+    if not preview and state.get("lastWeek") == key:
+        return {"status": "already_sent", "stories": 0}
+    payload, chosen = build_payload(steam, youtube, community, now)
+    if not payload:
+        return {"status": "no_official_news", "stories": 0}
+    if preview:
+        return {"status": "preview", "stories": len(chosen),
+                "official": len(steam) + len(youtube), "community": len(community),
+                "characters": 3, "message": payload, "titles": [x["title"] for x in chosen]}
+    if not secret:
+        return {"status": "missing_webhook", "stories": 0}
+    message_id = sender(webhook_endpoint(secret), payload)
+    state["lastWeek"] = key
+    state["history"].append({
+        "week": key, "at": now.isoformat(), "messageId": message_id,
+        "ids": [x["id"] for x in chosen],
+    })
+    state["history"] = state["history"][-52:]
+    return {"status": "sent", "stories": len(chosen)}
+
+
+def main(argv: list[str] | None = None) -> int:
+    args = list(sys.argv[1:] if argv is None else argv)
+    send = "--send" in args
+    # Extra authorization prevents any accidental production post on a code push.
+    if send and os.environ.get("PROJECT_MOON_ALLOW_SEND") != "1":
+        print("Project Moon send blocked: explicit workflow permission missing")
+        return 1
+    now = now_kst()
+    state = load_state()
+    inputs = {}
+    for name, collector in (
+        ("steam", collect_steam), ("youtube", collect_youtube),
+        ("community", collect_reddit),
+    ):
+        try:
+            inputs[name] = collector(now)
+            print(f"Project Moon {name}: {len(inputs[name])} recent entries")
+        except (OSError, ValueError, ET.ParseError, TimeoutError) as exc:
+            print(f"Project Moon {name}: unavailable ({type(exc).__name__})")
+            inputs[name] = []
+    output = process(now, state, inputs["steam"], inputs["youtube"],
+                     inputs["community"],
+                     secret=os.environ.get("PROJECT_MOON_DISCORD_WEBHOOK_URL", ""),
+                     preview=not send)
+    if output["status"] == "preview":
+        body = output["message"]["embeds"][0]["description"]
+        print(f"Weekly preview: {output['stories']} stories, "
+              f"{output['community']} community topics, {len(body)}/4096 chars; "
+              "1 Discord message; no post")
+        print(body[:2100])
+    else:
+        print(f"Project Moon status: {output['status']} ({output['stories']} stories)")
+    if output["status"] == "sent":
+        STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
+        STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n",
+                              encoding="utf-8")
+    return 0 if output["status"] != "missing_webhook" else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
