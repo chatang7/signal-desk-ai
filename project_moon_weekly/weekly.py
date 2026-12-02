@@ -67,7 +67,13 @@ def now_kst() -> dt.datetime:
 
 
 def clean(raw: object, limit: int = 500) -> str:
-    text = html.unescape(re.sub(r"<[^>]+>", " ", str(raw or "")))
+    text = str(raw or "")
+    # Steam announcement bodies often contain image-only BBCode. Never mistake
+    # image paths or clan placeholders for article summaries.
+    text = re.sub(r"\[img\].*?\[/img\]", " ", text, flags=re.I | re.S)
+    text = re.sub(r"\{STEAM_CLAN_IMAGE\}/[^\s\]\[]+", " ", text, flags=re.I)
+    text = re.sub(r"https?://[^\s]+\.(?:jpe?g|png|webp|gif)(?:\?[^\s]+)?", " ", text, flags=re.I)
+    text = html.unescape(re.sub(r"<[^>]+>", " ", text))
     text = re.sub(r"\[(?:/?[a-z]+)(?:=[^]]+)?\]", " ", text, flags=re.I)
     text = re.sub(r"\s+", " ", text)
     text = UNTRUSTED.sub("@ 멘션", text)
@@ -402,6 +408,8 @@ def build_payload(
             factual = overview if overview else "공식 공지 제목을 확인했으며 상세 본문은 원문에서 확인해야 함."
         why = ("공식 영상 확인이 필요하며, 방송 제목을 발표 내용 전체로 해석하면 안 됨."
                if story["source"] == "youtube" else
+               "방송 예고와 실제 방송 발언은 다르니 영상과 후속 공식 공지를 확인해야 함."
+               if label == "공식 방송·공지" else
                "업데이트 범위·적용 날짜·이용자 영향은 공식 공지 원문 기준으로 판단해야 함.")
         sections.append(
             f"**{idx}. [{label}] {clean(story['title'], 105)}** · {date}\n"
