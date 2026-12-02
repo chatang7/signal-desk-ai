@@ -1,15 +1,15 @@
 {
   "schema": "signal-desk-briefing-v1",
-  "generatedAt": "2026-12-02T21:44:13.679046+00:00",
-  "newsGeneratedAt": "2026-12-02T21:42:05.647043+00:00",
+  "generatedAt": "2026-12-02T22:07:07.448907+00:00",
+  "newsGeneratedAt": "2026-12-02T22:06:43.077123+00:00",
   "headline": "AI 변화 브리핑 · 최근 7일",
   "coverage": "최근 7일 중 중요 후보, 뉴스 수집 대상 범위 내에서만 작성",
   "mode": "ai-assisted",
   "aiAnalyzed": 8,
-  "aiCalls": 4,
+  "aiCalls": 1,
   "aiErrors": 0,
   "aiFailureCode": null,
-  "cacheHits": 4,
+  "cacheHits": 7,
   "modelConfigured": true,
   "storyCount": 8,
   "items": [
@@ -84,7 +84,7 @@
       "voiceMood": "serious",
       "voiceHook": "Gemini CLI가 v0.72.0으로 업데이트됐어. 이번엔 편의성 개선뿐만 아니라 보안 인증까지 건드렸더라고. 실무 환경에서 세션 복구 방식이 바뀌었으니 다들 꼼꼼히 체크해 봐.",
       "voiceTake": "단순한 버그 수정인 줄 알았더니 서버 측 인증 강화까지 포함되어 있네. 편의성만 챙기다가 보안 정책 변경으로 워크플로우가 꼬이지 않게 세션 복구 로직부터 직접 테스트해 보는 게 좋겠어.",
-      "imageCheckedAt": "2026-12-02T21:44:13.679046+00:00",
+      "imageCheckedAt": "2026-12-02T22:07:07.448907+00:00",
       "fingerprint": "fc57e1e654cc17a87d88b72f"
     },
     {
@@ -121,45 +121,45 @@
       "voiceMood": "curious",
       "voiceHook": "Codex 0.173.0 업데이트 소식을 가져왔어. 터미널 환경을 꽤 세밀하게 만질 수 있게 된 것 같은데, 네 작업 환경에선 어떻게 활용될지 궁금하지 않아?",
       "voiceTake": "단순한 기능 추가를 넘어 터미널 내 시각화와 MCP 연결성까지 챙긴 건 꽤 야심 찬 행보네. 다만 이런 변화가 실제 워크플로우의 복잡도를 낮춰줄지, 아니면 설정값만 늘리는 건 아닐지 직접 검증해 볼 필요가 있겠어.",
-      "imageCheckedAt": "2026-12-02T21:44:13.679046+00:00",
+      "imageCheckedAt": "2026-12-02T22:07:07.448907+00:00",
       "fingerprint": "38dee5f014dbe58a7b78fcb9"
     },
     {
-      "id": "feed-02aec8b53abe4b2322f6e8",
-      "title": "Bringing dots to more people in ChatGPT",
+      "id": "feed-1e64b36b869d8d72f4a236",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
       "date": "2026-12-02",
       "topic": "모델 출시",
       "region": "해외",
       "sourceLabel": "OpenAI 공식 발표",
       "sourceType": "primary",
       "urls": [
-        "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+        "https://openai.com/index/expanding-our-salesforce-partnership"
       ],
       "score": 81,
       "majorLaunch": false,
-      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
       "imageSource": "공식 원문 대표 이미지",
-      "summary": "OpenAI가 자사의 능동형 개인 비서 서비스인 'Dots'를 ChatGPT Plus 및 비즈니스 플랜 사용자를 대상으로 전 세계에 확대 출시했습니다.",
+      "summary": "OpenAI와 Salesforce가 파트너십을 확대하여 ChatGPT 및 AI 에이전트 'dots'에 Salesforce 워크플로우를 통합하고, Salesforce 개발자 및 지식 근로자에게 ChatGPT Enterprise와 Codex를 제공함.",
       "difference": "미확인",
-      "why": "사용자의 일상 및 업무 데이터를 학습하여 선제적으로 작업을 수행하고 문제를 해결하는 능동형 비서 기능을 제공하기 위함입니다.",
-      "usage": "청구서 관리, 가격 변동 모니터링, 일정 조정, 비즈니스 리드 발굴 및 프로젝트 관리 등 다양한 실무 영역에서 활용 가능합니다.",
+      "why": "Salesforce의 영업, 마케팅, 수익 운영 데이터를 ChatGPT와 연동하여 반복적인 업무를 자동화하고 의사결정 효율을 높이기 위함.",
+      "usage": "ChatGPT 내 Salesforce 플러그인을 통해 고객 정보 조회, 회의 준비, 캠페인 성과 분석 및 견적 생성 등의 업무 수행.",
       "cost": "미확인",
       "performance": "미확인",
-      "strengths": "사용자의 요구를 미리 파악하여 업무를 제안하고, 이메일이나 메신저 등 외부 앱과 연동하여 실시간으로 리스크를 관리합니다.",
-      "limitations": "원문에 근거 없음",
+      "strengths": "기존 Salesforce의 권한 및 승인 체계를 유지하며 AI 에이전트에게 반복 업무를 위임할 수 있음.",
+      "limitations": "현재 일부 기능은 베타 버전으로 제공되며, 사용 가능 여부는 조직의 플랜 및 워크스페이스 설정에 따라 다름.",
       "mode": "ai-assisted",
       "model": "gemini-3.1-flash-lite",
       "evidence": [
-        "We’re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland.",
-        "Dots are remarkably capable, proactive personal assistants that can take on ongoing responsibilities. They learn what matters to you"
+        "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+        "Businesses can extend AI into customer workflows while keeping access and approvals tied to their existing systems."
       ],
       "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
       "confidence": "검토 필요",
-      "voiceMood": "skeptical",
-      "voiceHook": "OpenAI가 또 새로운 비서 기능을 들고 나왔는데, 이게 정말 내 일상을 꿰뚫어 볼 만큼 똑똑할지 궁금하지 않아?",
-      "voiceTake": "단순히 알림을 주는 수준을 넘어 능동적으로 결제나 일정까지 개입하겠다는 건데, 개인정보 접근 권한이 어디까지 허용될지 명확히 따져봐야겠어. 편리함 뒤에 숨은 데이터 활용 범위가 생각보다 훨씬 넓을 것 같거든.",
-      "imageCheckedAt": "2026-12-02T21:44:13.679046+00:00",
-      "fingerprint": "1cfa59cfe264835599d6210f"
+      "voiceMood": "curious",
+      "voiceHook": "Salesforce의 방대한 데이터를 ChatGPT가 직접 다루게 된다니, 업무 자동화의 판도가 어떻게 바뀔지 궁금하지 않아?",
+      "voiceTake": "단순히 챗봇을 붙이는 수준을 넘어, 에이전트 'dots'가 실시간으로 업무를 수행한다는 점이 흥미로워. 다만, 실제 기업 환경에서 AI가 생성한 업데이트를 사람이 얼마나 꼼꼼히 검증할 수 있을지가 성패를 가를 핵심이겠지.",
+      "imageCheckedAt": "2026-12-02T22:07:07.448907+00:00",
+      "fingerprint": "369d985a8fe538409d098f40"
     },
     {
       "id": "feed-068f78636796e5b6ebeb2c",
@@ -269,7 +269,7 @@
       "voiceMood": "skeptical",
       "voiceHook": "젠슨 황이 갑자기 파란 재킷을 입고 나타났다길래 무슨 대단한 기술이라도 들고 왔나 했더니, 정작 중요한 신제품 정보는 쏙 빠져 있네?",
       "voiceTake": "CEO의 깜짝 등장과 복장 변화 같은 가십성 이슈에만 집중하는 건 본질을 흐리는 일이야. 화려한 퍼포먼스 뒤에 숨겨진 신제품의 실질적인 성능 지표부터 투명하게 공개하는 게 우선 아닐까?",
-      "imageCheckedAt": "2026-12-02T21:44:13.679046+00:00",
+      "imageCheckedAt": "2026-12-02T22:07:07.448907+00:00",
       "fingerprint": "1de79bffe6cb8afcb4de6a81"
     },
     {
@@ -306,7 +306,7 @@
       "voiceMood": "skeptical",
       "voiceHook": "AI가 인간의 5개월 치 노력을 5시간 만에 무력화했다니, 이게 정말 기술의 진보인지 아니면 우리가 통제력을 잃어가는 신호인지 궁금하지 않아?",
       "voiceTake": "전문가들이 공들인 보안 체계가 이렇게 허무하게 뚫리는 걸 보니, AI 안전성 평가라는 게 과연 실효성이 있는 건지 의문이 드네. 모델의 성능이 올라가는 속도를 기존의 정적인 평가 방식이 전혀 따라가지 못하고 있는 것 같아.",
-      "imageCheckedAt": "2026-12-02T21:44:13.679046+00:00",
+      "imageCheckedAt": "2026-12-02T22:07:07.448907+00:00",
       "fingerprint": "b839c3506b54b2dae0da9927"
     }
   ],
