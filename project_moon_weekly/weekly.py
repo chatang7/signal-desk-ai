@@ -207,7 +207,7 @@ def collect_steam(now: dt.datetime, fetcher=fetch) -> list[dict]:
         title = clean(item.get("title"), 170)
         if not title:
             continue
-        desc = clean(item.get("contents"), 2400)
+        desc = clean(item.get("contents"), 6500)
         results.append({
             "id": "steam:" + str(item.get("gid") or url),
             "source": "steam", "category": "공식 방송·공지" if re.search(
@@ -463,14 +463,19 @@ def korean_summary(item: dict) -> str:
         if verified:
             return "\n".join("• " + p for p in verified)
     title = clean(item.get("title"), 170)
-    original = clean(item.get("summary"), 2300)
+    original = clean(item.get("summary"), 5400)
     t = (title + " " + original).casefold()
     # Text-only fallback is permitted only when the announcement *itself*
     # supplies a verifiable decision, not an empty statement of intention.
     if (("regarding schemacraft and e.g.o synergies" in t or
          "도상구축과 e.g.o 시너지의 방향성" in t)
             and ("cancel the changes" in t or "철회" in t)):
-        return "• 11월 26일 발표한 인격 키워드·E.G.O 시너지 초안을 철회하고 방향을 다시 검토한다고 밝혔어."
+        points = ["• 11월 26일 발표한 인격 키워드·E.G.O 시너지 초안을 철회하고 방향을 다시 검토한다고 밝혔어."]
+        if re.search(r"threadspin(?:ning)? tier 3|환상 ?해석 3단계|tier 3 within schemacraft", t):
+            points.append("• 11월 27일 대안은 도상구축 전용 시너지를 E.G.O 환상해석 3단계 이상에서 발동시키는 방안이었어.")
+        if re.search(r"threadspinning tiers? 4\s*(?:and|&)\s*5|환상 ?해석 4·5단계", t):
+            points.append("• 기존 E.G.O의 환상해석 4·5단계 효과는 도상구축 전용 시너지와 별개로 설계한다고 설명했어.")
+        return "\n".join(points)
     if ("known issues" in t or "hotfix" in t) and "will be fixed" in t:
         return "• 공지에 명시된 오류의 핫픽스를 예고했어. 구체적인 대상은 원문에 제시된 항목을 확인해야 해."
     # No generic "update announced", "video posted", or stale Tier-5 promises.
@@ -569,7 +574,7 @@ def enrich_korean_summaries(
     loader = image_loader if image_loader is not None else load_verified_notice_image
     image_parts = []
     for item in stories[:MAX_STORIES]:
-        excerpt = clean(item.get("summary"), 2300)
+        excerpt = clean(item.get("summary"), 5400)
         title = clean(item.get("title"), 160)
         if not title:
             continue
