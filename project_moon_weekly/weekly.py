@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import datetime as dt
 import base64
+import base64
 import email.utils
 import html
 from html.parser import HTMLParser
@@ -506,6 +507,47 @@ def pick_community(community: list[dict]) -> list[dict]:
         return (8 if "kr fans" in t and "en fans" in t else 0) + (
             5 if re.search(r"stream|broadcast|update|patch|ego|identity|roadmap", t) else 0)
     return sorted(community, key=score, reverse=True)[:MAX_COMMUNITY]
+
+
+def load_verified_notice_image(url: str) -> tuple[str, str] | None:
+    """Read only official Steam patch-note artwork for multimodal source analysis.
+
+    Limit network bytes and redirects so article images can't become an
+    arbitrary URL-fetch primitive. Returns MIME and base64 data, not a new asset.
+    """
+    if not safe_image_url(url) or not url.startswith(OFFICIAL_STEAM_ART + "/"):
+        return None
+    try:
+        opener = urllib.request.build_opener(OfficialImageRedirectGuard())
+        req = urllib.request.Request(url, headers={
+            "User-Agent": HEADERS["User-Agent"],
+            "Accept": "image/png,image/jpeg,image/webp",
+        })
+        with opener.open(req, timeout=9) as resp:
+            if not safe_image_url(resp.geturl()):
+                return None
+            mime = (resp.headers.get("Content-Type") or "").split(";")[0].strip().lower()
+            if mime not in {"image/png", "image/jpeg", "image/webp"}:
+                return None
+            raw = resp.read(1_800_001)
+            if not raw or len(raw) > 1_800_000:
+                return None
+        return mime, base64.b64encode(raw).decode("ascii")
+    except (urllib.error.URLError, OSError, ValueError, TimeoutError):
+        return None
+
+
+def actionable_detail(text: str) -> bool:
+    """Reject vacuous 'an update was announced' sentences."""
+    cleaned = clean(text, 250)
+    low_value = (
+        r"^(?:정기\s*)?업데이트\s*공지가?\s*(?:나왔|게시|발표)",
+        r"^공식\s*(?:방송|영상|소식|공지).*?(?:공개|게시|확인)",
+        r"^세부.*?원문.*?확인",
+        r"^도상구축.*?(?:소식이야|방송이야|개선 방향에 관한)",
+    )
+    return (len(cleaned) >= 23 and len(re.findall(r"[가-힣]", cleaned)) >= 8
+            and not any(re.search(p, cleaned) for p in low_value))
 
 
 def enrich_korean_summaries(
