@@ -14,6 +14,7 @@ from __future__ import annotations
 import datetime as dt
 import email.utils
 import html
+from html.parser import HTMLParser
 import json
 import os
 from pathlib import Path
@@ -35,6 +36,8 @@ STEAM_API = (
 )
 YOUTUBE_RSS = ("https://www.youtube.com/feeds/videos.xml?channel_id="
                + YOUTUBE_CHANNEL_ID)
+STEAM_FORUM = "https://steamcommunity.com/app/1973530/discussions/0/?l=english"
+STEAM_FORUM_RSS = "https://steamcommunity.com/app/1973530/discussions/0/?xml=1"
 REDDIT_RSS = (
     "https://www.reddit.com/r/limbuscompany/new/.rss?limit=75",
     "https://www.reddit.com/r/limbuscompany/top/.rss?t=week&limit=75",
@@ -116,6 +119,9 @@ def official_url(url: str, kind: str) -> bool:
                             "steamstore-a.akamaihd.net"}
         if kind == "youtube":
             return host in {"www.youtube.com", "youtube.com"}
+        if kind == "steam_forum":
+            return (host == "steamcommunity.com" and
+                    bool(re.match(r"^/app/1973530/discussions/0/\d+/", p.path)))
         if kind == "reddit":
             return host in {"www.reddit.com", "reddit.com", "old.reddit.com"} and (
                 "/r/limbuscompany/" in p.path.lower())
@@ -244,6 +250,80 @@ def collect_reddit(now: dt.datetime, fetcher=fetch) -> list[dict]:
     return sorted(results, key=lambda x: x["published"], reverse=True)
 
 
+class SteamForumParser(HTMLParser):
+    """Read publicly visible discussion thread links and their visible titles."""
+    def __init__(self):
+        super().__init__()
+        self.links = []
+        self.titles = []
+        self.in_title = False
+        self.title_parts = []
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "a":
+            url = a.get("href") or ""
+            if official_url(url, "steam_forum") and url not in self.links:
+                self.links.append(url)
+        if tag == "div" and "forum_topic_name" in (a.get("class") or "").split():
+            self.in_title = True
+            self.title_parts = []
+
+    def handle_data(self, data):
+        if self.in_title:
+            self.title_parts.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "div" and self.in_title:
+            name = clean(" ".join(self.title_parts), 150)
+            if name:
+                self.titles.append(name)
+            self.in_title = False
+            self.title_parts = []
+
+
+def collect_steam_forum(now: dt.datetime, fetcher=fetch) -> list[dict]:
+    """Recent active discussion TITLES only: not verified opinions, not timestamps."""
+    try:
+        raw = fetcher(STEAM_FORUM_RSS)
+        root = ET.fromstring(raw)
+        result = []
+        for item in root.findall(".//item")[:15]:
+            title = clean(xmltext(item, "title"), 150)
+            url = xmltext(item, "link")
+            if title and official_url(url, "steam_forum"):
+                result.append({"title": title, "url": url, "source": "steam_forum"})
+        if result:
+            return result
+    except (OSError, ET.ParseError, ValueError):
+        pass
+    page = fetcher(STEAM_FORUM).decode("utf-8", "replace")
+    parser = SteamForumParser()
+    parser.feed(page)
+    # The Steam forum listing pairs one topic link with one visible title per row.
+    rows = []
+    for url, title in zip(parser.links[:15], parser.titles[:15]):
+        rows.append({"title": title, "url": url, "source": "steam_forum"})
+    return rows
+
+
+def collect_community(now: dt.datetime) -> list[dict]:
+    reddit = collect_reddit(now)
+    # Reddit public RSS was discontinued / rate-limited in late 2026.
+    # Steam discussion titles are a free, accessible fallback; never claim consensus.
+    if len(reddit) >= MAX_COMMUNITY:
+        return [{**x, "source": "reddit"} for x in reddit[:MAX_COMMUNITY]]
+    try:
+        topics = collect_steam_forum(now)
+        print("Project Moon Steam forum topics: " + str(len(topics)))
+    except (OSError, ET.ParseError, ValueError, TimeoutError) as exc:
+        topics = []
+        print("Project Moon Steam forum unavailable: " + type(exc).__name__)
+    known = {x["url"] for x in reddit}
+    return ([{**x, "source": "reddit"} for x in reddit] +
+            [x for x in topics if x["url"] not in known])[:MAX_COMMUNITY]
+
+
 def choose_news(steam: list[dict], youtube: list[dict], max_stories=MAX_STORIES) -> list[dict]:
     pool = sorted(steam + youtube,
                   key=lambda x: (score_item(x), x["published"]), reverse=True)
@@ -331,18 +411,19 @@ def build_payload(
         )
     if community:
         sections.append(
-            "**💭 실제 커뮤니티 반응 — Reddit 게시물 제목 기준**\n"
-            "아래는 공개 게시물에서 확인된 논의 주제야. 전체 유저 여론이나 "
-            "댓글의 찬반 비율을 뜻하지 않아.\n"
+            "**💭 실제 커뮤니티에서 나온 이야기 — 공개 토론 제목 기준**\n"
+            "아래는 Reddit 게시물 또는 Steam 최근 활동 토론에서 확인한 화제야. "
+            "전체 유저 여론, 실제 댓글 인용이나 찬반 비율을 뜻하지 않아.\n"
             + "\n".join(
-                f"• [{clean(x['title'], 90)}]({x['url']})"
+                f"• {'Steam 토론' if x.get('source') == 'steam_forum' else 'Reddit'}: "
+                f"[{clean(x['title'], 90)}]({x['url']})"
                 for x in community[:MAX_COMMUNITY]
             )
         )
     else:
         sections.append(
-            "**💭 실제 커뮤니티 반응:** 이번 회차에는 확인 가능한 Reddit 게시물을 "
-            "확보하지 못했어. 여론을 추측해서 채우지는 않을게."
+            "**💭 실제 커뮤니티 반응:** 이번 회차에는 확인 가능한 Reddit/Steam 토론 "
+            "자료를 확보하지 못했어. 여론을 추측해서 채우지는 않을게."
         )
     voices = fan_comments(chosen, now)
     sections.append(
@@ -448,7 +529,7 @@ def main(argv: list[str] | None = None) -> int:
     inputs = {}
     for name, collector in (
         ("steam", collect_steam), ("youtube", collect_youtube),
-        ("community", collect_reddit),
+        ("community", collect_community),
     ):
         try:
             inputs[name] = collector(now)
