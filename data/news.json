@@ -1,8 +1,8 @@
 {
   "schema": "signal-desk-public-feed-v1",
-  "generatedAt": "2026-12-02T22:06:43.077123+00:00",
-  "successfulSources": 21,
-  "failedSources": 1,
+  "generatedAt": "2026-12-03T02:50:15.441929+00:00",
+  "successfulSources": 22,
+  "failedSources": 0,
   "sources": [
     {
       "source": "Codex 릴리스",
@@ -47,7 +47,7 @@
     {
       "source": "OpenAI 공식 발표",
       "ok": true,
-      "count": 7
+      "count": 10
     },
     {
       "source": "Google AI 블로그",
@@ -56,8 +56,8 @@
     },
     {
       "source": "Google DeepMind",
-      "ok": false,
-      "error": "not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "count": 2
     },
     {
       "source": "카카오테크",
@@ -67,12 +67,12 @@
     {
       "source": "네이버 D2",
       "ok": true,
-      "count": 3
+      "count": 0
     },
     {
       "source": "Google Research",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     {
       "source": "Hugging Face 블로그",
@@ -117,6 +117,37 @@
   ],
   "items": [
     {
+      "id": "feed-c907223b56f762b3ff31cb",
+      "externalId": "github:anthropics/claude-code:466942621",
+      "title": "Claude Code · v2.1.335",
+      "topic": "코딩 도구",
+      "region": "해외",
+      "date": "2026-12-03",
+      "summary": "## What's changed - Added `claude mcp add --web` to add a remote MCP server as a claude.ai connector from your terminal, on paid plans - Added Tab completion for `/model`, `/effort`, `/mcp`, `/advisor`, `/tui` and `/color` arguments; in these and the `/plugin` and `/config` menus, Enter runs what you typed unless you arrow to a row - Added click to view: in fullscreen outside VS Code, in a git repository and a window 110 columns or wider, click a file path in a reply or tool row to see the file ",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.335"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 4,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "GitHub · Claude Code",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
+      "relatedSources": [
+        "GitHub · Claude Code"
+      ]
+    },
+    {
       "id": "feed-bc1a37510fbcc2c0731f6e",
       "externalId": "https://www.aitimes.com/news/articleView.html?idxno=218044",
       "title": "젠슨 황, GTC 깜짝 등장에 관객 환호...\"2주간 엔비디아가 그리웠다\"",
@@ -142,12 +173,44 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
       ],
       "duplicateCount": 1
+    },
+    {
+      "id": "feed-b06d6247ba7c06e5ede825",
+      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=218045",
+      "title": "엔비디아 사태에 엇갈린 미 정부 메시지...국무부 조사 요구·국방부 옹호",
+      "topic": "반도체",
+      "region": "한국",
+      "date": "2026-12-03",
+      "summary": "엔비디아의 첨단 AI 반도체 중국 유출 의혹을 둘러싸고 미국 정부 주요 부처가 서로 다른 메시지를 내놓고 있다. 국무부가 철저한 조사를 요구한 가운데 법무부는 엔비디아가 수사 대상이 아니라고 밝혔고, 국방부는 회사의 전략적 가치를 강조했으며, 의회는 수출 통제를 담당하는 상무장관에게까지 책임을 묻고 나섰다.마코 루비오 미국 국무장관은 2일(현지시간) 벨기에 브뤼셀에서 열린 북대서양조약기구(NATO) 외무장관 회의에서 엔비디아의 첨단 AI 반도체 유출 의혹과 관련해 철저한 조사가 필요하다고 말했다.그는 \"수출이 제한된 반도체가 이를",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://www.aitimes.com/news/articleView.html?idxno=218045"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 2,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "AI타임스 (보도)",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
+      "sourceType": "secondary",
+      "relatedSources": [
+        "AI타임스 (보도)"
+      ]
     },
     {
       "id": "feed-2de2d4ae643f137ae81dbf",
@@ -175,12 +238,44 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
       ],
       "duplicateCount": 1
+    },
+    {
+      "id": "feed-057fd50300188b37935383",
+      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=218050",
+      "title": "젠슨 황, 엔비디아 칩 중국 유출 인정...핵심 질문엔 '모르쇠'",
+      "topic": "반도체",
+      "region": "한국",
+      "date": "2026-12-03",
+      "summary": "젠슨 황 엔비디아 CEO가 미국 의회에서 AI 반도체의 중국 우회 유출을 인정한 것으로 전해졌다. 그러나 11시간 넘게 이어진 조사에서 반도체 판매량과 매출, 고객사 관리 등 핵심 질문에 알지 못하거나 기억하지 못한다고 답해 의원들의 비판을 받았다.블룸버그와 로이터 등은 2일(현지시간) 황 CEO가 지난 1일 미국 하원 외교위원회와 중국특별위원회의 비공개 조사에서 AI 반도체의 중국 우회 유출 사실을 인정했다고 보도했다. 중국 정보기관과 연계됐다는 의혹을 받는 앨리스 황과의 관계가 알려지며 경영권 위기를 겪은 뒤 처음으로 의회에 출",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://www.aitimes.com/news/articleView.html?idxno=218050"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 2,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "AI타임스 (보도)",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
+      "sourceType": "secondary",
+      "relatedSources": [
+        "AI타임스 (보도)"
+      ]
     },
     {
       "id": "feed-f428fd236726746dfb2fd5",
@@ -208,7 +303,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Mistral AI",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Mistral AI"
       ],
@@ -273,7 +368,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -313,6 +408,37 @@
       "duplicateCount": 1
     },
     {
+      "id": "feed-cb268dfcb2ffdabc133d69",
+      "externalId": "https://openai.com/business/customer-stories/leave-a-nest",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "topic": "미정",
+      "region": "해외",
+      "date": "2026-12-02",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://openai.com/business/customer-stories/leave-a-nest"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 4,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "OpenAI 공식 발표",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
+      "relatedSources": [
+        "OpenAI 공식 발표"
+      ]
+    },
+    {
       "id": "feed-bcc8d8cbe4ce56196bd16d",
       "externalId": "github:comfyanonymous/ComfyUI:464236477",
       "title": "ComfyUI · v0.47.0",
@@ -338,7 +464,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · ComfyUI",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "GitHub · ComfyUI"
       ],
@@ -370,7 +496,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -402,11 +528,42 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
       "duplicateCount": 1
+    },
+    {
+      "id": "feed-b0b0d8a03e09294cc39e6c",
+      "externalId": "https://openai.com/business/customer-stories/momentic",
+      "title": "Momentic builds software tests that adapt as products change",
+      "topic": "미정",
+      "region": "해외",
+      "date": "2026-12-02",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://openai.com/business/customer-stories/momentic"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 4,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "OpenAI 공식 발표",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
+      "relatedSources": [
+        "OpenAI 공식 발표"
+      ]
     },
     {
       "id": "feed-aebbfcc22f9e39429d85af",
@@ -434,7 +591,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Mistral AI",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Mistral AI"
       ],
@@ -466,7 +623,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
@@ -499,7 +656,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Transformers",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "GitHub · Transformers"
       ],
@@ -531,7 +688,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
@@ -564,10 +721,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-8d911eb36001a8ea18e116",
@@ -595,7 +753,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -627,7 +785,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -692,7 +850,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Mistral AI",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Mistral AI"
       ],
@@ -757,7 +915,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Codex",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "GitHub · Codex"
       ],
@@ -789,7 +947,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -821,11 +979,42 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
       "duplicateCount": 1
+    },
+    {
+      "id": "feed-29451cfad35c65c6713a33",
+      "externalId": "https://openai.com/business/customer-stories/godaddy",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "topic": "보안",
+      "region": "해외",
+      "date": "2026-12-02",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://openai.com/business/customer-stories/godaddy"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 4,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "OpenAI 공식 발표",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
+      "relatedSources": [
+        "OpenAI 공식 발표"
+      ]
     },
     {
       "id": "feed-1e64b36b869d8d72f4a236",
@@ -853,10 +1042,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-02aec8b53abe4b2322f6e8",
@@ -884,7 +1074,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -916,7 +1106,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Gemini CLI",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "GitHub · Gemini CLI"
       ],
@@ -948,7 +1138,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Mistral AI",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Mistral AI"
       ],
@@ -1044,7 +1234,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -1109,7 +1299,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
       ],
@@ -1238,7 +1428,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
       ],
@@ -1270,7 +1460,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
       ],
@@ -1367,11 +1557,42 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google DeepMind",
-      "sourceCheckedAt": "2026-12-02T21:42:05.647043+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Google DeepMind"
       ],
       "duplicateCount": 1
+    },
+    {
+      "id": "feed-9f553005054ae608fc8f2d",
+      "externalId": "arxiv:2612.02557",
+      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-12-01",
+      "summary": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to acc",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2612.02557"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
+      ]
     },
     {
       "id": "feed-9d87aaba1fd4dab73dff4e",
@@ -1463,7 +1684,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google DeepMind",
-      "sourceCheckedAt": "2026-12-02T21:42:05.647043+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Google DeepMind"
       ],
@@ -1561,7 +1782,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Transformers",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "GitHub · Transformers"
       ],
@@ -1593,7 +1814,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -1689,7 +1910,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Claude Code",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "GitHub · Claude Code"
       ],
@@ -1721,7 +1942,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -1786,7 +2007,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "NVIDIA 개발자",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "NVIDIA 개발자"
       ],
@@ -1818,7 +2039,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -1850,7 +2071,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -1876,13 +2097,13 @@
       "importance": 3,
       "reliability": 3,
       "pricing": "미정",
-      "status": "오늘 읽을 것",
+      "status": "나중에 검토",
       "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
       "selected": false,
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
       ],
@@ -1908,13 +2129,13 @@
       "importance": 3,
       "reliability": 4,
       "pricing": "미정",
-      "status": "오늘 읽을 것",
+      "status": "나중에 검토",
       "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
       "selected": false,
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -1940,13 +2161,13 @@
       "importance": 3,
       "reliability": 4,
       "pricing": "미정",
-      "status": "오늘 읽을 것",
+      "status": "나중에 검토",
       "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
       "selected": false,
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google Research",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Google Research"
       ],
@@ -1972,13 +2193,13 @@
       "importance": 3,
       "reliability": 4,
       "pricing": "미정",
-      "status": "오늘 읽을 것",
+      "status": "나중에 검토",
       "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
       "selected": false,
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Claude Code",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "GitHub · Claude Code"
       ],
@@ -2036,13 +2257,13 @@
       "importance": 3,
       "reliability": 4,
       "pricing": "미정",
-      "status": "오늘 읽을 것",
+      "status": "나중에 검토",
       "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
       "selected": false,
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -2068,13 +2289,13 @@
       "importance": 3,
       "reliability": 4,
       "pricing": "미정",
-      "status": "오늘 읽을 것",
+      "status": "나중에 검토",
       "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
       "selected": false,
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Microsoft Research",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Microsoft Research"
       ],
@@ -2197,13 +2418,13 @@
       "importance": 3,
       "reliability": 4,
       "pricing": "미정",
-      "status": "오늘 읽을 것",
+      "status": "나중에 검토",
       "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
       "selected": false,
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -2336,6 +2557,37 @@
       "duplicateCount": 1
     },
     {
+      "id": "feed-b16c132f3803373d214f9f",
+      "externalId": "arxiv:2612.00215",
+      "title": "GRAVITY: Physically Grounded Audio-Visual Object Removal",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-11-30",
+      "summary": "Removing an object from interactions changes the state of the world, and a different state leads to a different future: other objects could take new paths, contact new objects of different materials, and make new sounds. Recent video object removal methods begin to delete an object together with some of its effects: if a hand were deleted, the balloon it held would float up. However, these models fail when the removal leads to new contacts with different objects, and they do not generate the sou",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2612.00215"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "나중에 검토",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
       "id": "feed-af6f245f558be2b2150484",
       "externalId": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
       "title": "How agents are reshaping software engineering",
@@ -2355,13 +2607,13 @@
       "importance": 3,
       "reliability": 4,
       "pricing": "미정",
-      "status": "오늘 읽을 것",
+      "status": "나중에 검토",
       "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
       "selected": false,
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -2419,17 +2671,48 @@
       "importance": 3,
       "reliability": 4,
       "pricing": "미정",
-      "status": "오늘 읽을 것",
+      "status": "나중에 검토",
       "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
       "selected": false,
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
       "duplicateCount": 1
+    },
+    {
+      "id": "feed-a392d10ef31e7d6ef11027",
+      "externalId": "arxiv:2611.41664",
+      "title": "Dual-Camera Multi-Reference Smartphone Super-Resolution",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-11-30",
+      "summary": "Modern smartphones increasingly target very high-resolution imaging through advances in both optics and computational photography. Telephoto cameras provide access to finer spatial detail, but only cover a restricted field of view. One way to extend this detail across a larger scene is to capture multiple telephoto views and stitch them together; however, stitching lacks a global reference for preserving consistent geometry and appearance. Conventional dual-camera reference-based super-resolutio",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2611.41664"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "나중에 검토",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
+      ]
     },
     {
       "id": "feed-9b824d793e696c79a24ac9",
@@ -2647,13 +2930,13 @@
       "importance": 3,
       "reliability": 4,
       "pricing": "미정",
-      "status": "오늘 읽을 것",
+      "status": "나중에 검토",
       "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
       "selected": false,
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -2744,17 +3027,48 @@
       "importance": 3,
       "reliability": 4,
       "pricing": "미정",
-      "status": "오늘 읽을 것",
+      "status": "나중에 검토",
       "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
       "selected": false,
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
       "duplicateCount": 1
+    },
+    {
+      "id": "feed-48a0591ebe0d8c78554fd2",
+      "externalId": "arxiv:2611.40798",
+      "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-11-30",
+      "summary": "Articulated 3D assets, doors, drawers, faucets, appliances, are essential ingredients for physical simulation, embodied AI training, and interactive content, yet authoring them remains expensive, because every part must be placed at the right pose and scale and every joint must be given the right pivot and axis. Feed-forward models are trained on a fixed set of categories and struggle with out-of-distribution objects, and procedural scripts must be written by hand for every new category. LLM age",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2611.40798"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "나중에 검토",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
+      ]
     },
     {
       "id": "feed-47bb3376ffa7931ebf7336",
@@ -2776,13 +3090,13 @@
       "importance": 3,
       "reliability": 4,
       "pricing": "미정",
-      "status": "오늘 읽을 것",
+      "status": "나중에 검토",
       "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
       "selected": false,
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Mistral AI",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Mistral AI"
       ],
@@ -2873,13 +3187,13 @@
       "importance": 3,
       "reliability": 4,
       "pricing": "미정",
-      "status": "오늘 읽을 것",
+      "status": "나중에 검토",
       "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
       "selected": false,
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -2969,13 +3283,13 @@
       "importance": 3,
       "reliability": 4,
       "pricing": "미정",
-      "status": "오늘 읽을 것",
+      "status": "나중에 검토",
       "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
       "selected": false,
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -3001,13 +3315,13 @@
       "importance": 3,
       "reliability": 3,
       "pricing": "미정",
-      "status": "오늘 읽을 것",
+      "status": "나중에 검토",
       "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
       "selected": false,
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
       ],
@@ -3033,13 +3347,13 @@
       "importance": 3,
       "reliability": 4,
       "pricing": "미정",
-      "status": "오늘 읽을 것",
+      "status": "나중에 검토",
       "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
       "selected": false,
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -3430,7 +3744,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
       ],
@@ -3462,7 +3776,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
       ],
@@ -3821,7 +4135,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -4305,7 +4619,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -4465,7 +4779,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
       ],
@@ -4593,7 +4907,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Ollama",
-      "sourceCheckedAt": "2026-12-02T22:06:43.077123+00:00",
+      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
       "relatedSources": [
         "GitHub · Ollama"
       ],
@@ -15856,341 +16170,13 @@
         "OpenAI 공식 발표"
       ],
       "duplicateCount": 1
-    },
-    {
-      "id": "feed-0660f3d4dc0fe36438e74e",
-      "externalId": "arxiv:2611.20218",
-      "title": "SWE-CoWork: Benchmarking Coding Agents as Digital Employees in Organizations",
-      "topic": "연구·논문",
-      "region": "해외",
-      "date": "2026-11-15",
-      "summary": "A coding agent working within a software organization must establish what to build, collaborate with colleagues, and verify what it delivers. We introduce SWE-CoWork, a benchmark comprising 101 development assignments across 101 real repositories, 11 programming languages, and 12 application domains. Each assignment places an agent in a simulated engineering organization with 26 colleagues who have distinct responsibilities, bounded knowledge, and controlled collaboration behavior. Starting from",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://arxiv.org/abs/2611.20218"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 3,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-11-17T08:32:08.870278+00:00",
-      "relatedSources": [
-        "Hugging Face Daily Papers"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-05330b72ab5b0b10a07585",
-      "externalId": "arxiv:2605.09614",
-      "title": "Reflection Anchors for Propagation-Aware Visual Retention in Long-Chain Multimodal Reasoning",
-      "topic": "연구·논문",
-      "region": "해외",
-      "date": "2026-11-15",
-      "summary": "Long chain-of-thought (CoT) reasoning improves large vision--language models, but visual information often fades during generation, limiting long-horizon multimodal reasoning. Existing methods either re-inject vision at inference or train policies for stronger grounding, but where to intervene relies on perception heuristics rather than principled gain analysis, and how local visual influence propagates remains implicit. We study this problem from an information-theoretic standpoint and derive a",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://arxiv.org/abs/2605.09614"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 3,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-11-17T08:32:08.870278+00:00",
-      "relatedSources": [
-        "Hugging Face Daily Papers"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-f34ddd3c64935e20336dcd",
-      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=217406",
-      "title": "젠슨 황 투자에 제동 걸었던 CFO가 후임으로…엔비디아 전략 바뀌나",
-      "topic": "반도체",
-      "region": "한국",
-      "date": "2026-11-14",
-      "summary": "젠슨 황 전 엔비디아 CEO가 대규모 AI 투자에 제동을 걸었던 콜레트 크레스 최고재무책임자(CFO)를 회의에서 공개적으로 깎아내렸던 사실이 드러났다. 황의 공격적인 투자 전략을 견제해 온 크레스가 임시 CEO에 오르면서, 엔비디아의 AI 산업 투자 방식에도 변화가 생길지 주목된다.월스트리트저널(WSJ)과 로이터는 13일(현지시간) 복수의 소식통을 인용, 황 전 CEO와 크레스 임시 CEO가 엔비디아의 대규모 AI 투자와 고객사 금융 지원 문제를 놓고 여러 차례 충돌했다고 보도했다.이에 따르면, 황 전 CEO는 지난 8월 주요 재무",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://www.aitimes.com/news/articleView.html?idxno=217406"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 2,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-11-14T08:40:29.132917+00:00",
-      "sourceType": "secondary",
-      "relatedSources": [
-        "AI타임스 (보도)"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-ec3aa9c7eef8271c77ba71",
-      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=217404",
-      "title": "[AI 이슈트렌드] 젠슨 황 퇴진 쇼크 속 트럼프 행보·앤트로픽 개인정보 유출 등 화제",
-      "topic": "미정",
-      "region": "한국",
-      "date": "2026-11-14",
-      "summary": "AI타임스와 이스트에이드의 11월 둘째 주(11월6~12일) 이슈 분석 결과, 젠슨 황 엔비디아 CEO의 퇴진과 잇따른 강력 사건을 비롯해 트럼프 대통령의 중간선거 이후 행보 등이 상위권을 차지했다.이번 주 검색량 1위는 '젠슨황 불륜 조사(4.81%)'가 차지했다. 젠슨 황 엔비디아 CEO가 불륜 논란과 중국 스파이 관련 의혹 등이 불거진 끝에 사임했다. 엔비디아는 콜레트 크레스 최고재무책임자(CFO)를 임시 CEO로 임명하고 내외부 후보자를 검토해 정식 CEO를 선임할 예정이다.젠슨 황 퇴진과 유가 급등 등이 겹치며 기술주 전반",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://www.aitimes.com/news/articleView.html?idxno=217404"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 2,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-11-14T07:04:19.178421+00:00",
-      "sourceType": "secondary",
-      "relatedSources": [
-        "AI타임스 (보도)"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-a68e6ed598e85f336317c4",
-      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=217399",
-      "title": "스페이스X, 영상 생성 AI '그록 이매진' 개발팀 대부분 해고...AI 코딩에 집중",
-      "topic": "영상 생성",
-      "region": "한국",
-      "date": "2026-11-14",
-      "summary": "스페이스X가 이미지·영상 생성 AI '그록 이매진(Grok Imagine)' 개발팀 대부분을 해고했다. 오픈AI가 영상 생성 서비스 '소라'를 종료한 데 이어 머스크의 AI 사업도 코딩과 에이전트에 자원을 집중하면서, 미국 주요 AI 기업들의 사업 우선순위가 바뀌고 있다.디 인포메이션은 13일(현지시간) 소식통들을 인용해 스페이스X가 지난주 그록 이매진 개발 인력 약 60명을 해고했다고 보도했다.현재 제품을 유지하는 인력은 소수만 남은 것으로 알려졌다. 서비스는 계속 제공되고 있지만, 전담 개발팀이 사실상 사라지면서 향후 업데이트와",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://www.aitimes.com/news/articleView.html?idxno=217399"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 2,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-11-14T07:04:19.178421+00:00",
-      "sourceType": "secondary",
-      "relatedSources": [
-        "AI타임스 (보도)"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-83c85afd09671f51781d67",
-      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=217364",
-      "title": "[11월13일] 'AI의 은행' 이끌던 젠슨 황 퇴임…AI 산업 판도 바뀌나",
-      "topic": "미정",
-      "region": "한국",
-      "date": "2026-11-14",
-      "summary": "젠슨 황의 퇴임이 엔비디아를 넘어 AI 산업 전체에 충격을 주고 있습니다. 세계 AI 반도체 시장을 지배하는 기업의 창업자가 물러났다는 사실보다, 지난 수년간 막대한 자금과 영향력을 동원해 AI 산업의 성장을 이끌어 온 핵심 인물이 사라졌다는 점이 주목됩니다.가장 큰 관심은 엔비디아의 공격적인 투자 전략이 유지될지입니다. 이 회사는 최근 'AI의 은행'으로 불릴 만큼 반도체 공급을 넘어 AI 산업의 주요 자금줄로 자리 잡았습니다. 오픈AI에 300억달러를 투자하고 오픈AI 관련 데이터센터 사업의 임대·개발 의무에 대해 최대 1050",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://www.aitimes.com/news/articleView.html?idxno=217364"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 2,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-11-14T07:04:19.178421+00:00",
-      "sourceType": "secondary",
-      "relatedSources": [
-        "AI타임스 (보도)"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-50454fac94dacab877d902",
-      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=217405",
-      "title": "말레이시아, 메가스피드 AI 칩 재수출 의혹 조사 착수",
-      "topic": "미정",
-      "region": "한국",
-      "date": "2026-11-14",
-      "summary": "말레이시아 정부가 싱가포르 클라우드 컴퓨팅 기업 메가스피드의 현지 계열사가 수입한 엔비디아 AI 칩의 재수출 여부를 조사하고 있다. 젠슨 황 전 엔비디아 CEO와 관련된 의혹으로 주목받은 메가스피드가 미국의 반도체 수출 통제를 우회하는 데 활용됐을 가능성이 제기되자, 말레이시아 정부도 직접 칩 유통 경로 확인에 나선 것이다.말레이시아 투자통상산업부는 13일(현지시간) 세관 당국과 함께 메가스피드 계열사인 스피드매트릭스(Speedmatrix)가 수입한 AI 칩과 서버가 다른 국가로 재수출됐는지, 관련 거래가 자국 법률을 준수했는지 조",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://www.aitimes.com/news/articleView.html?idxno=217405"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 2,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-11-14T08:40:29.132917+00:00",
-      "sourceType": "secondary",
-      "relatedSources": [
-        "AI타임스 (보도)"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-4f3b0d131bbf8867326bd9",
-      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=217410",
-      "title": "엔비디아 직원들 \"젠슨 황 복귀시켜라\"…사내 게시물에 댓글 1600개",
-      "topic": "반도체",
-      "region": "한국",
-      "date": "2026-11-14",
-      "summary": "젠슨 황 전 CEO가 물러난 뒤 엔비디아 직원들 사이에서 그의 복귀를 요구하는 목소리가 나오고 있다. 이사회에 황의 거취를 결정할 때 직원들의 의견을 반영하라고 요구한 사내 게시물에는 1600개 이상의 댓글이 달렸다. 회사 밖에서도 복귀 청원이 시작됐으며, 일론 머스크 테슬라 CEO도 참여 의사를 밝혔다.와이어드는 12일(현지시간) 엔비디아 내부 문서를 입수해 황 전 CEO의 복귀를 요구하는 직원들의 움직임을 보도했다.이에 따르면, 엔비디아에서 오랫동안 근무한 한 엔지니어는 황의 사임 발표 전에 회사 내부 건의함에 이사회가 결정을",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://www.aitimes.com/news/articleView.html?idxno=217410"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 2,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-11-15T07:15:19.044199+00:00",
-      "sourceType": "secondary",
-      "relatedSources": [
-        "AI타임스 (보도)"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-4844631389314c2322eb98",
-      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=217392",
-      "title": "[기고] AI 시대, ‘검색되는 브랜드’에서 ‘추천되는 브랜드’로",
-      "topic": "미정",
-      "region": "한국",
-      "date": "2026-11-14",
-      "summary": "생성 AI의 확산은 기업의 업무 방식뿐 아니라 소비자가 제품과 브랜드를 탐색하는 방식까지 바꾸고 있다.포털이나 이커머스 플랫폼에서 키워드를 검색하고 여러 결과를 직접 비교하던 과정에 AI에게 자신의 상황과 조건을 설명하고 적합한 제품을 제안받는 방식이 더해지고 있다.AI 마케팅 솔루션 기업의 전략을 총괄하는 입장에서 이 변화에 주목하는 이유는 명확하다.AI가 업무 생산성을 높이는 도구를 넘어 소비자와 브랜드를 연결하고 구매 결정에 영향을 미치는 새로운 접점으로 부상하고 있기 때문이다.이러한 변화와 함께 주목받는 개념이 AEO(답변",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://www.aitimes.com/news/articleView.html?idxno=217392"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 2,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-11-14T08:40:29.132917+00:00",
-      "sourceType": "secondary",
-      "relatedSources": [
-        "AI타임스 (보도)"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-46e7d83519f12509c8ab83",
-      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=217397",
-      "title": "딥시크·문샷 등 중국 4개사, 수출 통제 '블랙웰' 사용 흔적 발견",
-      "topic": "미정",
-      "region": "한국",
-      "date": "2026-11-14",
-      "summary": "딥시크와 문샷 AI 등 중국 주요 AI 기업들이 미국의 수출 통제를 받는 엔비디아 최신 '블랙웰' GPU를 AI 모델 개발에 사용한 정황이 발견됐다. 공개된 모델 가중치에서 블랙웰 특유의 숫자 배열을 찾아낸 것으로, 중국 기업들의 첨단 GPU 사용 의혹을 뒷받침하는 구체적인 기술적 증거가 제시됐다.비영리 연구단체 언엠플로이먼트 랩스(Unemployment Labs)의 윌 드퓌 연구원은 12일(현지시간) 연구 보고서를 통해 중국 AI 기업 4곳이 공개한 모델 6종에서 엔비디아 블랙웰 GPU와 일치하는 초기 가중치 패턴을 발견했다고 밝",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://www.aitimes.com/news/articleView.html?idxno=217397"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 2,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-11-14T08:40:29.132917+00:00",
-      "sourceType": "secondary",
-      "relatedSources": [
-        "AI타임스 (보도)"
-      ],
-      "duplicateCount": 1
     }
   ],
   "quality": {
     "freshIntakeDays": 7,
     "archiveDays": 35,
     "nearDuplicateRule": "strict-title-and-number",
-    "incoming": 68,
+    "incoming": 69,
     "unique": 500,
     "previous": 500
   }

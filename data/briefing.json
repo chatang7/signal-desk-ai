@@ -1,18 +1,55 @@
 {
   "schema": "signal-desk-briefing-v1",
-  "generatedAt": "2026-12-02T22:07:07.448907+00:00",
-  "newsGeneratedAt": "2026-12-02T22:06:43.077123+00:00",
+  "generatedAt": "2026-12-03T02:50:37.810565+00:00",
+  "newsGeneratedAt": "2026-12-03T02:50:15.441929+00:00",
   "headline": "AI 변화 브리핑 · 최근 7일",
   "coverage": "최근 7일 중 중요 후보, 뉴스 수집 대상 범위 내에서만 작성",
   "mode": "ai-assisted",
   "aiAnalyzed": 8,
-  "aiCalls": 1,
+  "aiCalls": 3,
   "aiErrors": 0,
   "aiFailureCode": null,
-  "cacheHits": 7,
+  "cacheHits": 5,
   "modelConfigured": true,
   "storyCount": 8,
   "items": [
+    {
+      "id": "feed-c907223b56f762b3ff31cb",
+      "title": "Claude Code · v2.1.335",
+      "date": "2026-12-03",
+      "topic": "코딩 도구",
+      "region": "해외",
+      "sourceLabel": "GitHub · Claude Code",
+      "sourceType": "primary",
+      "urls": [
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.335"
+      ],
+      "score": 81,
+      "majorLaunch": false,
+      "imageUrl": "",
+      "imageSource": "",
+      "summary": "Claude Code v2.1.335 업데이트는 터미널 기반 MCP 서버 연결 기능 추가, 명령어 자동 완성 개선, 파일 미리보기 기능 및 다수의 버그 수정을 포함합니다.",
+      "difference": "미확인",
+      "why": "사용자 편의성 향상과 터미널 환경에서의 작업 효율성을 높이기 위해 기능을 확장하고 기존 오류를 해결했습니다.",
+      "usage": "터미널에서 'claude mcp add --web' 명령어를 사용하여 원격 MCP 서버를 연결하거나, 최신 업데이트된 자동 완성 및 파일 클릭 기능을 활용할 수 있습니다.",
+      "cost": "미확인",
+      "performance": "미확인",
+      "strengths": "터미널 내 원격 MCP 서버 연결 지원, 명령어 자동 완성 및 파일 미리보기 기능으로 워크플로우 개선.",
+      "limitations": "일부 기능은 유료 플랜 사용자에게 제한되며, 특정 OS 환경에서의 경로 인식 및 권한 관련 버그가 보고되었습니다.",
+      "mode": "ai-assisted",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        "Added `claude mcp add --web` to add a remote MCP server as a claude.ai connector from your terminal, on paid plans",
+        "Added click to view: in fullscreen outside VS Code, in a git repository and a window 110 columns or wider"
+      ],
+      "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
+      "confidence": "검토 필요",
+      "voiceMood": "curious",
+      "voiceHook": "Claude Code가 이번엔 터미널에서 MCP 서버를 바로 붙일 수 있게 업데이트됐네? 꽤 흥미로운데, 직접 써보고 얼마나 편해졌는지 확인해볼래?",
+      "voiceTake": "단순히 기능을 늘리는 것보다 터미널 환경의 파편화된 버그들을 얼마나 깔끔하게 잡았는지가 관건이야. 업데이트 목록이 이렇게 길다는 건 그만큼 그동안 불편했다는 방증이기도 하니까, 실무에서 실제로 얼마나 안정적인지 꼼꼼히 따져봐야겠어.",
+      "imageCheckedAt": "2026-12-03T02:50:37.810565+00:00",
+      "fingerprint": "9e08ad02c91abd524ba0bc24"
+    },
     {
       "id": "feed-49abbdc1c6e300e0ccc219",
       "title": "Per-model token breakdown in the AI usage REST API",
@@ -24,7 +61,7 @@
       "urls": [
         "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api"
       ],
-      "score": 86,
+      "score": 81,
       "majorLaunch": false,
       "imageUrl": "https://blog.github.com/changelog-social/improvements.jpg",
       "imageSource": "공식 원문 대표 이미지",
@@ -51,6 +88,43 @@
       "fingerprint": "36ece67f9f19a67fdda93aac"
     },
     {
+      "id": "feed-29451cfad35c65c6713a33",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "date": "2026-12-02",
+      "topic": "보안",
+      "region": "해외",
+      "sourceLabel": "OpenAI 공식 발표",
+      "sourceType": "primary",
+      "urls": [
+        "https://openai.com/business/customer-stories/godaddy"
+      ],
+      "score": 81,
+      "majorLaunch": false,
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/49alAjopOl34PzTn0GIOM5/971425960e00216d7f99e56ed24f5c2c/GoDaddy-SEO-1920x1080.png?w=1600&h=900&fit=fill",
+      "imageSource": "공식 원문 대표 이미지",
+      "summary": "GoDaddy는 OpenAI Daybreak 모델을 도입하여 코드 리뷰, 취약점 분류, 레드팀 모의 해킹 및 제품 보안 테스트 자동화를 구축했습니다.",
+      "difference": "미확인",
+      "why": "수동 보안 검토만으로는 제품 개발 속도를 따라갈 수 없어, AI를 통해 개발 초기 단계부터 보안 평가를 통합하기 위함입니다.",
+      "usage": "Daybreak Blue는 코드 리뷰와 취약점 분류에, Daybreak Red는 공격자 관점의 레드팀 테스트에 활용됩니다.",
+      "cost": "미확인",
+      "performance": "미확인",
+      "strengths": "제품 개발 속도를 유지하면서 보안 리스크를 조기에 식별하고, 레거시 시스템까지 보안 커버리지를 확장할 수 있습니다.",
+      "limitations": "자동화된 보안 검사가 모든 의사결정을 대체할 수 없으며, 여전히 인간의 판단이 필요한 영역이 존재합니다.",
+      "mode": "ai-assisted",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product d",
+        "Daybreak Blue assists developers with code review and vulnerability triage, identifying potential security issues and assessing which need attention."
+      ],
+      "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
+      "confidence": "검토 필요",
+      "voiceMood": "skeptical",
+      "voiceHook": "GoDaddy가 OpenAI Daybreak로 보안 자동화를 했다는데, 이게 정말 수동 검토의 공백을 완벽히 메울 수 있을지 궁금하지 않아?",
+      "voiceTake": "개발 속도를 늦추지 않으려는 의도는 알겠는데, AI가 잡아내지 못하는 복합적인 취약점이나 논리적 결함까지 책임질 수 있을지는 의문이야. 자동화가 만능은 아닐 텐데, 실제 운영 환경에서 인간의 판단과 어떻게 균형을 맞출지 실무적인 검증 데이터가 더 필요해 보여.",
+      "imageCheckedAt": "2026-12-03T02:50:37.810565+00:00",
+      "fingerprint": "f9562e7f53100a20470f3223"
+    },
+    {
       "id": "feed-01370d0eda8ab93a1c9fe5",
       "title": "Gemini CLI · Release v0.72.0",
       "date": "2026-12-02",
@@ -61,7 +135,7 @@
       "urls": [
         "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0"
       ],
-      "score": 86,
+      "score": 81,
       "majorLaunch": false,
       "imageUrl": "",
       "imageSource": "",
@@ -84,7 +158,7 @@
       "voiceMood": "serious",
       "voiceHook": "Gemini CLI가 v0.72.0으로 업데이트됐어. 이번엔 편의성 개선뿐만 아니라 보안 인증까지 건드렸더라고. 실무 환경에서 세션 복구 방식이 바뀌었으니 다들 꼼꼼히 체크해 봐.",
       "voiceTake": "단순한 버그 수정인 줄 알았더니 서버 측 인증 강화까지 포함되어 있네. 편의성만 챙기다가 보안 정책 변경으로 워크플로우가 꼬이지 않게 세션 복구 로직부터 직접 테스트해 보는 게 좋겠어.",
-      "imageCheckedAt": "2026-12-02T22:07:07.448907+00:00",
+      "imageCheckedAt": "2026-12-03T02:50:37.810565+00:00",
       "fingerprint": "fc57e1e654cc17a87d88b72f"
     },
     {
@@ -98,7 +172,7 @@
       "urls": [
         "https://github.com/openai/codex/releases/tag/rust-v0.173.0"
       ],
-      "score": 81,
+      "score": 76,
       "majorLaunch": false,
       "imageUrl": "",
       "imageSource": "",
@@ -121,7 +195,7 @@
       "voiceMood": "curious",
       "voiceHook": "Codex 0.173.0 업데이트 소식을 가져왔어. 터미널 환경을 꽤 세밀하게 만질 수 있게 된 것 같은데, 네 작업 환경에선 어떻게 활용될지 궁금하지 않아?",
       "voiceTake": "단순한 기능 추가를 넘어 터미널 내 시각화와 MCP 연결성까지 챙긴 건 꽤 야심 찬 행보네. 다만 이런 변화가 실제 워크플로우의 복잡도를 낮춰줄지, 아니면 설정값만 늘리는 건 아닐지 직접 검증해 볼 필요가 있겠어.",
-      "imageCheckedAt": "2026-12-02T22:07:07.448907+00:00",
+      "imageCheckedAt": "2026-12-03T02:50:37.810565+00:00",
       "fingerprint": "38dee5f014dbe58a7b78fcb9"
     },
     {
@@ -135,7 +209,7 @@
       "urls": [
         "https://openai.com/index/expanding-our-salesforce-partnership"
       ],
-      "score": 81,
+      "score": 76,
       "majorLaunch": false,
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
       "imageSource": "공식 원문 대표 이미지",
@@ -160,80 +234,6 @@
       "voiceTake": "단순히 챗봇을 붙이는 수준을 넘어, 에이전트 'dots'가 실시간으로 업무를 수행한다는 점이 흥미로워. 다만, 실제 기업 환경에서 AI가 생성한 업데이트를 사람이 얼마나 꼼꼼히 검증할 수 있을지가 성패를 가를 핵심이겠지.",
       "imageCheckedAt": "2026-12-02T22:07:07.448907+00:00",
       "fingerprint": "369d985a8fe538409d098f40"
-    },
-    {
-      "id": "feed-068f78636796e5b6ebeb2c",
-      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
-      "date": "2026-12-01",
-      "topic": "보안",
-      "region": "해외",
-      "sourceLabel": "NVIDIA 개발자",
-      "sourceType": "primary",
-      "urls": [
-        "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx"
-      ],
-      "score": 81,
-      "majorLaunch": false,
-      "imageUrl": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/featured_image_1600x900.webp",
-      "imageSource": "공식 원문 대표 이미지",
-      "summary": "NVIDIA는 에이전트 보안을 위한 '에이전트 감시자(Agent Watchdog)' 워크플로우를 가속화하기 위해 Vera Rubin 플랫폼 내 Groq 3 LPX를 도입함.",
-      "difference": "토큰 시퀀스 대신 확률을 포함한 단일 결정을 생성하는 결정 모델(Decision-Model) 아키텍처를 사용하여 지연 시간을 단축함.",
-      "why": "에이전트가 수행하는 프롬프트, 도구 호출 등 상호작용의 보안 위험을 실시간으로 검사하기 위해 고속의 결정 처리 능력이 필요함.",
-      "usage": "에이전트와 외부 LLM, 도구, 사용자 간의 모든 트래픽을 검사하여 민감 정보 유출 방지 및 비정상적인 명령 실행을 차단함.",
-      "cost": "미확인",
-      "performance": "Gemma 4 31B 기준 중앙값 지연 시간 11배, P95 지연 시간 26배 단축 및 Clef 27B 모델에서 약 30배 빠른 성능 확인.",
-      "strengths": "컴파일러 스케줄링을 통한 결정론적 실행으로 P95 지연 시간을 중앙값의 2% 이내로 제어 가능함.",
-      "limitations": "원문에 근거 없음",
-      "mode": "ai-assisted",
-      "model": "gemini-3.1-flash-lite",
-      "evidence": [
-        "Groq 3 LPX uses compiler-scheduled, deterministic execution across 256 LPUs per rack to serve decision models with P95 latency within 2% of median lat",
-        "Benchmarks with cybersecurity providers showed LPX delivering 11x lower median latency and 26x lower P95 latency for Gemma 4 31B decisions"
-      ],
-      "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
-      "confidence": "검토 필요",
-      "voiceMood": "serious",
-      "voiceHook": "에이전트가 똑똑해질수록 뒤에서 몰래 딴짓하는 건 아닌지 감시할 눈이 필요해졌는데, NVIDIA가 그 역할을 할 새로운 하드웨어를 들고 왔네.",
-      "voiceTake": "단순히 토큰을 뱉는 게 아니라 '결정'만 내리겠다는 발상이 흥미롭긴 해. 다만, 보안 검증 모델 자체가 공격받거나 판단 오류를 일으킬 가능성은 없는지 실제 워크로드에서 면밀히 따져봐야겠어.",
-      "imageCheckedAt": "2026-12-02T10:55:48.721477+00:00",
-      "fingerprint": "4a898346d741e0d6815457a7"
-    },
-    {
-      "id": "feed-f428fd236726746dfb2fd5",
-      "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
-      "date": "2026-12-02",
-      "topic": "AI 인프라",
-      "region": "해외",
-      "sourceLabel": "Mistral AI",
-      "sourceType": "primary",
-      "urls": [
-        "https://mistral.ai/news/keyrings-textorca-watermark"
-      ],
-      "score": 76,
-      "majorLaunch": false,
-      "imageUrl": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
-      "imageSource": "공식 원문 대표 이미지",
-      "summary": "Keyrings는 Gumbel-max 샘플링과 비밀 PRF 키를 사용하여 모델의 토큰 분포를 왜곡하지 않고 워터마크를 삽입하는 방식이며, TextOrca는 이를 탐지하는 검증 도구입니다.",
-      "difference": "기존의 로짓 편향(logit bias) 방식과 달리 토큰 분포를 왜곡하지 않으며, 추론 시 추측 디코딩(speculative decoding)을 지원합니다.",
-      "why": "기존 워터마크 방식은 토큰 확률 분포를 인위적으로 조정하여 모델 성능 저하를 유발할 수 있으나, 본 방식은 샘플링 과정에서 비밀 키를 활용해 통계적 신호를 삽입하므로 품질 저하가 없습니다.",
-      "usage": "LLM 생성 텍스트의 AI 생성 여부를 판별하는 워터마킹 및 탐지 시스템으로 사용됩니다.",
-      "cost": "미확인",
-      "performance": "0.1% FPR 기준 91~95% 탐지율을 기록하며, 기존 TextSeal 대비 우수한 탐지 성능을 보입니다.",
-      "strengths": "왜곡 없는 샘플링, 추측 디코딩 지원, Lean 4를 통한 기계 검증된 수학적 보증.",
-      "limitations": "원문에 근거 없음",
-      "mode": "ai-assisted",
-      "model": "gemini-3.1-flash-lite",
-      "evidence": [
-        "Keyrings introduces a distortion-free LLM watermarking method using Gumbel-max sampling with secret PRF keys",
-        "achieving 91–95% detection rates at 0.1% FPR"
-      ],
-      "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
-      "confidence": "검토 필요",
-      "voiceMood": "curious",
-      "voiceHook": "AI가 쓴 글인지 감쪽같이 알아채는 새로운 기술이 나왔다는데, 정말 왜곡 없이 흔적만 남길 수 있는 건지 궁금하지 않아?",
-      "voiceTake": "로짓을 건드리지 않고 샘플링 과정에서 통계적 신호를 숨기는 방식이라니 꽤 영리하네. 다만 실제 서비스 환경에서 추측 디코딩과 결합했을 때의 안정성은 직접 데이터를 돌려봐야 알겠지.",
-      "imageCheckedAt": "2026-12-02T21:44:13.679046+00:00",
-      "fingerprint": "76b9a214976b95932da73ac6"
     },
     {
       "id": "feed-bc1a37510fbcc2c0731f6e",
@@ -269,45 +269,45 @@
       "voiceMood": "skeptical",
       "voiceHook": "젠슨 황이 갑자기 파란 재킷을 입고 나타났다길래 무슨 대단한 기술이라도 들고 왔나 했더니, 정작 중요한 신제품 정보는 쏙 빠져 있네?",
       "voiceTake": "CEO의 깜짝 등장과 복장 변화 같은 가십성 이슈에만 집중하는 건 본질을 흐리는 일이야. 화려한 퍼포먼스 뒤에 숨겨진 신제품의 실질적인 성능 지표부터 투명하게 공개하는 게 우선 아닐까?",
-      "imageCheckedAt": "2026-12-02T22:07:07.448907+00:00",
+      "imageCheckedAt": "2026-12-03T02:50:37.810565+00:00",
       "fingerprint": "1de79bffe6cb8afcb4de6a81"
     },
     {
-      "id": "feed-9e0f0e3036c38c598448f0",
-      "title": "GPT-6.2 아스트라, 전문가가 5개월간 설계한 해킹 시험 5시간 만에 돌파",
-      "date": "2026-12-02",
-      "topic": "모델 출시",
+      "id": "feed-b06d6247ba7c06e5ede825",
+      "title": "엔비디아 사태에 엇갈린 미 정부 메시지...국무부 조사 요구·국방부 옹호",
+      "date": "2026-12-03",
+      "topic": "반도체",
       "region": "한국",
       "sourceLabel": "AI타임스 (보도)",
       "sourceType": "secondary",
       "urls": [
-        "https://www.aitimes.com/news/articleView.html?idxno=218039"
+        "https://www.aitimes.com/news/articleView.html?idxno=218045"
       ],
       "score": 62,
       "majorLaunch": false,
       "imageUrl": "",
       "imageSource": "",
-      "summary": "오픈AI의 GPT-6.2 아스트라 모델이 영국 AI안전연구소의 '제로 에너지' 사이버 보안 평가를 5시간 만에 통과했습니다.",
-      "difference": "원문에 근거 없음",
-      "why": "AI가 스스로 새로운 공격 경로를 발견하며 기존의 안전성 평가 체계가 가진 한계를 노출했기 때문입니다.",
-      "usage": "AI 모델의 자율적 공격 탐지 및 보안 취약점 대응 시나리오에 대한 스트레스 테스트를 수행해 보십시오.",
+      "summary": "엔비디아의 첨단 AI 반도체 중국 유출 의혹을 두고 미국 정부 부처 간 상충하는 입장이 표명됨.",
+      "difference": "미확인",
+      "why": "국무부의 조사 요구와 법무부의 수사 대상 제외 입장이 대립하며 부처 간 정책적 혼선이 발생함.",
+      "usage": "실무 검증 아이디어: 엔비디아의 수출 통제 준수 프로세스에 대한 외부 감사 보고서와 정부 부처별 공식 성명을 대조하여 정책적 불확실성 범위를 파악해야 함.",
       "cost": "미확인",
-      "performance": "인간 전문가가 5개월간 설계한 해킹 시험을 5시간 만에 돌파함",
-      "strengths": "새로운 공격 경로를 스스로 발견할 수 있는 수준의 사이버 공격 역량 보유",
-      "limitations": "기존 안전성 평가 체계의 한계가 드러남",
+      "performance": "미확인",
+      "strengths": "원문에 근거 없음",
+      "limitations": "부처 간 메시지 불일치로 인한 수출 통제 정책의 실효성 의문 제기.",
       "mode": "ai-assisted",
       "model": "gemini-3.1-flash-lite",
       "evidence": [
-        "인간 사이버 보안 전문가들이 5개월에 걸쳐 설계한 최고 난도 해킹 시험을 최단 약 5시간 만에 통과했다.",
-        "새로운 공격 경로를 스스로 발견하는 등 AI의 사이버 공격 역량이 빠르게 발전하면서 기존 안전성 평가 체계의 한계도 드러나고 있다."
+        "엔비디아의 첨단 AI 반도체 중국 유출 의혹을 둘러싸고 미국 정부 주요 부처가 서로 다른 메시지를 내놓고 있다.",
+        "국무부가 철저한 조사를 요구한 가운데 법무부는 엔비디아가 수사 대상이 아니라고 밝혔고"
       ],
       "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
       "confidence": "검토 필요",
       "voiceMood": "skeptical",
-      "voiceHook": "AI가 인간의 5개월 치 노력을 5시간 만에 무력화했다니, 이게 정말 기술의 진보인지 아니면 우리가 통제력을 잃어가는 신호인지 궁금하지 않아?",
-      "voiceTake": "전문가들이 공들인 보안 체계가 이렇게 허무하게 뚫리는 걸 보니, AI 안전성 평가라는 게 과연 실효성이 있는 건지 의문이 드네. 모델의 성능이 올라가는 속도를 기존의 정적인 평가 방식이 전혀 따라가지 못하고 있는 것 같아.",
-      "imageCheckedAt": "2026-12-02T22:07:07.448907+00:00",
-      "fingerprint": "b839c3506b54b2dae0da9927"
+      "voiceHook": "엔비디아를 둘러싼 미국 정부의 엇갈린 행보가 심상치 않네. 국무부와 법무부의 입장이 이렇게까지 갈리는 이유가 도대체 뭘까?",
+      "voiceTake": "단순한 부처 간 소통 오류인지, 아니면 전략적 가치를 둔 고도의 정치적 계산인지 명확히 짚고 넘어가야 해. 정부가 한목소리를 내지 못하는 상황에서 기업의 리스크만 커지는 꼴이니 말이야.",
+      "imageCheckedAt": "2026-12-03T02:50:37.810565+00:00",
+      "fingerprint": "99664bf573bc57ed666dae23"
     }
   ],
   "disclaimer": "원문 기반 정보 정리입니다. AI 보조 분석은 사실 검증을 대체하지 않으며 가격·성능·이전 기술과의 차이가 확인되지 않으면 미확인으로 표시합니다."
