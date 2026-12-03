@@ -2,11 +2,11 @@ name: Project Moon weekly Discord briefing
 
 on:
   schedule:
-    # Every Sunday at 20:23 Korea Standard Time (UTC 11:23).
-    - cron: '23 11 * * 0'
+    # Every Thursday at 20:23 Korea Standard Time (UTC 11:23).
+    - cron: '23 11 * * 4'
     # Backup execution at 20:53 KST if GitHub misses the first schedule.
     # The independent ISO-week ledger prevents another normal send.
-    - cron: '53 11 * * 0'
+    - cron: '53 11 * * 4'
   workflow_dispatch:
     inputs:
       send_now:
