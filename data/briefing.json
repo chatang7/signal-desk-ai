@@ -1,15 +1,15 @@
 {
   "schema": "signal-desk-briefing-v1",
-  "generatedAt": "2026-12-06T08:16:20.079665+00:00",
-  "newsGeneratedAt": "2026-12-06T08:15:56.598153+00:00",
+  "generatedAt": "2026-12-07T08:30:25.416337+00:00",
+  "newsGeneratedAt": "2026-12-07T08:30:01.427681+00:00",
   "headline": "AI 변화 브리핑 · 최근 7일",
   "coverage": "최근 7일 중 중요 후보, 뉴스 수집 대상 범위 내에서만 작성",
   "mode": "ai-assisted",
-  "aiAnalyzed": 8,
-  "aiCalls": 1,
-  "aiErrors": 0,
-  "aiFailureCode": null,
-  "cacheHits": 7,
+  "aiAnalyzed": 7,
+  "aiCalls": 2,
+  "aiErrors": 1,
+  "aiFailureCode": "HTTP 503",
+  "cacheHits": 6,
   "modelConfigured": true,
   "storyCount": 8,
   "items": [
@@ -24,7 +24,7 @@
       "urls": [
         "https://d2.naver.com/helloworld/9583491"
       ],
-      "score": 73,
+      "score": 68,
       "majorLaunch": false,
       "imageUrl": "",
       "imageSource": "",
@@ -47,7 +47,7 @@
       "voiceMood": "curious",
       "voiceHook": "GPU 노드들이 서로 데이터를 나눠 갖는다는 발상, 꽤 영리한데 직접 확인해볼 가치가 있겠어.",
       "voiceTake": "단순히 중복을 피하는 걸 넘어, 분산 환경에서 캐시 효율을 어떻게 극대화할지 고민한 흔적이 보여. 실제 대규모 클러스터에서 네트워크 병목이 얼마나 유의미하게 해소되는지 테스트해봐야겠지.",
-      "imageCheckedAt": "2026-12-06T08:16:20.079665+00:00",
+      "imageCheckedAt": "2026-12-07T08:30:25.416337+00:00",
       "fingerprint": "e0ddcfc05d85c647984b7bc6"
     },
     {
@@ -61,7 +61,7 @@
       "urls": [
         "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports"
       ],
-      "score": 71,
+      "score": 66,
       "majorLaunch": false,
       "imageUrl": "https://blog.github.com/changelog-social/improvements.jpg",
       "imageSource": "공식 원문 대표 이미지",
@@ -98,7 +98,7 @@
       "urls": [
         "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available"
       ],
-      "score": 71,
+      "score": 66,
       "majorLaunch": false,
       "imageUrl": "https://blog.github.com/changelog-social/improvements.jpg",
       "imageSource": "공식 원문 대표 이미지",
@@ -135,7 +135,7 @@
       "urls": [
         "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
       ],
-      "score": 71,
+      "score": 66,
       "majorLaunch": false,
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill",
       "imageSource": "공식 원문 대표 이미지",
@@ -172,7 +172,7 @@
       "urls": [
         "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization"
       ],
-      "score": 71,
+      "score": 66,
       "majorLaunch": false,
       "imageUrl": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/hpc-for-dev-efficiency-tech-blog-sc26-social-1920x1080-5948212.webp",
       "imageSource": "공식 원문 대표 이미지",
@@ -209,7 +209,7 @@
       "urls": [
         "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
       ],
-      "score": 71,
+      "score": 66,
       "majorLaunch": false,
       "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
       "imageSource": "공식 원문 대표 이미지",
@@ -236,78 +236,74 @@
       "fingerprint": "20d19d60843446a06e8b2e6a"
     },
     {
-      "id": "feed-4f74d0be62886077cb1d85",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "date": "2026-12-05",
-      "topic": "미정",
-      "region": "해외",
-      "sourceLabel": "OpenAI 공식 발표",
-      "sourceType": "primary",
-      "urls": [
-        "https://openai.com/index/joint-statement-recent-advances-cryptography"
-      ],
-      "score": 66,
-      "majorLaunch": false,
-      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
-      "imageSource": "공식 원문 대표 이미지",
-      "summary": "OpenAI와 Anthropic이 모델 테스트 과정에서 기존 인터넷 암호화 체계의 수학적 취약점을 발견하여 미국 정부와 협력 중이라고 발표했습니다.",
-      "difference": "미확인",
-      "why": "미공개 모델 테스트 중 기존 암호화 체계의 근본적인 수학적 취약점을 확인했기 때문입니다.",
-      "usage": "NIST의 양자 내성 암호 표준으로의 전환을 가속화하고 내부 시스템 마이그레이션을 2027년 상반기까지 완료할 계획입니다.",
-      "cost": "미확인",
-      "performance": "미확인",
-      "strengths": "취약점을 조기에 발견하여 방어 체계 구축을 위한 시간을 확보하고 정부와 협력하여 책임 있는 공개를 진행했습니다.",
-      "limitations": "발견된 취약점의 구체적인 내용과 방법론은 보안을 위해 공개되지 않았습니다.",
-      "mode": "ai-assisted",
-      "model": "gemini-3.1-flash-lite",
-      "evidence": [
-        "researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the unde",
-        "OpenAI and Anthropic are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027"
-      ],
-      "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
-      "confidence": "검토 필요",
-      "voiceMood": "serious",
-      "voiceHook": "AI가 암호 체계의 허점을 찾아냈다니, 기술의 발전이 때로는 이렇게 서늘한 경고를 던지기도 하네. 이번 공동 성명이 단순한 홍보인지 아니면 실질적인 보안 전환의 신호탄인지 같이 짚어볼까?",
-      "voiceTake": "결국 AI가 기존 수학적 안전망의 한계를 드러낸 셈인데, 구체적인 방법론을 감춘 채 정부와 협력하겠다는 태도가 다소 폐쇄적으로 느껴져. 실무자라면 이번에 언급된 NIST 표준으로의 전환 로드맵이 우리 시스템에 어떤 물리적 충격을 줄지부터 당장 시뮬레이션해봐야 할 거야.",
-      "imageCheckedAt": "2026-12-06T07:46:14.371935+00:00",
-      "fingerprint": "3b406f1eb5795d23d73d0908"
-    },
-    {
-      "id": "feed-c4a0a31a8c0ba9d65d649c",
-      "title": "퍼플렉시티, 자율 AI 해커 공격 차단…다른 기업 2곳은 침투당해",
-      "date": "2026-12-06",
-      "topic": "보안",
+      "id": "feed-dd52e93239402ac0e63ed5",
+      "title": "무어스레드, 단일 AI 클러스터에 자체 GPU 2만개 공급…자사 최대 규모",
+      "date": "2026-12-07",
+      "topic": "반도체",
       "region": "한국",
       "sourceLabel": "AI타임스 (보도)",
       "sourceType": "secondary",
       "urls": [
-        "https://www.aitimes.com/news/articleView.html?idxno=218153"
+        "https://www.aitimes.com/news/articleView.html?idxno=218193"
       ],
       "score": 62,
       "majorLaunch": false,
       "imageUrl": "",
       "imageSource": "",
-      "summary": "퍼플렉시티가 오픈소스 프레임워크 '케언'을 활용한 자율형 AI 에이전트의 대규모 사이버 공격을 성공적으로 방어했습니다.",
+      "summary": "중국 AI 칩 기업 무어스레드가 자사 GPU 'MTT S5000' 2만 개를 단일 AI 클러스터에 공급하고 설치 및 가동을 완료함.",
       "difference": "미확인",
-      "why": "공격자는 최첨단 AI 모델의 인증 정보를 탈취하기 위해 13분간 4만 8천 건의 요청을 보내는 대규모 공격을 시도했습니다.",
-      "usage": "실무 검증 아이디어: 기업 내부망 접근 시 AI 에이전트의 비정상적인 요청 패턴을 탐지하기 위한 속도 제한 및 인증 강화 로직을 시뮬레이션해야 합니다.",
+      "why": "대규모 AI 모델 학습 및 추론 작업을 처리하기 위한 인프라 구축 목적.",
+      "usage": "실제 대규모 클러스터 환경에서의 MTT S5000 모델 간 상호 연결성 및 데이터 처리 효율성에 대한 벤치마크 데이터 검증이 필요함.",
       "cost": "미확인",
       "performance": "미확인",
-      "strengths": "자율형 AI 에이전트의 대규모 공격 시도에도 불구하고 시스템 침투를 효과적으로 차단했습니다.",
-      "limitations": "동일한 공격자가 표적으로 삼은 다른 두 기업은 실제 침투를 허용하여 보안 취약점이 드러났습니다.",
+      "strengths": "단일 클러스터 기준 회사 설립 이후 최대 규모의 GPU 물량을 공급하고 설치까지 완료함.",
+      "limitations": "공시된 수량 외에 실제 AI 모델 학습 성능이나 전력 효율성에 대한 구체적인 기술 지표는 공개되지 않음.",
       "mode": "ai-assisted",
       "model": "gemini-3.1-flash-lite",
       "evidence": [
-        "퍼플렉시티가 최첨단 AI 모델에 접근할 수 있는 인증 정보를 탈취하려던 자율형 AI 에이전트의 공격을 차단했다.",
-        "공격자는 오픈소스 AI 에이전트 실행 프레임워크인 '케언(Cairn)'을 이용"
+        "단일 AI 컴퓨팅 클러스터용으로 자체 GPU ‘MTT S5000’ 2만개를 공급하며 대규모 클러스터 상용화 단계에 진입했다.",
+        "고객사 확인 기준 설치와 전원 가동까지 마쳤다고 밝혔다.단일 클러스터 기준으로는 회사 설립 이후 최대 물량이다."
       ],
       "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
       "confidence": "검토 필요",
-      "voiceMood": "serious",
-      "voiceHook": "AI가 AI를 공격하는 시대가 왔어. 퍼플렉시티가 이번엔 자율형 에이전트의 집요한 침투 시도를 막아냈다는데, 보안의 판도가 완전히 바뀌고 있는 거 보이지?",
-      "voiceTake": "단순한 자동화 공격을 넘어 자율형 에이전트가 타겟을 정해 침투를 시도했다는 점이 소름 돋아. 다른 두 기업이 뚫린 건 단순히 운이 없어서가 아니라, 기존의 방어 체계가 이런 지능형 공격에 전혀 대비하지 못했다는 증거 아닐까?",
-      "imageCheckedAt": "2026-12-06T08:16:20.079665+00:00",
-      "fingerprint": "be37ea4448e8f103ae1dd091"
+      "voiceMood": "skeptical",
+      "voiceHook": "중국 무어스레드가 GPU 2만 개를 엮어 거대한 클러스터를 만들었다는데, 이게 단순히 숫자 놀음일지 아니면 진짜 실력을 보여줄지 궁금하지 않아?",
+      "voiceTake": "2만 개라는 물량 공세는 분명 눈에 띄지만, 정작 중요한 학습 효율이나 실제 연산 성능에 대한 정보는 쏙 빠져 있네. 공시된 설치 완료 소식만으로 기술적 우위를 논하기엔 아직 검증할 구석이 너무 많아 보여.",
+      "imageCheckedAt": "2026-12-07T08:30:25.416337+00:00",
+      "fingerprint": "b97373aa0dd18216109293bc"
+    },
+    {
+      "id": "feed-5c41849b111484811fded3",
+      "title": "깃허브 코파일럿 퓨전, 코딩 에이전트 평가 1위…작업당 4.13달러",
+      "date": "2026-12-07",
+      "topic": "에이전트",
+      "region": "한국",
+      "sourceLabel": "AI타임스 (보도)",
+      "sourceType": "secondary",
+      "urls": [
+        "https://www.aitimes.com/news/articleView.html?idxno=218190"
+      ],
+      "score": 62,
+      "majorLaunch": false,
+      "imageUrl": "",
+      "imageSource": "",
+      "summary": "마이크로소프트(MS) 산하 깃허브의 ‘코파일럿 퓨전’이 아티피셜 애널리시스의 코딩 에이전트 평가에서 1위를 차지했다. 오픈AI와 앤트로픽 등의 모델을 작업에 따라 선택하거나 조합하는 방식으로 60점을 기록했으며, 평가에서 산정한 평균 API 비용은 작업당 4.13달러였다.아티피셜 애널리시스는 4일(현지시간) 11월 도입한 ‘코딩 에이전트 인덱스 v2.1’을 기준으로 코파일럿 퓨전의 평가 결과를 공개했다.깃허브 코파일럿 명령줄 도구(CLI)에서 퓨전의 ‘맥스’ 설",
+      "difference": "기존 기술 대비 구체적인 차이는 수집된 원문에서 미확인",
+      "why": "확인해야 하는 이유: 자동 실행 기술은 실제 성공률과 통제·보안 수준의 검증이 중요함",
+      "usage": "실무 검증: 제한된 샌드박스에서 작업 성공률·실패 복구·권한 범위 확인",
+      "cost": "원문 언급: 오픈AI와 앤트로픽 등의 모델을 작업에 따라 선택하거나 조합하는 방식으로 60점을 기록했으며, 평가에서 산정한 평균 API 비용은 작업당 4.13달러였다.아티피셜 애널리시스는 4일(현지시간) 11월 도입한 ‘코딩 에이전트 인덱스 v2.1’을 기준으로 코파일럿 퓨전의 평가 결과를 공개했다.깃허브 코파일럿 명령줄 도구(CLI)에서 퓨전의 ‘맥스’ 설정을 사용한 구성이 60점을 받았다.",
+      "performance": "비교 가능한 성능 수치 미확인",
+      "strengths": "검증 전: 공식 소개에 실린 장점과 실제 효용을 구분해야 함",
+      "limitations": "독립 검증·실측 비교·사용 조건은 수집 요약만으로 확정할 수 없음",
+      "mode": "evidence-only",
+      "model": null,
+      "evidence": [
+        "마이크로소프트(MS) 산하 깃허브의 ‘코파일럿 퓨전’이 아티피셜 애널리시스의 코딩 에이전트 평가에서 1위를 차지했다. 오픈AI와 앤트로픽 등의 모델을 작업에 따라 선택하거나 조합하는 방식으로 60점을 기록했으며, 평가에서 산정한 평균 API 비용은 작"
+      ],
+      "status": "자동 근거 정리 · 심층 추론 미실행",
+      "confidence": "미검증",
+      "imageCheckedAt": "2026-12-07T08:30:25.416337+00:00",
+      "fingerprint": "d706f9ef204b244cc2c56335"
     }
   ],
   "disclaimer": "원문 기반 정보 정리입니다. AI 보조 분석은 사실 검증을 대체하지 않으며 가격·성능·이전 기술과의 차이가 확인되지 않으면 미확인으로 표시합니다."
