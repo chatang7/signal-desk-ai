@@ -1,15 +1,15 @@
 {
   "schema": "signal-desk-briefing-v1",
-  "generatedAt": "2026-12-09T11:39:28.260810+00:00",
-  "newsGeneratedAt": "2026-12-09T11:39:04.991723+00:00",
+  "generatedAt": "2026-12-09T12:02:34.367605+00:00",
+  "newsGeneratedAt": "2026-12-09T12:02:14.165765+00:00",
   "headline": "AI 변화 브리핑 · 최근 7일",
   "coverage": "최근 7일 중 중요 후보, 뉴스 수집 대상 범위 내에서만 작성",
   "mode": "ai-assisted",
   "aiAnalyzed": 4,
   "aiCalls": 4,
-  "aiErrors": 2,
+  "aiErrors": 4,
   "aiFailureCode": "HTTP 503",
-  "cacheHits": 2,
+  "cacheHits": 4,
   "modelConfigured": true,
   "storyCount": 8,
   "items": [
@@ -43,7 +43,7 @@
       ],
       "status": "자동 근거 정리 · 심층 추론 미실행",
       "confidence": "미검증",
-      "imageCheckedAt": "2026-12-09T11:39:28.260810+00:00",
+      "imageCheckedAt": "2026-12-09T12:02:34.367605+00:00",
       "fingerprint": "75601d7fbda5d33263827371"
     },
     {
@@ -79,7 +79,7 @@
       "voiceMood": "curious",
       "voiceHook": "이번 Codex 업데이트, 클라우드 작업부터 TUI 세부 설정까지 꽤 공들인 흔적이 보이네?",
       "voiceTake": "단순한 기능 추가처럼 보이지만, TUI 반응성 개선이나 Git 워크트리 통합 같은 건 실무 생산성에 직결되는 부분이야. 다만 이런 도구들이 실제 워크플로우에서 얼마나 매끄럽게 녹아들지는 직접 써보며 검증해봐야겠지.",
-      "imageCheckedAt": "2026-12-09T11:39:28.260810+00:00",
+      "imageCheckedAt": "2026-12-09T12:02:34.367605+00:00",
       "fingerprint": "0df9419bd51cd5c08e446105"
     },
     {
@@ -149,7 +149,7 @@
       ],
       "status": "자동 근거 정리 · 심층 추론 미실행",
       "confidence": "미검증",
-      "imageCheckedAt": "2026-12-09T11:39:28.260810+00:00",
+      "imageCheckedAt": "2026-12-09T12:02:34.367605+00:00",
       "fingerprint": "621d7534963a6547aec9a1ce"
     },
     {
@@ -186,7 +186,7 @@
       "voiceMood": "curious",
       "voiceHook": "다들 에이전트니 하네스니 떠들지만, 정작 머릿속에 그리는 그림은 제각각인 거 알고 있었어?",
       "voiceTake": "용어 정의조차 합의되지 않은 상태에서 기술 논의를 이어가는 건 사상누각이나 다름없지. 네가 쓰는 그 단어가 상대방에게도 똑같은 의미로 전달되는지부터 확인해 보는 게 어때?",
-      "imageCheckedAt": "2026-12-09T11:39:28.260810+00:00",
+      "imageCheckedAt": "2026-12-09T12:02:34.367605+00:00",
       "fingerprint": "b4304136ce1fd4db9500cef8"
     },
     {
@@ -256,7 +256,7 @@
       "voiceMood": "curious",
       "voiceHook": "vLLM이 또 한 번 판을 키웠네? 최신 하드웨어까지 싹 다 집어삼키려는 모양인데, 이번 업데이트가 정말 그만큼의 성능을 뽑아줄지 궁금하지 않아?",
       "voiceTake": "단순히 모델 목록만 늘린 게 아니라 하드웨어 아키텍처별로 최적화 커널을 쪼개 넣은 게 눈에 띄어. 다만, Mamba1 같은 기존 자산을 과감히 쳐낸 건 성능을 위한 선택인지, 아니면 유지보수 부담 때문인지 좀 더 뜯어볼 필요가 있겠어.",
-      "imageCheckedAt": "2026-12-09T11:39:28.260810+00:00",
+      "imageCheckedAt": "2026-12-09T12:02:34.367605+00:00",
       "fingerprint": "59a156080469fb648bb5a131"
     },
     {
