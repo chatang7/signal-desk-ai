@@ -1,7 +1,7 @@
 {
   "schema": "signal-desk-briefing-v1",
-  "generatedAt": "2026-12-10T14:34:36.474408+00:00",
-  "newsGeneratedAt": "2026-12-10T14:34:15.585712+00:00",
+  "generatedAt": "2026-12-10T14:52:42.027141+00:00",
+  "newsGeneratedAt": "2026-12-10T14:52:17.771208+00:00",
   "headline": "AI 변화 브리핑 · 최근 7일",
   "coverage": "최근 7일 중 중요 후보, 뉴스 수집 대상 범위 내에서만 작성",
   "mode": "ai-assisted",
@@ -43,7 +43,7 @@
       ],
       "status": "자동 근거 정리 · 심층 추론 미실행",
       "confidence": "미검증",
-      "imageCheckedAt": "2026-12-10T14:34:36.474408+00:00",
+      "imageCheckedAt": "2026-12-10T14:52:42.027141+00:00",
       "fingerprint": "efd86770176df1a04b267ca0"
     },
     {
@@ -76,7 +76,7 @@
       ],
       "status": "자동 근거 정리 · 심층 추론 미실행",
       "confidence": "미검증",
-      "imageCheckedAt": "2026-12-10T14:34:36.474408+00:00",
+      "imageCheckedAt": "2026-12-10T14:52:42.027141+00:00",
       "fingerprint": "3f15c00d1d3b75dbd9dfcc3c"
     },
     {
@@ -142,7 +142,7 @@
       ],
       "status": "자동 근거 정리 · 심층 추론 미실행",
       "confidence": "미검증",
-      "imageCheckedAt": "2026-12-10T14:34:36.474408+00:00",
+      "imageCheckedAt": "2026-12-10T14:52:42.027141+00:00",
       "fingerprint": "75601d7fbda5d33263827371"
     },
     {
@@ -240,7 +240,7 @@
       "voiceMood": "curious",
       "voiceHook": "이번 Codex 업데이트, 클라우드 작업부터 TUI 세부 설정까지 꽤 공들인 흔적이 보이네?",
       "voiceTake": "단순한 기능 추가처럼 보이지만, TUI 반응성 개선이나 Git 워크트리 통합 같은 건 실무 생산성에 직결되는 부분이야. 다만 이런 도구들이 실제 워크플로우에서 얼마나 매끄럽게 녹아들지는 직접 써보며 검증해봐야겠지.",
-      "imageCheckedAt": "2026-12-10T14:34:36.474408+00:00",
+      "imageCheckedAt": "2026-12-10T14:52:42.027141+00:00",
       "fingerprint": "0df9419bd51cd5c08e446105"
     },
     {
