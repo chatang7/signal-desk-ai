@@ -4,9 +4,13 @@ on:
   schedule:
     # Every Thursday at 20:23 Korea Standard Time (UTC 11:23).
     - cron: '23 11 * * 4'
-    # Backup execution at 20:53 KST if GitHub misses the first schedule.
-    # The independent ISO-week ledger prevents another normal send.
+    # Same-day backup on Thursday at 20:53 KST.
     - cron: '53 11 * * 4'
+    # If GitHub drops both Thursday schedule events, retry on Friday at 20:37 KST.
+    - cron: '37 11 * * 5'
+    # Last-resort Saturday at 21:07 KST (same ISO week).
+    # The independent ISO-week ledger prevents duplicate weekly sends.
+    - cron: '07 12 * * 6'
   workflow_dispatch:
     inputs:
       send_now:
