@@ -1,6 +1,6 @@
 {
   "schema": "project-moon-weekly-v1",
-  "lastWeek": "2026-W49",
+  "lastWeek": "2026-W50",
   "history": [
     {
       "week": "2026-W49",
@@ -24,6 +24,15 @@
         "youtube:L4UMpV5eVfQ"
       ],
       "edition": "2026-12-02-compact-korean-illustrated"
+    },
+    {
+      "week": "2026-W50",
+      "at": "2026-12-11T13:29:48.197673+09:00",
+      "messageId": "1580803828591104011",
+      "ids": [
+        "steam:1851095567587101",
+        "steam:1851729137113717"
+      ]
     }
   ]
 }
