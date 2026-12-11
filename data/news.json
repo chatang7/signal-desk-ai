@@ -1,6 +1,6 @@
 {
   "schema": "signal-desk-public-feed-v1",
-  "generatedAt": "2026-12-11T00:10:53.930321+00:00",
+  "generatedAt": "2026-12-11T15:21:00.185551+00:00",
   "successfulSources": 22,
   "failedSources": 0,
   "sources": [
@@ -57,7 +57,7 @@
     {
       "source": "Google DeepMind",
       "ok": true,
-      "count": 3
+      "count": 4
     },
     {
       "source": "카카오테크",
@@ -92,7 +92,7 @@
     {
       "source": "Microsoft Research",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "source": "GitHub Copilot",
@@ -116,6 +116,102 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-faa2d9052ec33f00c6b0d4",
+      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=218361",
+      "title": "앤트로픽, AI 연구 자동화 위험 ‘낮음’에서 ‘불확실’로 변경",
+      "topic": "에이전트",
+      "region": "한국",
+      "date": "2026-12-11",
+      "summary": "AI 안전을 강조해 온 앤트로픽이 자사 모델을 활용한 차세대 AI 개발의 재앙적 위험 평가를 ‘낮음(Low)’에서 ‘불확실(Uncertain)’로 변경했다. 위험 가능성을 경고하는 데서 나아가, 내부 모델의 능력 향상으로 기존의 ‘낮음’ 평가를 유지하기 어려워졌다고 공식적으로 인정했다.앤트로픽은 10일(현지시간) 공식 발표를 통해 지난 8월 공개한 위험 평가를 갱신했다. 회사는 “더 이상 위험이 낮다고 자신 있게 말할 수 없다”면서도 ‘중간’이나 ‘높음’으로 평가하는 것은 과도하다고 설명했다.회사는 며칠 사이 AI 안전 관련 연구와",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://www.aitimes.com/news/articleView.html?idxno=218361"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 2,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "AI타임스 (보도)",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
+      "sourceType": "secondary",
+      "relatedSources": [
+        "AI타임스 (보도)"
+      ]
+    },
+    {
+      "id": "feed-f8940ab7b8b5a5802ee699",
+      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=218349",
+      "title": "딥시크, IPO 목표 기업가치 330조원...내년 2월 초 상장 신청 전망",
+      "topic": "AI 기업",
+      "region": "한국",
+      "date": "2026-12-11",
+      "summary": "딥시크가 기업가치 2500억달러(약 330조원)를 목표로 기업공개(IPO)를 검토 중인 것으로 알려졌다. 불과 두달 전 투자 유치 당시 평가액의 3배에 가까운 규모로, 내년 2월 초 상장을 신청해 내년 중반 증시에 입성한다는 구상이다.로이터는 10일(현지시간) 소식통 2명을 인용, 딥시크가 최근 내부적으로 IPO 목표 기업가치를 논의했으며 내년 2월6일까지 상장 신청서를 제출하는 방안을 검토하고 있다고 보도했다.규제 당국의 심사가 신속하게 이뤄지면 내년 중반 상하이 증권거래소의 기술주 중심 시장인 스타마켓(STAR Market)에",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://www.aitimes.com/news/articleView.html?idxno=218349"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 2,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "AI타임스 (보도)",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
+      "sourceType": "secondary",
+      "relatedSources": [
+        "AI타임스 (보도)"
+      ]
+    },
+    {
+      "id": "feed-e3961270f4f0c566bd09d1",
+      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=218350",
+      "title": "엔스케일, 앤트로픽 데이터센터 건설 잠정 중단...엔비디아 신용보증 지연",
+      "topic": "반도체",
+      "region": "한국",
+      "date": "2026-12-11",
+      "summary": "영국 AI 클라우드 기업 엔스케일(Nscale)이 앤트로픽에 컴퓨팅 자원을 공급하기 위해 미국에서 건설 중인 대규모 데이터센터의 공사를 잠정 중단한다. 엔비디아의 신용보증 협상이 지연되면서 자금 조달에 차질이 생긴 것으로, 약 60조원 규모의 컴퓨팅 계약에도 영향을 미칠 수 있다.엔스케일은 9일(현지시간) 성명을 통해 미국 웨스트버지니아주 '모나크 컴퓨트 캠퍼스(Monarch Compute Campus)'의 건설 작업을 단계적으로 축소하고 일시 중단한다고 밝혔다. 시장 상황으로 인해 자금 조달에 예상보다 많은 시간이 걸리고 있으며,",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://www.aitimes.com/news/articleView.html?idxno=218350"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 2,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "AI타임스 (보도)",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
+      "sourceType": "secondary",
+      "relatedSources": [
+        "AI타임스 (보도)"
+      ]
+    },
     {
       "id": "feed-b744251277b5997c0ab176",
       "externalId": "https://www.aitimes.com/news/articleView.html?idxno=218318",
@@ -149,6 +245,226 @@
       ]
     },
     {
+      "id": "feed-a7842200b80e6c665b0537",
+      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=218356",
+      "title": "구글 14년차 엔지니어, AI 개발 속도에 항의하며 사임...\"무모한 경쟁\"",
+      "topic": "미정",
+      "region": "한국",
+      "date": "2026-12-11",
+      "summary": "구글에서 14년간 근무한 엔지니어가 회사의 AI 개발 속도와 안전 대응을 비판하며 사임했다. 특히 AI가 AI를 개발하는 경쟁에 주요 기업들이 뛰어들면서 인간이 감당하기 어려운 속도로 기술이 발전할 수 있다고 경고했다.제프 클링너 전 구글 수석 소프트웨어 엔지니어는 10일(현지시간) 공개한 사임 서한 '내가 구글을 떠난 이유(Why I Left Google)'를 통해 회사의 무기 개발 관련 약속 위반과 무모한 AI 개발 경쟁을 퇴사 이유로 꼽았다.클링너는 14년간 대부분 구글 번역팀에서 근무했다. 2016년 신경망 기반 번역 기술",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://www.aitimes.com/news/articleView.html?idxno=218356"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 2,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "AI타임스 (보도)",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
+      "sourceType": "secondary",
+      "relatedSources": [
+        "AI타임스 (보도)"
+      ]
+    },
+    {
+      "id": "feed-a180b58704452dd2719e8d",
+      "externalId": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026",
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-12-11",
+      "summary": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path to reaching billions of people. This year at NeurIPS, Microsoft researchers and their collaborators are sharing work spanning frontier AI capabilities, foundational research, efficie",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 4,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Microsoft Research",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
+      "relatedSources": [
+        "Microsoft Research"
+      ]
+    },
+    {
+      "id": "feed-8fe8160e374a8750c1cfce",
+      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=218334",
+      "title": "\"GPU 장애, AI한테 맡겨도 될까\"...베슬AI, 장애대응 벤치마크 공개",
+      "topic": "반도체",
+      "region": "한국",
+      "date": "2026-12-11",
+      "summary": "베슬AI(대표 안재만)는 AI 에이전트의 GPU 클러스터 장애대응 능력을 평가하는 벤치마크 'GC-벤치(GC-Bench)'를 공개했다고 11일 밝혔다.클러스터 내 동일한 'GPU 드라이버 시간 초과 오류' 경고 알림인 경우에도 드라이버 버그, GPU 카드 불량, 최근 승인된 변경 작업, 모니터링 시스템 자체의 오류 등으로 원인이 다양하고, 원인마다 대응책도 달라진다. GC-벤치는 이 같은 상황에서 에이전트가 실제 원인을 찾아내 권한 범위 내에서 조치를 취하며, 보고 내용에 대한 근거를 제시할 수 있는지를 평가하는 지표이다. 개별 G",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://www.aitimes.com/news/articleView.html?idxno=218334"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 2,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "AI타임스 (보도)",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
+      "sourceType": "secondary",
+      "relatedSources": [
+        "AI타임스 (보도)"
+      ]
+    },
+    {
+      "id": "feed-7ca95df875c0ffa18ab1a4",
+      "externalId": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "title": "Easing power grid congestion",
+      "topic": "미정",
+      "region": "해외",
+      "date": "2026-12-11",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion"
+      ],
+      "imageUrl": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
+      "importance": 3,
+      "reliability": 4,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Google DeepMind",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
+      "relatedSources": [
+        "Google DeepMind"
+      ]
+    },
+    {
+      "id": "feed-5232e4b68b587092bc7d4e",
+      "externalId": "https://huggingface.co/blog/hf-s3ream",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "topic": "미정",
+      "region": "해외",
+      "date": "2026-12-11",
+      "summary": "",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://huggingface.co/blog/hf-s3ream"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 4,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face 블로그",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
+      "relatedSources": [
+        "Hugging Face 블로그"
+      ]
+    },
+    {
+      "id": "feed-4550a298e99687d6389e33",
+      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=218348",
+      "title": "미국, 중국산 AI 모델 다운로드 시 신원 확인 의무화 추진",
+      "topic": "미정",
+      "region": "한국",
+      "date": "2026-12-11",
+      "summary": "미국 의회에서 중국산 고성능 AI 모델을 내려받거나 배포할 때 이용자의 신원 확인을 의무화하는 초당적 법안이 발의됐다. 중국산 AI를 기반으로 다른 국가에서 개발한 파생 모델도 규제 대상에 포함될 수 있어 글로벌 오픈소스 AI 생태계에도 영향을 미칠 것으로 보인다.조시 고트하이머 민주당 하원의원과 존 물레나르 공화당 하원의원은 9일(현지시간) 공식 발표를 통해 이 같은 내용을 담은 '트레이스법(TRACE Act)'을 발의했다고 밝혔다. 허깅페이스와 깃허브 등에서 고성능 AI 모델과 에이전트, 해킹 도구를 익명으로 내려받아 사이버 공",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://www.aitimes.com/news/articleView.html?idxno=218348"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 2,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "AI타임스 (보도)",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
+      "sourceType": "secondary",
+      "relatedSources": [
+        "AI타임스 (보도)"
+      ]
+    },
+    {
+      "id": "feed-3b891474f1ec041d53fe08",
+      "externalId": "https://huggingface.co/blog/training-swarms-part-2",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "topic": "미정",
+      "region": "해외",
+      "date": "2026-12-11",
+      "summary": "",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://huggingface.co/blog/training-swarms-part-2"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 4,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face 블로그",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
+      "relatedSources": [
+        "Hugging Face 블로그"
+      ]
+    },
+    {
       "id": "feed-2d51830e703461f3887fb0",
       "externalId": "https://www.aitimes.com/news/articleView.html?idxno=218317",
       "title": "엔비디아, 지연된 분기보고서 제출…젠슨 황 기본급 1달러로 삭감",
@@ -178,6 +494,37 @@
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
+      ]
+    },
+    {
+      "id": "feed-00de3a99e3597732cffff5",
+      "externalId": "github:openai/codex:477730322",
+      "title": "Codex · 0.177.1",
+      "topic": "코딩 도구",
+      "region": "해외",
+      "date": "2026-12-11",
+      "summary": "## Changelog Full Changelog: https://github.com/openai/codex/compare/rust-v0.177.0...rust-v0.177.1",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://github.com/openai/codex/releases/tag/rust-v0.177.1"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 4,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "GitHub · Codex",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
+      "relatedSources": [
+        "GitHub · Codex"
       ]
     },
     {
@@ -239,7 +586,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google DeepMind",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "Google DeepMind"
       ],
@@ -271,10 +618,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "Google AI 블로그"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-edc89b5d887db383d51bd7",
@@ -302,10 +650,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "GitHub Copilot"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-ea67da8e8114f60cf8ec86",
@@ -366,9 +715,41 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
+      ],
+      "duplicateCount": 1
+    },
+    {
+      "id": "feed-d87d71fb601128d24ec951",
+      "externalId": "arxiv:2612.15931",
+      "title": "How to Train a Frontier LLM-based ASR Model",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-12-10",
+      "summary": "Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM). These models' training stages mirror those of LLMs: pre-training, supervised fine-tuning (SFT), and reinforcement learning (RL). Yet progress in state-of-the-art (SoTA) ASR models is almost exclusively documented through technical reports that omit many training and ablation details, leaving it unclear which decisions drive frontier performa",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2612.15931"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
       ]
     },
     {
@@ -397,9 +778,41 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "Google AI 블로그"
+      ],
+      "duplicateCount": 1
+    },
+    {
+      "id": "feed-d0bf7da736a377c258bf7f",
+      "externalId": "arxiv:2612.16118",
+      "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-12-10",
+      "summary": "Remote sensing image change captioning (RSICC) aims to describe bi-temporal changes with natural language, but its reliability is often compromised by object hallucination and insufficient direction-aware modeling. Existing methods may generate visually plausible but non-existent entities due to ambiguous overhead imagery, while symmetric change operators provide limited cues for distinguishing appeared from disappeared objects. To address these issues, we propose TrustCC, a reliability-oriented",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2612.16118"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
       ]
     },
     {
@@ -428,10 +841,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-cf030aa2cfc262793e8903",
@@ -459,7 +873,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -491,9 +905,41 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "GitHub Copilot"
+      ],
+      "duplicateCount": 1
+    },
+    {
+      "id": "feed-b9130f48d4435a4c828dc6",
+      "externalId": "arxiv:2612.17132",
+      "title": "Real-Time VLAs with World Model Foresight",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-12-10",
+      "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordin",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2612.17132"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
       ]
     },
     {
@@ -522,10 +968,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google DeepMind",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "Google DeepMind"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-9c2d3cea227d0499dfad07",
@@ -586,10 +1033,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "Google AI 블로그"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-8ae0cff8f0ec38e2644832",
@@ -650,11 +1098,42 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
       "duplicateCount": 1
+    },
+    {
+      "id": "feed-77f0d63d5b073bd90f2f89",
+      "externalId": "arxiv:2612.16400",
+      "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-12-10",
+      "summary": "LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task execution. However, directly adding retrieved skills to the context, as in conventional RAG, can lead agents to follow unnecessary or infeasible procedures. We introduce B-MEM, to our knowledge the first framework that grounds skill use in an explicit belief state. B-MEM maintains a na",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2612.16400"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
+      ]
     },
     {
       "id": "feed-7068a00a4e704bf02d6252",
@@ -682,10 +1161,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "GitHub Copilot"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-6d73916f7b91eafccbd0e9",
@@ -713,9 +1193,41 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "GitHub Copilot"
+      ],
+      "duplicateCount": 1
+    },
+    {
+      "id": "feed-6a47c8fe573002b912b2a5",
+      "externalId": "arxiv:2612.16694",
+      "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-12-10",
+      "summary": "Pretrained image editors process every image token at every denoising step. As a result, a local edit costs as much as a full redraw. We present SLICE (Sparse Localized Inference for Context-Aware Editing), which runs the editor only on the tokens selected for an edit and their context, without retraining the editor or changing the number of steps. A single edit evaluation selects these tokens by comparing the predicted velocity with the velocity that would exactly reconstruct the source image, ",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2612.16694"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
       ]
     },
     {
@@ -744,10 +1256,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Claude Code",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "GitHub · Claude Code"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-622cd8383725ca8a2a7558",
@@ -781,6 +1294,37 @@
       ]
     },
     {
+      "id": "feed-5947bfe6e972639ab8ac8c",
+      "externalId": "arxiv:2612.17336",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-12-10",
+      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks wi",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2612.17336"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
       "id": "feed-589711807508b3fb56f332",
       "externalId": "https://d2.naver.com/helloworld/9583491",
       "title": "JuiceFS P2P 워밍업 — GPU 노드들이 캐시를 서로 나눠 채우게 하기",
@@ -806,7 +1350,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "네이버 D2",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "네이버 D2"
       ],
@@ -838,9 +1382,41 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "GitHub Copilot"
+      ],
+      "duplicateCount": 1
+    },
+    {
+      "id": "feed-47e877467e26049bd8002a",
+      "externalId": "arxiv:2612.16851",
+      "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-12-10",
+      "summary": "Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, realistic appearance generation benefits from semantic guidance that is not readily available for newly generated geometry. We introduce Planopolis, a framework that generates detailed semantic urban meshes directly from semantic and height maps. Building upon a pretrained 3D generative model, we propo",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2612.16851"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
       ]
     },
     {
@@ -869,10 +1445,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-413991a54afca56ae05982",
@@ -900,10 +1477,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-4009cd96dd72937025034d",
@@ -931,9 +1509,41 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
+      ],
+      "duplicateCount": 1
+    },
+    {
+      "id": "feed-3e2f90d6d19829c1af51d5",
+      "externalId": "arxiv:2612.16508",
+      "title": "Flow Model Post-Training as Representation Distribution Matching",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-12-10",
+      "summary": "Flow models are often post-trained with non-differentiable rewards. Most methods weight samples independently or move a group along one mean direction, ignoring the relations among samples. We propose FlowRDM, a unified framework that formulates flow-model post-training as representation distribution matching (RDM). It matches samples to their reward-weighted distribution in feature space, letting high-reward samples guide updates without reward gradients. In embodied control, it compares action",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2612.16508"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
       ]
     },
     {
@@ -962,7 +1572,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -994,10 +1604,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "GitHub Copilot"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-361e2de483d07cc4688625",
@@ -1025,7 +1636,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -1057,10 +1668,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-262bf506e3e1dae9622e47",
@@ -1088,10 +1700,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-1fd13500bf41edd62ece7b",
@@ -1152,10 +1765,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "Google AI 블로그"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-136d55900933ebe8e91ff2",
@@ -1183,7 +1797,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "네이버 D2",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "네이버 D2"
       ],
@@ -1248,10 +1862,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "카카오테크",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "카카오테크"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-f023c97400a7c8c7e54db7",
@@ -1344,7 +1959,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -1408,7 +2023,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · ComfyUI",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "GitHub · ComfyUI"
       ],
@@ -1504,7 +2119,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -1601,7 +2216,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -1633,7 +2248,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -1697,11 +2312,42 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
       "duplicateCount": 1
+    },
+    {
+      "id": "feed-8e87619c3579dcd70c2be8",
+      "externalId": "arxiv:2612.15277",
+      "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-12-09",
+      "summary": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise. World-action models (WAMs) and vision-language-action models (VLAs) execute manipulation efficiently through learned action priors, yet struggle to generalize to novel tasks. We introduce Steer-S1, a steerable WAM that combines these strengths by",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2612.15277"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
+      ]
     },
     {
       "id": "feed-8e6b1c07d0ac437b58100f",
@@ -1729,7 +2375,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -1858,7 +2504,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -1890,7 +2536,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Claude Code",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "GitHub · Claude Code"
       ],
@@ -2019,7 +2665,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -2059,6 +2705,37 @@
       "duplicateCount": 1
     },
     {
+      "id": "feed-0864c595aeb737581c8642",
+      "externalId": "arxiv:2609.38492",
+      "title": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-12-09",
+      "summary": "We present gap-lean4-port (Phase 1-2, codebase release v0.2.0), a machine-checked formalization of operational discrete algebra and permutation group algorithms in Lean 4 (v4.28.0) and Mathlib (v4.28.0). While modern proof assistants contain rich abstract algebraic hierarchies, executable algorithms used in computer algebra systems, including Charles Sims' Schreier-Sims stabilizer chains, inverse transversal lookup tables, and partition-backtrack cell refinement, remain largely unformalized in d",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2609.38492"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
       "id": "feed-ed1489c8631c87b39cf4db",
       "externalId": "https://openai.com/index/vulnerability-response-with-ai",
       "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -2084,7 +2761,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -2122,6 +2799,37 @@
         "AI타임스 (보도)"
       ],
       "duplicateCount": 1
+    },
+    {
+      "id": "feed-e5525ec122ba241c3b87dd",
+      "externalId": "arxiv:2612.07307",
+      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-12-08",
+      "summary": "LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull requests, reviewers ask authors to decouple modules, clean up APIs, simplify logic, or remove duplicate code on branches where tests already pass. We present GoodCodeBench, a benchmark of 100 code-review tasks across 91 GitHub repositories, 13 languages, and 7 offline Docker lanes s",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2612.07307"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "나중에 검토",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
+      ]
     },
     {
       "id": "feed-dfa472f074408bccb0b598",
@@ -2182,7 +2890,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -2214,7 +2922,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google DeepMind",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "Google DeepMind"
       ],
@@ -2246,7 +2954,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · vLLM",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "GitHub · vLLM"
       ],
@@ -2372,7 +3080,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google Research",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "Google Research"
       ],
@@ -2506,6 +3214,37 @@
       ]
     },
     {
+      "id": "feed-9ddb523e10743360f5a5d1",
+      "externalId": "arxiv:2612.13194",
+      "title": "TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-12-08",
+      "summary": "As photorealistic 3D Gaussian avatars become easy to obtain, there is a growing demand to present them in diverse artistic styles for games, film and telepresence. Most existing 3D style transfer methods match the low-level features of a single style image, often through time-consuming per-scene optimization, and therefore retexture the input rather than redraw it in the style. We present TokenBrush, a feed-forward model that redraws a 3D Gaussian avatar in a chosen artistic style in a single pa",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2612.13194"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "나중에 검토",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
       "id": "feed-9d9823e93f22dcd61429d2",
       "externalId": "https://openai.com/index/millennium-expands-openai-access",
       "title": "Millennium expands access to OpenAI models and expertise",
@@ -2531,7 +3270,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -2594,7 +3333,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Gemini CLI",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "GitHub · Gemini CLI"
       ],
@@ -2657,7 +3396,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -2689,7 +3428,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -2848,7 +3587,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "NVIDIA 개발자",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "NVIDIA 개발자"
       ],
@@ -2880,7 +3619,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -3007,7 +3746,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "카카오테크",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "카카오테크"
       ],
@@ -3104,7 +3843,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -3168,7 +3907,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Claude Code",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "GitHub · Claude Code"
       ],
@@ -3298,7 +4037,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Gemini CLI",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "GitHub · Gemini CLI"
       ],
@@ -3521,7 +4260,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -3810,7 +4549,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Transformers",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "GitHub · Transformers"
       ],
@@ -5286,7 +6025,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "NVIDIA 개발자",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "NVIDIA 개발자"
       ],
@@ -5414,7 +6153,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Ollama",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "GitHub · Ollama"
       ],
@@ -5862,7 +6601,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Transformers",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "GitHub · Transformers"
       ],
@@ -5894,7 +6633,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google Research",
-      "sourceCheckedAt": "2026-12-11T00:10:53.930321+00:00",
+      "sourceCheckedAt": "2026-12-11T15:21:00.185551+00:00",
       "relatedSources": [
         "Google Research"
       ],
@@ -15408,751 +16147,13 @@
       "relatedSources": [
         "Hugging Face Daily Papers"
       ]
-    },
-    {
-      "id": "feed-f989299c07c2173242e4cd",
-      "externalId": "arxiv:2611.31466",
-      "title": "AdProducer: Towards Agentic Advertising Video Generation",
-      "topic": "연구·논문",
-      "region": "해외",
-      "date": "2026-11-23",
-      "summary": "Recent advances in video generation have made automated advertising production increasingly feasible. However, an effective advertisement must faithfully represent the product and communicate its selling points through compelling visual storytelling, which requires more than visual synthesis: it calls for deeper product understanding and strategic decisions about how to present product value. Crucially, product research and creative design are closely intertwined, as the information gathered abo",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://arxiv.org/abs/2611.31466"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 3,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-11-25T08:46:37.721318+00:00",
-      "relatedSources": [
-        "Hugging Face Daily Papers"
-      ]
-    },
-    {
-      "id": "feed-f659f82978b0009b96e485",
-      "externalId": "arxiv:2611.30011",
-      "title": "MORSE: Optimizing Streaming Memory Design via Open-World Auto-Research",
-      "topic": "연구·논문",
-      "region": "해외",
-      "date": "2026-11-23",
-      "summary": "A streaming video system must decide in a single pass what evidence to retain under bounded frame storage, before it knows which details a future question will require. Recent recursive self-improvement methods automate the design of the harness that stores and retrieves this evidence. They revise the harness in response to failures, but the editor must still devise each repair from its prior knowledge and a predefined set of tools. A failure that recurs across videos, however, may point to a pr",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://arxiv.org/abs/2611.30011"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 3,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-11-24T10:27:55.071909+00:00",
-      "relatedSources": [
-        "Hugging Face Daily Papers"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-eb2dcbebb29fcc50be3c79",
-      "externalId": "arxiv:2611.30963",
-      "title": "Foresight Forcing: Learning Spatial Foresight for Robotic Manipulation",
-      "topic": "연구·논문",
-      "region": "해외",
-      "date": "2026-11-23",
-      "summary": "Robotic manipulation policies can improve action prediction by anticipating how objects move and how their spatial relationships change. World Action Models (WAMs) learn to predict future visual observations, but their training objectives typically leave the underlying 3D geometric transitions implicit. To alleviate this problem, we introduce Foresight Forcing (F^{2}), a WAM that learns a spatial transition representation from changes in a pretrained 3D feature space. During training, a frozen 3",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://arxiv.org/abs/2611.30963"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 3,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-11-25T09:14:47.146630+00:00",
-      "relatedSources": [
-        "Hugging Face Daily Papers"
-      ]
-    },
-    {
-      "id": "feed-eb2701ff66febea2729388",
-      "externalId": "https://huggingface.co/blog/allenai/robotrack",
-      "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-      "topic": "미정",
-      "region": "해외",
-      "date": "2026-11-23",
-      "summary": "",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://huggingface.co/blog/allenai/robotrack"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 4,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-11-25T09:14:47.146630+00:00",
-      "relatedSources": [
-        "Hugging Face 블로그"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-eacb077151314e0dc68cf3",
-      "externalId": "github:anthropics/claude-code:455828330",
-      "title": "Claude Code · v2.1.331",
-      "topic": "코딩 도구",
-      "region": "해외",
-      "date": "2026-11-23",
-      "summary": "## What's changed - Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS - Added `oidc.groups_jsonpath` to the Claude apps gateway, to read groups from the matching entries of a list of objects with a small subset of JSONPath (RFC 9535) - Added an API connectivity section to `claude doctor` that reports whether the API can be reached, with the HTTP status or the error, or says why it wasn't tested - Added a no",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://github.com/anthropics/claude-code/releases/tag/v2.1.331"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 4,
-      "pricing": "미정",
-      "status": "나중에 검토",
-      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "GitHub · Claude Code",
-      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
-      "relatedSources": [
-        "GitHub · Claude Code"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-e7b09c6f13adae50e3ece0",
-      "externalId": "arxiv:2611.30483",
-      "title": "When an AI agent makes a mistake in a database, what decides the damage?",
-      "topic": "연구·논문",
-      "region": "해외",
-      "date": "2026-11-23",
-      "summary": "AI agents now run statements against production databases, and several of the incidents that followed deleted production data, which came back only through backups or the provider's help. We ask what decides the damage when such an agent makes a mistake: the model, a guard layer in front of the database, or the database engine itself. The study has two preregistered layers. In Layer A, a frozen library of 22 canonical mistakes is applied by script, with no model involved, to four relational engi",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://arxiv.org/abs/2611.30483"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 3,
-      "pricing": "미정",
-      "status": "나중에 검토",
-      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-11-29T07:58:55.644106+00:00",
-      "relatedSources": [
-        "Hugging Face Daily Papers"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-e7aa12fc456a44a02fb8fd",
-      "externalId": "arxiv:2611.30597",
-      "title": "ViDiHand2: Unifying Video Diffusion Priors and Hand Geometry for 3D Hand Motion Reconstruction in the Wild",
-      "topic": "연구·논문",
-      "region": "해외",
-      "date": "2026-11-23",
-      "summary": "Learning robot manipulation from egocentric human videos requires accurate metric 3D hand motion. Recent methods leverage pretrained video diffusion model (VDM) priors to recover occluded hands directly from full-frame videos, but their appearance-based depth regression generalizes poorly to unseen cameras. In this work, we propose ViDiHand2, a geometry-driven framework that reformulates VDM-based hand depth estimation from direct regression into fine-grained geometric constraint solving. Specif",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://arxiv.org/abs/2611.30597"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 3,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-11-24T10:27:55.071909+00:00",
-      "relatedSources": [
-        "Hugging Face Daily Papers"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-e78483fb1515bba224ee5d",
-      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=217687",
-      "title": "뷰노, 안과용 '안저 판독보조 AI'로 남미 최대 의료시장 브라질 노크",
-      "topic": "미정",
-      "region": "한국",
-      "date": "2026-11-23",
-      "summary": "의료 AI 전문 뷰노(대표 이예하)가 안저영상 판독 보조 AI 솔루션으로 남미 최대 의료시장인 브라질에 진출한다.뷰노는 자사의 AI 기반 안저영상 분석 제품인 '뷰노 메드-펀더스(Fundus) AI'를 브라질에 출시했다고 23일 밝혔다.현지 출시에 앞서 뷰노는 브라질 국가위생감시국(ANVISA)에서 의료기기 인허가를 획득했고, 현지 안과 의료기기 전문 유통사인 어댑트(Adapt)와 독점 판매 계약도 맺었다. 이와 관련해 두 회사는 현지 영업인력 교육을 마쳤고, 온라인 마케팅도 시작했다.뷰노 측은 남미 의료기관 중 하나인 알베르트 아",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://www.aitimes.com/news/articleView.html?idxno=217687"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 2,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-11-23T08:18:38.626490+00:00",
-      "sourceType": "secondary",
-      "relatedSources": [
-        "AI타임스 (보도)"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-dbe476358aeda9c8edb676",
-      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=217696",
-      "title": "오픈AI 이사 \"1년 내 AI 재앙 위험 4%→10% 수준\"…개발 중단 촉구",
-      "topic": "미정",
-      "region": "한국",
-      "date": "2026-11-23",
-      "summary": "오픈AI 재단 이사회에 참여하는 AI 안전 전문가 폴 크리스티아노가 향후 1년 안에 AI가 인간의 통제를 벗어나 재앙적인 사태를 일으킬 위험이 10%에 가까워졌다고 경고했다. 지난 9월 4%로 추정했던 위험을 불과 두 달 만에 크게 높인 것으로, AI 연구 자동화가 예상보다 빠르게 진행되고 있다며 핵심 알고리즘 개발을 일시 중단해야 한다고 주장했다.크리스티아노는 16일(현지시간) 공개된 드와르케시 파텔 팟캐스트 인터뷰에서 \"향후 1년 동안 AI가 인간의 통제를 벗어날 위험은 1%보다는 10%에 가깝다\"라며 \"AI 개발사들이 속도를",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://www.aitimes.com/news/articleView.html?idxno=217696"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 2,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-11-23T08:18:38.626490+00:00",
-      "sourceType": "secondary",
-      "relatedSources": [
-        "AI타임스 (보도)"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-c1b5b35e23480ee6a3f233",
-      "externalId": "arxiv:2611.31053",
-      "title": "ReWeave: Emergent Physical Task Topologies for Embodied Harness Optimization and Cross-Task Meta-Distillation",
-      "topic": "연구·논문",
-      "region": "해외",
-      "date": "2026-11-23",
-      "summary": "Long-horizon embodied tasks involve physical dependencies that may only become clear through interaction. As task understanding deepens, past trials can reveal new information for adaptation and transfer. However, coarse progress feedback cannot identify which physical preconditions held, leaving search unguided, while task-specific optimization easily overfits to individual scenes, making cross-task transfer brittle. We introduce ReWeave, a framework that jointly optimizes an embodied agent har",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://arxiv.org/abs/2611.31053"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 3,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-11-24T10:27:55.071909+00:00",
-      "relatedSources": [
-        "Hugging Face Daily Papers"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-be3aa08a4caeb45e7d180d",
-      "externalId": "arxiv:2611.30494",
-      "title": "Revisiting LLMs as Context Engineers",
-      "topic": "연구·논문",
-      "region": "해외",
-      "date": "2026-11-23",
-      "summary": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without intensive training. A growing number of LLM context engineering (LCE) approaches automate the task by casting the LLM itself as the engineer that draws generalizable instructions or experiences from offline trials as context. Although these methods resemble how humans learn from experiences, it rema",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://arxiv.org/abs/2611.30494"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 3,
-      "pricing": "미정",
-      "status": "나중에 검토",
-      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-11-29T07:58:55.644106+00:00",
-      "relatedSources": [
-        "Hugging Face Daily Papers"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-bd56555ff7e703d947cb8a",
-      "externalId": "arxiv:2611.30025",
-      "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
-      "topic": "연구·논문",
-      "region": "해외",
-      "date": "2026-11-23",
-      "summary": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We introduce the Damped Atomic Wave Integration Neuron (DAWIN), a continuous-time primitive for replacing standard neural layers in MLPs, Transformers, and graph neural networks. DAWIN couples spatial projection with elapsed-time-dependent wave excitation and integrates it into a local complex state through closed-form damped evolution, avoid",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://arxiv.org/abs/2611.30025"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 3,
-      "pricing": "미정",
-      "status": "나중에 검토",
-      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-11-29T07:58:55.644106+00:00",
-      "relatedSources": [
-        "Hugging Face Daily Papers"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-b9b820db7944ce4f84c63d",
-      "externalId": "arxiv:2611.30287",
-      "title": "MMMem: Self-Improving Agents with Task-Aware Multimodal Experience Consolidation",
-      "topic": "연구·논문",
-      "region": "해외",
-      "date": "2026-11-23",
-      "summary": "AI agents accumulate conversations, images, and documents through long-term interactions with users. Answering later questions often requires connecting evidence across these records, yet the resulting understanding is rarely retained, allowing mistakes to recur on related questions. Existing multimodal memory methods largely focus on storing and retrieving records, with limited mechanisms for learning from completed tasks and consolidating task-specific experience. We therefore propose MMMem, a",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://arxiv.org/abs/2611.30287"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 3,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-11-24T10:27:55.071909+00:00",
-      "relatedSources": [
-        "Hugging Face Daily Papers"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-b0689cf87ab570a441c886",
-      "externalId": "https://openai.com/index/introducing-shirudo",
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "topic": "미정",
-      "region": "해외",
-      "date": "2026-11-23",
-      "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://openai.com/index/introducing-shirudo"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 4,
-      "pricing": "미정",
-      "status": "나중에 검토",
-      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
-      "relatedSources": [
-        "OpenAI 공식 발표"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-a2df1966ecf4d895f199d9",
-      "externalId": "arxiv:2611.31155",
-      "title": "So Many Ways to Multiply 3times3 Matrices: A Large Dataset of Rank-23 Schemes",
-      "topic": "연구·논문",
-      "region": "해외",
-      "date": "2026-11-23",
-      "summary": "A publicly available dataset of 62029 rank-23 schemes for 3times3 matrix multiplication is presented. Every scheme in it has its own rank pattern, an invariant formed by the ranks of the factor matrices of a scheme, so all schemes are pairwise inequivalent. The schemes were obtained by a numerical method combining gradient descent with alternating least squares and by flip graph search, and have ternary, integer or rational coefficients. Rank 23 is the best known for this format and is optimal f",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://arxiv.org/abs/2611.31155"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 3,
-      "pricing": "미정",
-      "status": "나중에 검토",
-      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-11-29T07:58:55.644106+00:00",
-      "relatedSources": [
-        "Hugging Face Daily Papers"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-9edfd1b2669c8c92d083ca",
-      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=217698",
-      "title": "구글 AI 검색에 애플·레딧도 영향…검색 광고 수익성 저하",
-      "topic": "미정",
-      "region": "한국",
-      "date": "2026-11-23",
-      "summary": "구글의 AI 검색 서비스 이용이 늘면서 기존 검색보다 낮은 광고 수익성이 새로운 과제로 떠오르고 있다. 검색 광고 매출 성장세가 둔화하는 가운데, 구글과 광고 수익을 공유하는 애플과 검색을 통해 이용자를 확보해 온 레딧에도 영향을 미치고 있다는 분석이다.21일(현지시간) 디 인포메이션에 따르면, 구글의 검색 광고 매출 성장률은 올해 1분기 19%, 2분기 17%, 3분기 12%로 낮아졌다.필립 신들러 구글 최고사업책임자(CBO)는 지난달 3분기 실적 발표에서 검색어 증가율은 5년 만에 가장 빠른 수준을 기록했지만, AI 모드에서는",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://www.aitimes.com/news/articleView.html?idxno=217698"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 2,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-11-23T08:18:38.626490+00:00",
-      "sourceType": "secondary",
-      "relatedSources": [
-        "AI타임스 (보도)"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-91a6a11b83e732d423957e",
-      "externalId": "arxiv:2611.30895",
-      "title": "Speak When You See It: Proactive Task Assistants Should Wait for Evidence, Not the Clock",
-      "topic": "연구·논문",
-      "region": "해외",
-      "date": "2026-11-23",
-      "summary": "Proactive assistants that guide people through physical tasks must decide, every few seconds, whether a step is complete and whether a mistake has occurred. We find that two benchmarks for this task largely reward knowing when rather than seeing what: a timer that never looks at the video, raising an alarm at 25 s and confirming each step at 30 s, reaches a mistake F1 of 0.373 on Ego-MC-Bench, above every published result (at most 0.27). We formalize this as the video-blind frontier, the best tr",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://arxiv.org/abs/2611.30895"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 3,
-      "pricing": "미정",
-      "status": "나중에 검토",
-      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-11-26T08:55:54.571029+00:00",
-      "relatedSources": [
-        "Hugging Face Daily Papers"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-8be96404238dc665f51cf6",
-      "externalId": "https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension",
-      "title": "Get Started with GPU-Accelerated DuckDB Analytics Using the Sirius Core Extension",
-      "topic": "반도체",
-      "region": "해외",
-      "date": "2026-11-23",
-      "summary": "As datasets grow, analytical queries can take longer to run, slowing down data exploration, pipelines, and applications. For developers using DuckDB, reducing...",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 4,
-      "pricing": "미정",
-      "status": "나중에 검토",
-      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "NVIDIA 개발자",
-      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
-      "relatedSources": [
-        "NVIDIA 개발자"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-8a952e6dea4cd375825294",
-      "externalId": "https://research.google/blog/supercharging-transformer-residual-connections",
-      "title": "Supercharging transformer residual connections",
-      "topic": "미정",
-      "region": "해외",
-      "date": "2026-11-23",
-      "summary": "Algorithms & Theory",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://research.google/blog/supercharging-transformer-residual-connections"
-      ],
-      "imageUrl": "https://storage.googleapis.com/gweb-research2023-media/original_images/DeepCrossAttention1_Banner.gif",
-      "importance": 3,
-      "reliability": 4,
-      "pricing": "미정",
-      "status": "나중에 검토",
-      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Google Research",
-      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
-      "relatedSources": [
-        "Google Research"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-895b540db6a8889e694ca9",
-      "externalId": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "topic": "에이전트",
-      "region": "해외",
-      "date": "2026-11-23",
-      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification"
-      ],
-      "imageUrl": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w528-h297-n-nu-rw-lo",
-      "importance": 3,
-      "reliability": 4,
-      "pricing": "미정",
-      "status": "나중에 검토",
-      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Google DeepMind",
-      "sourceCheckedAt": "2026-11-30T09:04:07.903424+00:00",
-      "relatedSources": [
-        "Google DeepMind"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-85267d21dbfeee83533294",
-      "externalId": "arxiv:2611.30627",
-      "title": "From Rewarding What Models Say to How They Think: Attention Process Reward Model for LLM Reinforcement Learning",
-      "topic": "연구·논문",
-      "region": "해외",
-      "date": "2026-11-23",
-      "summary": "Reinforcement learning (RL) has become an important component in large language models (LLMs). However, existing RL approaches focus on final outputs or textual solution trajectories, leading to coarse-grained rewards and unreliable reasoning. Such paradigms focus mainly on what the model outputs while overlooking how the model internally reasons. Therefore, can we reward how a model thinks internally rather than merely what it says? We first reveal the problem of textual reward aliasing in exis",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://arxiv.org/abs/2611.30627"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 3,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-11-24T10:27:55.071909+00:00",
-      "relatedSources": [
-        "Hugging Face Daily Papers"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-718429600e037af0ee195a",
-      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=217692",
-      "title": "애플, 사진·영상 속 실제 거리 추정하는 AI '뎁스 프로 2' 공개",
-      "topic": "미정",
-      "region": "한국",
-      "date": "2026-11-23",
-      "summary": "애플이 일반 카메라로 촬영한 사진과 영상만으로 사물의 실제 거리를 m 단위로 추정하는 AI 모델을 공개했다. 기존 단일 이미지 기반 깊이 추정 기술의 한계였던 영상 프레임 간 거리 정보의 불안정성을 개선하면서 사물 경계까지 선명하게 표현하는 것이 특징이다.애플은 19일(현지시간) 별도의 라이다(LiDAR) 센서나 다중 카메라 없이 한 대의 카메라로 촬영한 사진과 영상에서 픽셀마다 깊이 정보를 계산하는 AI 모델 '뎁스 프로 2(Depth Pro 2)'를 공개했다.영상에서는 여러 프레임을 함께 분석해 사물의 거리가 프레임마다 달라지는",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://www.aitimes.com/news/articleView.html?idxno=217692"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 2,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-11-23T08:18:38.626490+00:00",
-      "sourceType": "secondary",
-      "relatedSources": [
-        "AI타임스 (보도)"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-704d96a93abc71caf9081e",
-      "externalId": "arxiv:2611.31126",
-      "title": "WeaveVLA: 3D Relational Grounding for Vision-Language-Action Models",
-      "topic": "연구·논문",
-      "region": "해외",
-      "date": "2026-11-23",
-      "summary": "Vision-language-action (VLA) models leverage pretrained vision-language representations for instruction-conditioned robot control, yet their understanding of task-relevant 3D relations and how these relations evolve during manipulation remains largely implicit. To address this challenge, we introduce WeaveVLA, a framework that enhances VLA action generation by explicitly modeling task-relevant relative 3D relations and maintaining relational context across observations. WeaveVLA employs a task-c",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://arxiv.org/abs/2611.31126"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 3,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-11-24T10:27:55.071909+00:00",
-      "relatedSources": [
-        "Hugging Face Daily Papers"
-      ],
-      "duplicateCount": 1
     }
   ],
   "quality": {
     "freshIntakeDays": 7,
     "archiveDays": 35,
     "nearDuplicateRule": "strict-title-and-number",
-    "incoming": 79,
+    "incoming": 81,
     "unique": 500,
     "previous": 500
   }
