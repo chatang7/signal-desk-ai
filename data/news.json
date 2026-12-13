@@ -1,8 +1,8 @@
 {
   "schema": "signal-desk-public-feed-v1",
-  "generatedAt": "2026-12-13T13:34:58.254521+00:00",
-  "successfulSources": 22,
-  "failedSources": 0,
+  "generatedAt": "2026-12-13T13:55:04.267406+00:00",
+  "successfulSources": 21,
+  "failedSources": 1,
   "sources": [
     {
       "source": "Codex 릴리스",
@@ -56,8 +56,8 @@
     },
     {
       "source": "Google DeepMind",
-      "ok": true,
-      "count": 4
+      "ok": false,
+      "error": "not well-formed (invalid token): line 1, column 0"
     },
     {
       "source": "카카오테크",
@@ -142,11 +142,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-c19c9466f5128c54193bd2",
@@ -174,11 +175,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-71fc8fcdea7f38f76dc574",
@@ -206,11 +208,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-6b3620e54705fd3fde18fe",
@@ -238,11 +241,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-241eff9b27783abb54594e",
@@ -270,11 +274,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-08241473c231f4f331acd1",
@@ -302,11 +307,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-f81a0e690701edb15c40d2",
@@ -367,10 +373,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "GitHub Copilot"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-ed44a671ccdca4a8395ad0",
@@ -398,10 +405,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Codex",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "GitHub · Codex"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-c66ad526435dd271b4722a",
@@ -528,7 +536,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -593,7 +601,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -658,7 +666,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Claude Code",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "GitHub · Claude Code"
       ],
@@ -756,7 +764,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -821,7 +829,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "NVIDIA 개발자",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "NVIDIA 개발자"
       ],
@@ -853,7 +861,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -950,7 +958,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Microsoft Research",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Microsoft Research"
       ],
@@ -1078,7 +1086,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google Research",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Google Research"
       ],
@@ -1110,7 +1118,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -1175,7 +1183,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -1239,7 +1247,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Transformers",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "GitHub · Transformers"
       ],
@@ -1368,7 +1376,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -1400,7 +1408,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -1465,7 +1473,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -1497,7 +1505,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
       ],
@@ -1529,7 +1537,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -1561,7 +1569,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
       ],
@@ -1593,7 +1601,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -1625,7 +1633,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -1657,7 +1665,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -1689,7 +1697,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
       ],
@@ -1786,7 +1794,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -1851,7 +1859,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -1883,7 +1891,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
       ],
@@ -1915,7 +1923,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -1947,7 +1955,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -1979,7 +1987,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
       ],
@@ -2011,7 +2019,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Claude Code",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "GitHub · Claude Code"
       ],
@@ -2106,7 +2114,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "네이버 D2",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "네이버 D2"
       ],
@@ -2138,7 +2146,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -2202,7 +2210,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -2234,7 +2242,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -2266,7 +2274,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -2298,7 +2306,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
       ],
@@ -2330,7 +2338,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -2362,7 +2370,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -2394,7 +2402,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -2426,7 +2434,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -2458,7 +2466,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -2523,7 +2531,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -2555,7 +2563,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "네이버 D2",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "네이버 D2"
       ],
@@ -2587,7 +2595,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
       ],
@@ -2652,7 +2660,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "카카오테크",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "카카오테크"
       ],
@@ -2749,7 +2757,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -2813,7 +2821,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · ComfyUI",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "GitHub · ComfyUI"
       ],
@@ -2878,7 +2886,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
       ],
@@ -2941,7 +2949,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -3070,7 +3078,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -3134,7 +3142,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -3166,7 +3174,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
       ],
@@ -3198,7 +3206,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -3327,7 +3335,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -3359,7 +3367,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Claude Code",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "GitHub · Claude Code"
       ],
@@ -3488,7 +3496,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -3553,7 +3561,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
       ],
@@ -3585,7 +3593,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -3650,7 +3658,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
       ],
@@ -3715,7 +3723,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -3779,7 +3787,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · vLLM",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "GitHub · vLLM"
       ],
@@ -3905,7 +3913,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google Research",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Google Research"
       ],
@@ -4064,7 +4072,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
       ],
@@ -4159,7 +4167,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Gemini CLI",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "GitHub · Gemini CLI"
       ],
@@ -4254,7 +4262,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -4413,7 +4421,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "NVIDIA 개발자",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "NVIDIA 개발자"
       ],
@@ -4572,7 +4580,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "카카오테크",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "카카오테크"
       ],
@@ -5086,7 +5094,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -5375,7 +5383,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Transformers",
-      "sourceCheckedAt": "2026-12-13T13:34:58.254521+00:00",
+      "sourceCheckedAt": "2026-12-13T13:55:04.267406+00:00",
       "relatedSources": [
         "GitHub · Transformers"
       ],
@@ -16177,7 +16185,7 @@
     "freshIntakeDays": 7,
     "archiveDays": 35,
     "nearDuplicateRule": "strict-title-and-number",
-    "incoming": 79,
+    "incoming": 75,
     "unique": 500,
     "previous": 500
   }
