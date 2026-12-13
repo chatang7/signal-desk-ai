@@ -1,7 +1,7 @@
 {
   "schema": "signal-desk-briefing-v1",
-  "generatedAt": "2026-12-12T15:07:37.770289+00:00",
-  "newsGeneratedAt": "2026-12-12T15:07:14.471363+00:00",
+  "generatedAt": "2026-12-13T13:35:20.329681+00:00",
+  "newsGeneratedAt": "2026-12-13T13:34:58.254521+00:00",
   "headline": "AI 변화 브리핑 · 최근 7일",
   "coverage": "최근 7일 중 중요 후보, 뉴스 수집 대상 범위 내에서만 작성",
   "mode": "ai-assisted",
@@ -14,6 +14,80 @@
   "storyCount": 8,
   "items": [
     {
+      "id": "feed-f599b547901cf6373463bc",
+      "title": "Decision models in GitHub Copilot",
+      "date": "2026-12-12",
+      "topic": "코딩 도구",
+      "region": "해외",
+      "sourceLabel": "GitHub Copilot",
+      "sourceType": "primary",
+      "urls": [
+        "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk"
+      ],
+      "score": 76,
+      "majorLaunch": false,
+      "imageUrl": "https://blog.github.com/changelog-social/new-releases.jpg",
+      "imageSource": "공식 원문 대표 이미지",
+      "summary": "GitHub Copilot이 SDK 및 모든 클라이언트에서 프로그래밍 방식으로 활용 가능한 의사결정 모델(Decision models)의 퍼블릭 프리뷰를 공개함.",
+      "difference": "미확인",
+      "why": "채팅 과정을 거치지 않고 분류, 라우팅, 점수 산정 등 구조화된 질문에 대해 단일 패스로 확률 기반 응답을 얻기 위함.",
+      "usage": "Copilot SDK를 통해 최대 32개의 구조화된 질문을 공유 컨텍스트와 함께 RPC로 요청하거나 헤드리스 방식으로 호출.",
+      "cost": "미확인",
+      "performance": "미확인",
+      "strengths": "단일 요청으로 예/아니오, 다지선다, 점수 산정 등 구조화된 응답을 즉시 획득 가능.",
+      "limitations": "대화형 모델 선택기에는 나타나지 않으며, 오직 프로그래밍 및 헤드리스 방식으로만 사용 가능.",
+      "mode": "ai-assisted",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        "Decision models answer structured yes-no, multiple-choice, and scoring questions with probabilities for each answer in a single pass.",
+        "Invoke decision models headlessly through option (boolean or multiple-choice) with piped standard input as shared context"
+      ],
+      "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
+      "confidence": "검토 필요",
+      "voiceMood": "curious",
+      "voiceHook": "GitHub Copilot에 의사결정 모델이 추가됐다는 소식 들었어? 채팅 없이도 구조화된 답변을 바로 뽑아낼 수 있다니, 자동화 워크플로우를 짜는 개발자들에겐 꽤 흥미로운 변화가 될 것 같네.",
+      "voiceTake": "단순한 채팅 인터페이스를 넘어 헤드리스 호출로 확장하려는 시도가 돋보여. 이게 정말 복잡한 자동화 로직에서 유의미한 효율을 낼 수 있을지, 아니면 단순한 우회로에 그칠지는 실제 API 응답의 신뢰도에 달려 있겠지.",
+      "imageCheckedAt": "2026-12-13T13:35:20.329681+00:00",
+      "fingerprint": "054bfb6d7dbc85ebe88df29c"
+    },
+    {
+      "id": "feed-ed44a671ccdca4a8395ad0",
+      "title": "Codex · 0.177.4",
+      "date": "2026-12-12",
+      "topic": "코딩 도구",
+      "region": "해외",
+      "sourceLabel": "GitHub · Codex",
+      "sourceType": "primary",
+      "urls": [
+        "https://github.com/openai/codex/releases/tag/rust-v0.177.4"
+      ],
+      "score": 76,
+      "majorLaunch": false,
+      "imageUrl": "",
+      "imageSource": "",
+      "summary": "OpenAI의 Codex 프로젝트가 버전 0.177.4로 업데이트되었으나, 공개된 기술적 변경 사항은 없습니다.",
+      "difference": "미확인",
+      "why": "제공된 텍스트는 GitHub의 릴리스 페이지 오류 메시지와 사용자 반응만 포함하고 있으며 구체적인 기술 변경 내역이 없습니다.",
+      "usage": "실제 코드베이스의 변경 사항을 확인하기 위해 GitHub의 공식 커밋 로그나 풀 리퀘스트 내역을 직접 대조해야 합니다.",
+      "cost": "미확인",
+      "performance": "미확인",
+      "strengths": "원문에 근거 없음",
+      "limitations": "공개된 텍스트에 기술적 세부 사항이 전혀 포함되어 있지 않음",
+      "mode": "ai-assisted",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        "Full Changelog: https://github.com/openai/codex/compare/rust-v0.177.3...rust-v0.177.4",
+        "There was an error while loading. to main since this release rust-v0.177.3...rust-v0.177.4"
+      ],
+      "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
+      "confidence": "검토 필요",
+      "voiceMood": "skeptical",
+      "voiceHook": "업데이트 소식이라길래 뭔가 대단한 게 있나 싶었더니, 정작 중요한 기술 내용은 온데간데없고 텅 빈 오류 메시지만 가득하네.",
+      "voiceTake": "버전 넘버만 올리고 정작 알맹이는 하나도 없는 이런 릴리스를 어떻게 받아들여야 할까? 개발자들이 이런 식으로 불투명하게 운영하면 나중에 문제가 생겼을 때 누가 책임질지 의문이야.",
+      "imageCheckedAt": "2026-12-13T13:35:20.329681+00:00",
+      "fingerprint": "3b8a86ebc58f925374cddd60"
+    },
+    {
       "id": "feed-8c2f4a08cdb3395919f51e",
       "title": "GPT-6.3 Astra in GitHub Copilot",
       "date": "2026-12-12",
@@ -24,7 +98,7 @@
       "urls": [
         "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot"
       ],
-      "score": 81,
+      "score": 76,
       "majorLaunch": false,
       "imageUrl": "https://blog.github.com/media/changelog/gpt-6-3-astra-in-github-copilot/header.png",
       "imageSource": "공식 원문 대표 이미지",
@@ -51,79 +125,6 @@
       "fingerprint": "86c28dc3863469b9de0a30de"
     },
     {
-      "id": "feed-0904755cc16586f44a94a3",
-      "title": "Improvements to GitHub Copilot usage reporting",
-      "date": "2026-12-12",
-      "topic": "코딩 도구",
-      "region": "해외",
-      "sourceLabel": "GitHub Copilot",
-      "sourceType": "primary",
-      "urls": [
-        "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga"
-      ],
-      "score": 81,
-      "majorLaunch": false,
-      "imageUrl": "https://blog.github.com/changelog-social/improvements.jpg",
-      "imageSource": "공식 원문 대표 이미지",
-      "summary": "GitHub은 Copilot 사용량 보고서의 집계 방식 오류를 수정하고 코드 리뷰 세션 산정 기준을 최적화했습니다.",
-      "difference": "기존에는 코드 리뷰 활동이 클라우드 에이전트 활동으로 중복 집계되었으나, 이제는 각각 독립적으로 계산됩니다.",
-      "why": "코드 리뷰가 클라우드 에이전트 플랫폼으로 통합되면서 발생했던 집계 오류를 바로잡고, 실제 개발자 사용 패턴을 정확히 반영하기 위함입니다.",
-      "usage": "관리자는 12월 10일 이후 데이터부터 28일간의 추이 변화를 모니터링하여 정확한 AI 도입 현황을 파악해야 합니다.",
-      "cost": "미확인",
-      "performance": "미확인",
-      "strengths": "사용량 지표의 신뢰도가 향상되어 실제 기능별 활용도를 명확히 구분할 수 있습니다.",
-      "limitations": "28일간의 과도기 동안은 이전 데이터와 수정된 데이터가 혼재되어 일시적인 지표 변동이 발생할 수 있습니다.",
-      "mode": "ai-assisted",
-      "model": "gemini-3.1-flash-lite",
-      "evidence": [
-        "We fixed a bug that counted Copilot code review as Copilot cloud agent activity.",
-        "Each code review counts as one session. A single review can run several sessions behind the scenes"
-      ],
-      "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
-      "confidence": "검토 필요",
-      "voiceMood": "skeptical",
-      "voiceHook": "GitHub이 드디어 Copilot 사용량 집계 방식을 손봤다는데, 이게 단순히 통계 오류를 잡은 건지 아니면 지표를 예쁘게 포장하려는 건지 궁금하지 않아?",
-      "voiceTake": "결국 그동안 코드 리뷰가 에이전트 활동으로 뻥튀기되어 잡혔다는 건데, 이제야 정확한 수치가 나온다니 다행이긴 해. 다만 28일 동안 데이터가 섞여서 혼란스러울 텐데, 섣불리 도입률이 떨어졌다고 오해하지 않게 주의하는 게 좋겠어.",
-      "imageCheckedAt": "2026-12-12T14:54:39.427738+00:00",
-      "fingerprint": "d64d8e978e3406679dcdf6bd"
-    },
-    {
-      "id": "feed-ffa7f28486b30e885a2fdb",
-      "title": "Claude Code · v2.1.346",
-      "date": "2026-12-11",
-      "topic": "코딩 도구",
-      "region": "해외",
-      "sourceLabel": "GitHub · Claude Code",
-      "sourceType": "primary",
-      "urls": [
-        "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
-      ],
-      "score": 76,
-      "majorLaunch": false,
-      "imageUrl": "",
-      "imageSource": "",
-      "summary": "Claude Code v2.1.346 업데이트는 macOS 샌드박스 내 Git 저장소 생성 권한 추가, OpenTelemetry 추적 개선, 그리고 다수의 버그 수정 및 안정성 향상을 포함합니다.",
-      "difference": "원문에 근거 없음",
-      "why": "macOS 환경에서의 개발 편의성 증대와 원격 측정 데이터의 가시성 확보, 그리고 긴 대화나 복잡한 파일 편집 시 발생하는 오류를 해결하기 위함입니다.",
-      "usage": "macOS에서 샌드박스 환경 내 Git 저장소 제어가 필요할 경우 `sandbox.allowNewRepositories` 설정을 활성화하여 사용 가능합니다.",
-      "cost": "미확인",
-      "performance": "미확인",
-      "strengths": "macOS 샌드박스 내 Git 리포지토리 생성 지원 및 대화 요약, 파일 편집, 세션 관리와 관련된 다수의 안정성 버그가 해결되었습니다.",
-      "limitations": "일부 기능은 특정 운영체제(macOS, Linux)에 한정되거나 기본값으로 비활성화되어 있습니다.",
-      "mode": "ai-assisted",
-      "model": "gemini-3.1-flash-lite",
-      "evidence": [
-        "sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project"
-      ],
-      "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
-      "confidence": "검토 필요",
-      "voiceMood": "skeptical",
-      "voiceHook": "이번 Claude Code 업데이트 내역을 훑어봤는데, 자잘한 버그 수정이 산더미처럼 쌓여 있네. 샌드박스 권한이나 추적 기능이 추가된 건 알겠는데, 이게 정말 실무에서 얼마나 쾌적해질지는 직접 돌려봐야 알겠어.",
-      "voiceTake": "수많은 수정 사항 중에서도 특히 샌드박스 환경 내 Git 제어와 세션 동기화 문제가 얼마나 깔끔하게 해결됐는지가 관건이야. 무작정 업데이트하기 전에 현재 워크플로우에서 충돌이 잦았던 특정 기능 위주로 먼저 테스트해보는 게 좋겠어.",
-      "imageCheckedAt": "2026-12-12T15:07:37.770289+00:00",
-      "fingerprint": "705351d14d9bbd4f44a6a3c9"
-    },
-    {
       "id": "feed-e81222d1930030d56abfa0",
       "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "date": "2026-12-11",
@@ -134,7 +135,7 @@
       "urls": [
         "https://openai.com/business/customer-stories/mozilla-firefox-security"
       ],
-      "score": 76,
+      "score": 71,
       "majorLaunch": false,
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
       "imageSource": "공식 원문 대표 이미지",
@@ -171,7 +172,7 @@
       "urls": [
         "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron"
       ],
-      "score": 76,
+      "score": 71,
       "majorLaunch": false,
       "imageUrl": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/retail-shopping-assistant-featured-1920x1080-1.webp",
       "imageSource": "공식 원문 대표 이미지",
@@ -208,7 +209,7 @@
       "urls": [
         "https://openai.com/index/introducing-gpt-6-3-astra"
       ],
-      "score": 76,
+      "score": 71,
       "majorLaunch": false,
       "imageUrl": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
       "imageSource": "공식 원문 대표 이미지",
@@ -245,7 +246,7 @@
       "urls": [
         "https://d2.naver.com/helloworld/9583491"
       ],
-      "score": 73,
+      "score": 68,
       "majorLaunch": false,
       "imageUrl": "",
       "imageSource": "",
@@ -268,7 +269,7 @@
       "voiceMood": "curious",
       "voiceHook": "GPU 노드들이 서로 데이터를 나눠 갖는 P2P 방식이라니, 대규모 학습 환경에서 꽤 영리한 해결책을 찾아냈네.",
       "voiceTake": "단순히 중복을 피하는 걸 넘어 실제 네트워크 병목을 얼마나 실질적으로 해소할 수 있을지가 관건이야. 워밍업 속도 개선이 전체 학습 파이프라인의 효율로 직결되는지 좀 더 지켜볼 가치가 있겠어.",
-      "imageCheckedAt": "2026-12-12T15:07:37.770289+00:00",
+      "imageCheckedAt": "2026-12-13T13:35:20.329681+00:00",
       "fingerprint": "efd86770176df1a04b267ca0"
     },
     {
@@ -282,7 +283,7 @@
       "urls": [
         "https://d2.naver.com/helloworld/3643442"
       ],
-      "score": 73,
+      "score": 68,
       "majorLaunch": false,
       "imageUrl": "",
       "imageSource": "",
@@ -305,7 +306,7 @@
       "voiceMood": "curious",
       "voiceHook": "다들 에이전트니 하네스니 떠들지만, 정작 머릿속에 그리는 그림은 제각각이라니 정말 흥미롭지 않아?",
       "voiceTake": "용어의 정의가 정립되지 않은 상태에서 기술적 논의를 이어가는 건 사상누각일 뿐이야. 각자의 언어를 맞추는 작업이 선행되어야 비로소 실질적인 아키텍처 설계가 가능하겠지.",
-      "imageCheckedAt": "2026-12-12T15:07:37.770289+00:00",
+      "imageCheckedAt": "2026-12-13T13:35:20.329681+00:00",
       "fingerprint": "3f15c00d1d3b75dbd9dfcc3c"
     }
   ],
