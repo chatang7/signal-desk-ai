@@ -1,15 +1,15 @@
 {
   "schema": "signal-desk-briefing-v1",
-  "generatedAt": "2026-12-14T14:28:58.131953+00:00",
-  "newsGeneratedAt": "2026-12-14T14:26:48.793788+00:00",
+  "generatedAt": "2026-12-14T14:57:10.869287+00:00",
+  "newsGeneratedAt": "2026-12-14T14:56:48.089910+00:00",
   "headline": "AI 변화 브리핑 · 최근 7일",
   "coverage": "최근 7일 중 중요 후보, 뉴스 수집 대상 범위 내에서만 작성",
   "mode": "ai-assisted",
   "aiAnalyzed": 8,
-  "aiCalls": 1,
+  "aiCalls": 0,
   "aiErrors": 0,
   "aiFailureCode": null,
-  "cacheHits": 7,
+  "cacheHits": 8,
   "modelConfigured": true,
   "storyCount": 8,
   "items": [
@@ -47,7 +47,7 @@
       "voiceMood": "curious",
       "voiceHook": "네이버 엔지니어링 데이에서 실사형 AI 영상 제작 프롬프팅 기법을 공개했다는데, MCP를 활용한 워크플로우가 실무에서 얼마나 유연하게 작동할지 궁금하지 않아?",
       "voiceTake": "단순한 이미지 생성을 넘어 긴 영상 제작을 위한 프롬프트 체계를 다뤘다는 점은 흥미롭지만, 구체적인 모델 아키텍처나 MCP 연동 방식이 빠져 있어 실질적인 구현 가능성은 직접 검증해봐야겠어. 기술의 실체보다 활용 사례 위주의 공유라 아쉬움이 남네.",
-      "imageCheckedAt": "2026-12-14T14:28:58.131953+00:00",
+      "imageCheckedAt": "2026-12-14T14:57:10.869287+00:00",
       "fingerprint": "e5cdab10804e81acbf007088"
     },
     {
@@ -121,7 +121,7 @@
       "voiceMood": "skeptical",
       "voiceHook": "업데이트 소식이라길래 뭔가 대단한 게 있나 싶었더니, 정작 중요한 기술 내용은 온데간데없고 텅 빈 오류 메시지만 가득하네.",
       "voiceTake": "버전 넘버만 올리고 정작 알맹이는 하나도 없는 이런 릴리스를 어떻게 받아들여야 할까? 개발자들이 이런 식으로 불투명하게 운영하면 나중에 문제가 생겼을 때 누가 책임질지 의문이야.",
-      "imageCheckedAt": "2026-12-14T14:28:58.131953+00:00",
+      "imageCheckedAt": "2026-12-14T14:57:10.869287+00:00",
       "fingerprint": "3b8a86ebc58f925374cddd60"
     },
     {
@@ -306,7 +306,7 @@
       "voiceMood": "curious",
       "voiceHook": "GPU 노드들이 서로 데이터를 나눠 갖는 P2P 방식이라니, 대규모 학습 환경에서 꽤 영리한 해결책을 찾아냈네.",
       "voiceTake": "단순히 중복을 피하는 걸 넘어 실제 네트워크 병목을 얼마나 실질적으로 해소할 수 있을지가 관건이야. 워밍업 속도 개선이 전체 학습 파이프라인의 효율로 직결되는지 좀 더 지켜볼 가치가 있겠어.",
-      "imageCheckedAt": "2026-12-14T14:28:58.131953+00:00",
+      "imageCheckedAt": "2026-12-14T14:57:10.869287+00:00",
       "fingerprint": "efd86770176df1a04b267ca0"
     }
   ],
