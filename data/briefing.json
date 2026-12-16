@@ -1,15 +1,15 @@
 {
   "schema": "signal-desk-briefing-v1",
-  "generatedAt": "2026-12-16T11:48:20.185173+00:00",
-  "newsGeneratedAt": "2026-12-16T11:47:58.564717+00:00",
+  "generatedAt": "2026-12-16T11:56:58.786645+00:00",
+  "newsGeneratedAt": "2026-12-16T11:56:36.509185+00:00",
   "headline": "AI 변화 브리핑 · 최근 7일",
   "coverage": "최근 7일 중 중요 후보, 뉴스 수집 대상 범위 내에서만 작성",
   "mode": "ai-assisted",
   "aiAnalyzed": 8,
-  "aiCalls": 3,
+  "aiCalls": 0,
   "aiErrors": 0,
   "aiFailureCode": null,
-  "cacheHits": 5,
+  "cacheHits": 8,
   "modelConfigured": true,
   "storyCount": 8,
   "items": [
@@ -121,7 +121,7 @@
       "voiceMood": "serious",
       "voiceHook": "Gemini CLI v0.74.0 패치가 배포됐어. 웹 검색 타임아웃이랑 샌드박스 환경 최적화가 핵심인데, 실무에서 얼마나 안정적으로 돌아갈지 직접 뜯어보는 게 좋겠지?",
       "voiceTake": "단순한 의존성 업데이트를 넘어 웹 검색 중단 로직을 개선한 건 긍정적이야. 다만 샌드박스 이미지에서 npm을 제외한 변경점이 실제 빌드 파이프라인에 어떤 사이드 이펙트를 줄지는 면밀히 살펴봐야 할 거야.",
-      "imageCheckedAt": "2026-12-16T11:48:20.185173+00:00",
+      "imageCheckedAt": "2026-12-16T11:56:58.786645+00:00",
       "fingerprint": "48fcfcb4955cded1542f7e61"
     },
     {
@@ -269,7 +269,7 @@
       "voiceMood": "curious",
       "voiceHook": "네이버 엔지니어링 데이에서 실사형 AI 영상 제작 프롬프팅 기법을 공개했다는데, MCP를 활용한 워크플로우가 실무에서 얼마나 유연하게 작동할지 궁금하지 않아?",
       "voiceTake": "단순한 이미지 생성을 넘어 긴 영상 제작을 위한 프롬프트 체계를 다뤘다는 점은 흥미롭지만, 구체적인 모델 아키텍처나 MCP 연동 방식이 빠져 있어 실질적인 구현 가능성은 직접 검증해봐야겠어. 기술의 실체보다 활용 사례 위주의 공유라 아쉬움이 남네.",
-      "imageCheckedAt": "2026-12-16T11:48:20.185173+00:00",
+      "imageCheckedAt": "2026-12-16T11:56:58.786645+00:00",
       "fingerprint": "e5cdab10804e81acbf007088"
     },
     {
@@ -306,7 +306,7 @@
       "voiceMood": "curious",
       "voiceHook": "메타가 이번엔 윈도우까지 파고들었네? PC를 직접 조작한다는 '뮤즈'가 우리 일상을 얼마나 효율적으로 바꿔놓을지 궁금해서 못 참겠어.",
       "voiceTake": "단순히 앱을 출시한 걸 넘어 OS 전반을 제어하겠다는 건데, 결국 핵심은 보안이야. 편리함 뒤에 숨겨진 권한 오남용 문제를 어떻게 통제할지 메타가 증명해야 할 숙제가 많아 보이네.",
-      "imageCheckedAt": "2026-12-16T11:48:20.185173+00:00",
+      "imageCheckedAt": "2026-12-16T11:56:58.786645+00:00",
       "fingerprint": "17e5d2d2e15830836bbdd129"
     }
   ],
