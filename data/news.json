@@ -1,8 +1,8 @@
 {
   "schema": "signal-desk-public-feed-v1",
-  "generatedAt": "2026-12-17T06:04:30.585439+00:00",
-  "successfulSources": 20,
-  "failedSources": 2,
+  "generatedAt": "2026-12-17T06:40:54.292360+00:00",
+  "successfulSources": 22,
+  "failedSources": 0,
   "sources": [
     {
       "source": "Codex 릴리스",
@@ -61,8 +61,8 @@
     },
     {
       "source": "카카오테크",
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "count": 4
     },
     {
       "source": "네이버 D2",
@@ -101,8 +101,8 @@
     },
     {
       "source": "과학기술정보통신부",
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "count": 0
     },
     {
       "source": "AI타임스 (보도)",
@@ -142,9 +142,42 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "GitHub Copilot"
+      ],
+      "duplicateCount": 1
+    },
+    {
+      "id": "feed-f3e3198c5b4aaba5635250",
+      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=218559",
+      "title": "현대차그룹, 현대오토에버 수장에 SDS 출신 AI 전문가 신계영 부사장 영입",
+      "topic": "미정",
+      "region": "한국",
+      "date": "2026-12-17",
+      "summary": "현대자동차그룹이 그룹의 IT 사업을 맡은 현대오토에버의 새 대표로 삼성SDS 출신 생성형 AI 전문가를 영입했다. AX와 소프트웨어 중심 차량(SDV) 전환에 속도를 내기 위한 인사로 풀이된다.현대차그룹은 17일 2026년 정기 임원인사를 실시하고 신계영 부사장을 현대오토에버 대표이사로 영입했다고 밝혔다.1974년생인 신 부사장은 미국 버지니아공대에서 산업시스템공학 박사 학위를 받았다. 이후 삼성전자 책임연구원을 거쳐 삼성SDS에서 팩토리자동화팀장, 제조지능화팀장, 클라우드서비스사업부 Gen.AI사업팀장, AX센터 AI사업팀장 등을",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://www.aitimes.com/news/articleView.html?idxno=218559"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 2,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "AI타임스 (보도)",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
+      "sourceType": "secondary",
+      "relatedSources": [
+        "AI타임스 (보도)"
       ]
     },
     {
@@ -237,11 +270,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-36185a064deed4e9441146",
@@ -276,6 +310,70 @@
       ]
     },
     {
+      "id": "feed-22ae71fa4bda7c05a66261",
+      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=218568",
+      "title": "AI 활용도 인사고과에 반영하던 메타...내년부터 직원별 '토큰 예산제'",
+      "topic": "미정",
+      "region": "한국",
+      "date": "2026-12-17",
+      "summary": "메타가 내년 1월부터 직원별로 월간 AI 토큰 사용 예산을 책정한다. 올해 초만 해도 AI 활용도를 인사 평가에 반영하며 사용을 독려해 사내에 '토큰맥싱' 열풍까지 불었던 메타가 불과 1년 만에 비용 관리에 나섰다는 점에서 눈길을 끈다.디 인포메이션은 16일(현지시간) 앤드류 보스워스 메타 최고기술책임자(CTO)와 페드로 카나후아티 엔지니어링 부사장이 직원들에게 보낸 내부 메모를 인용해 이같이 전했다.이에 따르면 메타는 내년 1월부터 정규직 직원을 엔지니어링과 제품·디자인 등 5개 직군으로 나눠 월간 AI 사용 예산을 배정한다. 같",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://www.aitimes.com/news/articleView.html?idxno=218568"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 2,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "AI타임스 (보도)",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
+      "sourceType": "secondary",
+      "relatedSources": [
+        "AI타임스 (보도)"
+      ]
+    },
+    {
+      "id": "feed-19e3e47b2837a1afb0422b",
+      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=218560",
+      "title": "\"공격자는 AI 무기·방어자는 재래식...제2 LG엔솔 사태 막아야\"",
+      "topic": "보안",
+      "region": "한국",
+      "date": "2026-12-17",
+      "summary": "LG에너지솔루션 셧다운 사태와 같은 피해를 최소화하기 위해서는 AI 보안을 CEO의 경영 의제로 끌어 올리고, 나아가 국가 차원의 대응 체계로까지 확대해야 한다는 지적이 제기됐다.오픈AI가 17일 ‘방어자의 시간’을 주제로 연 기자회견 패널 토론에는 이 같은 내용을 골자로 한 현실 진단과 대응전략이 논의됐다. 토론에는 박용규 한국인터넷진흥원(KISA) 디지털위협대응본부장과 권헌영 고려대학교 정보보호대학원 교수, 노광빈 삼성SDS 보안사업팀 상무가 패널로 참여했다.박용규 본부장은 AI 도입 성과로 속도·범위·효율성을 꼽았다. 박 본부",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://www.aitimes.com/news/articleView.html?idxno=218560"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 2,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "AI타임스 (보도)",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
+      "sourceType": "secondary",
+      "relatedSources": [
+        "AI타임스 (보도)"
+      ]
+    },
+    {
       "id": "feed-0c874bc25e33422d7006f4",
       "externalId": "https://www.aitimes.com/news/articleView.html?idxno=218566",
       "title": "구글, '제미나이 노트북'에 음악·효과음 추가...맞춤형 오디오 제작",
@@ -301,11 +399,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-01e666cafd3db827caf426",
@@ -333,11 +432,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-f6723bff3ee5403f632264",
@@ -365,10 +465,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-eedf6a16b7fcba5a1bb6bb",
@@ -396,10 +497,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-e458b1c6478cc16995807f",
@@ -427,10 +529,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-d3e7aa31f15fefa83667c8",
@@ -489,10 +592,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "GitHub Copilot"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-bdff5338abe91ecfe4d003",
@@ -520,10 +624,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "GitHub Copilot"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-bd9aeca48a602b0309b14b",
@@ -551,7 +656,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -583,7 +688,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -615,10 +720,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-aee4cc823cb4d68425277a",
@@ -646,10 +752,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-a34e3aee79ad10ba0e35e1",
@@ -710,10 +817,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Claude Code",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "GitHub · Claude Code"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-97f26ebf5e0632349a533a",
@@ -741,7 +849,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -773,9 +881,41 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google Research",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Google Research"
+      ],
+      "duplicateCount": 1
+    },
+    {
+      "id": "feed-9277aedb235e6c990dc8ae",
+      "externalId": "https://tech.kakao.com/posts/856",
+      "title": "지갑 속에 남는 행사, AI 에이전트와 만든 if(kakao)26 디지털카드",
+      "topic": "에이전트",
+      "region": "한국",
+      "date": "2026-12-16",
+      "summary": "카카오 참가자 플랫폼에서 if(kakao)26 디지털카드의 기획·운영·QA를 맡았던 jay.now입니다. 지난해 if(kakao)25에서 디지털카드는 현장에서 한 장 발급받는 체크인 겸 입장권이었습니다. 올해 if(kakao)26에서는 이것이 입장권부터 세션 참석, 네트워킹, 경품 교환까지, 행사의 모든 참여가 카카오톡 지갑에 남는 경험으로 확장됐습니다. 디지털카드는 여러 조직이 함께 만든 결과물입니다. 카드 플랫폼과 기획 지원은 지갑서비스 스쿼드가 맡...",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://tech.kakao.com/posts/856"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 4,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "카카오테크",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
+      "relatedSources": [
+        "카카오테크"
       ]
     },
     {
@@ -804,10 +944,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Claude Code",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "GitHub · Claude Code"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-90b9418b3acc4e85355af0",
@@ -835,10 +976,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "GitHub Copilot"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-8f9e6cebf39f40d47595ea",
@@ -866,10 +1008,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "GitHub Copilot"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-8a1ca486cd12d1d09401df",
@@ -897,10 +1040,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-8209f77b0213561a68db7a",
@@ -961,10 +1105,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "GitHub Copilot"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-6a4634733b0fd57229db7b",
@@ -1058,10 +1203,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "GitHub Copilot"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-624afa75f327c5f9ad8d2e",
@@ -1090,7 +1236,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Google AI 블로그",
         "Google DeepMind"
@@ -1123,10 +1269,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-5ebc93d4c84d9c2cc639f0",
@@ -1187,10 +1334,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Claude Code",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "GitHub · Claude Code"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-426d0015ac9915237d6707",
@@ -1218,10 +1366,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google DeepMind",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Google DeepMind"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-397a4f611f6c9cd324ec8d",
@@ -1249,10 +1398,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "NVIDIA 개발자",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "NVIDIA 개발자"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-300a60bac9c72e21774877",
@@ -1280,7 +1430,39 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
+      ],
+      "duplicateCount": 1
+    },
+    {
+      "id": "feed-299aa9e17d8edd01d9d0c5",
+      "externalId": "arxiv:2612.25958",
+      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-12-16",
+      "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls w",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2612.25958"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
       ]
@@ -1311,10 +1493,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-1aaa922aee0cb28dd7ed8b",
@@ -1381,6 +1564,37 @@
       ]
     },
     {
+      "id": "feed-1107c53162b5e9d8577417",
+      "externalId": "arxiv:2612.26213",
+      "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-12-16",
+      "summary": "We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI agents are increasing system failures and security breaches at machine speed, making maintenance challenging. Existing solutions rely on observability and are reactive. They detect incidents only after they happen. World models let physical AI predict consequences of actions, in the real world (e.g.",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2612.26213"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
       "id": "feed-0e2dea89a1d95d1a3a4a2e",
       "externalId": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic",
       "title": "New IP ranges for GitHub Enterprise Importer",
@@ -1406,10 +1620,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "GitHub Copilot"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-06e978b58dad5cc6a1d3a3",
@@ -1437,7 +1652,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · llama.cpp",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "GitHub · llama.cpp"
       ],
@@ -1469,7 +1684,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google DeepMind",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Google DeepMind"
       ],
@@ -1501,7 +1716,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google Research",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Google Research"
       ],
@@ -1533,7 +1748,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -1694,7 +1909,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google DeepMind",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Google DeepMind",
         "Google AI 블로그"
@@ -1823,7 +2038,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -1919,7 +2134,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -1951,7 +2166,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -2015,7 +2230,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "NVIDIA 개발자",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "NVIDIA 개발자"
       ],
@@ -2047,7 +2262,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -2079,7 +2294,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Codex",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "GitHub · Codex"
       ],
@@ -2111,7 +2326,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -2143,10 +2358,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-9b028b14daca1a6e48c7a1",
@@ -2174,7 +2390,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Gemini CLI",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "GitHub · Gemini CLI"
       ],
@@ -2270,7 +2486,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -2368,7 +2584,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -2400,7 +2616,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -2432,7 +2648,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -2496,10 +2712,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google DeepMind",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Google DeepMind"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-2e76f986d35806dc0ea8e4",
@@ -2656,7 +2873,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -2720,7 +2937,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -2882,7 +3099,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · ComfyUI",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "GitHub · ComfyUI"
       ],
@@ -2979,10 +3196,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-ea597c48eef0e1344b4632",
@@ -3010,10 +3228,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Ollama",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "GitHub · Ollama"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-ea07f10a18100165637216",
@@ -3041,7 +3260,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "네이버 D2",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "네이버 D2"
       ],
@@ -3073,7 +3292,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -3267,7 +3486,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -3325,13 +3544,13 @@
       "importance": 3,
       "reliability": 4,
       "pricing": "미정",
-      "status": "오늘 읽을 것",
+      "status": "나중에 검토",
       "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
       "selected": false,
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "카카오테크",
-      "sourceCheckedAt": "2026-12-16T11:56:36.509185+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "카카오테크"
       ],
@@ -3395,7 +3614,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Microsoft Research",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Microsoft Research"
       ],
@@ -3421,13 +3640,13 @@
       "importance": 3,
       "reliability": 4,
       "pricing": "미정",
-      "status": "오늘 읽을 것",
+      "status": "나중에 검토",
       "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
       "selected": false,
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "카카오테크",
-      "sourceCheckedAt": "2026-12-16T11:56:36.509185+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "카카오테크"
       ],
@@ -3588,10 +3807,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-364f9567e104c37afa90ee",
@@ -3813,11 +4033,42 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "NVIDIA 개발자",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "NVIDIA 개발자"
       ],
       "duplicateCount": 1
+    },
+    {
+      "id": "feed-181093f9aa4c392525e362",
+      "externalId": "arxiv:2611.09218",
+      "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-12-14",
+      "summary": "Automated harness optimization improves agents by learning from trajectories and task feedback. Existing offline methods use reference answers to optimize harnesses for reuse on held-out tasks. However, many real-world tasks are open-ended, while long runs expose new difficulties that offline-optimized harnesses may not address. To study harness optimization in these settings, we introduce PerfRace, a benchmark for long-running performance optimization of software projects, and investigate wheth",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2611.09218"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "나중에 검토",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
+      ]
     },
     {
       "id": "feed-0bbddfbbf502b95429b73e",
@@ -3909,7 +4160,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -3941,7 +4192,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "OpenAI 공식 발표"
       ],
@@ -4852,7 +5103,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "NVIDIA 개발자",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "NVIDIA 개발자"
       ],
@@ -4981,7 +5232,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Microsoft Research",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Microsoft Research"
       ],
@@ -5109,7 +5360,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google DeepMind",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Google DeepMind"
       ],
@@ -5173,7 +5424,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google Research",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Google Research"
       ],
@@ -5205,7 +5456,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -5302,7 +5553,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -5430,7 +5681,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Transformers",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "GitHub · Transformers"
       ],
@@ -5591,7 +5842,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google DeepMind",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Google DeepMind"
       ],
@@ -5623,7 +5874,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -5784,7 +6035,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -6072,7 +6323,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google DeepMind",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Google DeepMind"
       ],
@@ -6201,7 +6452,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -6521,7 +6772,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "네이버 D2",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "네이버 D2"
       ],
@@ -6841,7 +7092,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -6938,7 +7189,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -6970,7 +7221,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "네이버 D2",
-      "sourceCheckedAt": "2026-12-17T06:04:30.585439+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "네이버 D2"
       ],
@@ -7067,7 +7318,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "카카오테크",
-      "sourceCheckedAt": "2026-12-16T11:56:36.509185+00:00",
+      "sourceCheckedAt": "2026-12-17T06:40:54.292360+00:00",
       "relatedSources": [
         "카카오테크"
       ],
@@ -15928,238 +16179,13 @@
         "Hugging Face Daily Papers"
       ],
       "duplicateCount": 1
-    },
-    {
-      "id": "feed-ed36a6f663ddfbb00cf66c",
-      "externalId": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "title": "People must remain in control of the future",
-      "topic": "미정",
-      "region": "해외",
-      "date": "2026-11-30",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://openai.com/index/people-must-remain-in-control-of-the-future"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 4,
-      "pricing": "미정",
-      "status": "나중에 검토",
-      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "OpenAI 공식 발표",
-      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
-      "relatedSources": [
-        "OpenAI 공식 발표"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-e8ade8d5cf9c3da968ea78",
-      "externalId": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal",
-      "title": "Bringing climate risk into focus with GenFocal",
-      "topic": "미정",
-      "region": "해외",
-      "date": "2026-11-30",
-      "summary": "Climate & Sustainability",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal"
-      ],
-      "imageUrl": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal0-Hero_cropped.jpg",
-      "importance": 3,
-      "reliability": 4,
-      "pricing": "미정",
-      "status": "나중에 검토",
-      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Google Research",
-      "sourceCheckedAt": "2026-12-07T09:00:09.743668+00:00",
-      "relatedSources": [
-        "Google Research"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-e2496a2b8265f088486833",
-      "externalId": "github:anthropics/claude-code:463814025",
-      "title": "Claude Code · v2.1.333",
-      "topic": "코딩 도구",
-      "region": "해외",
-      "date": "2026-11-30",
-      "summary": "## What's changed - Added REVIEW.md support to `/code-review`: local reviews now follow the root REVIEW.md on your repository's default branch - Added the ability for Claude to stop one running agent of a workflow while the others continue - Gateway: Added `error.details.error_code: spend_limit_reached` to the 429 for a user's reached spend limit - Added `CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1` to stop a slow PowerShell parser before its retry starts, so the two don't run together - Add",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 4,
-      "pricing": "미정",
-      "status": "나중에 검토",
-      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "GitHub · Claude Code",
-      "sourceCheckedAt": "2026-12-03T02:50:15.441929+00:00",
-      "relatedSources": [
-        "GitHub · Claude Code"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-ded5873753ea48ab93a2ea",
-      "externalId": "arxiv:2611.40949",
-      "title": "Will It Render? Learned Attention Steering for Object Presence in Text-to-Video",
-      "topic": "연구·논문",
-      "region": "해외",
-      "date": "2026-11-30",
-      "summary": "Text-to-video diffusion models generate increasingly realistic videos, yet often fail to render all objects requested by the prompt, particularly as the number of objects grows. Improving such fine-grained adherence through training requires substantial video supervision, motivating inference-time methods that steer intermediate diffusion latents. Existing approaches typically define hand-crafted objectives over cross-attention maps, relying on indirect attention statistics rather than whether t",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://arxiv.org/abs/2611.40949"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 3,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-01T16:41:31.172411+00:00",
-      "relatedSources": [
-        "Hugging Face Daily Papers"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-d8ce1ccdf4ac4fcbf88f2c",
-      "externalId": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "topic": "모델 출시",
-      "region": "해외",
-      "date": "2026-11-30",
-      "summary": "",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 4,
-      "pricing": "미정",
-      "status": "나중에 검토",
-      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2026-12-07T09:00:09.743668+00:00",
-      "relatedSources": [
-        "Hugging Face 블로그"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-d32bb701a09401ca70fe7a",
-      "externalId": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
-      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
-      "topic": "모델 출시",
-      "region": "해외",
-      "date": "2026-11-30",
-      "summary": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like information is forgotten and making it resistant to recovery. The post Forgotten, or just hidden? Stress testing how AI models unlearn appeared first on Microsoft Research .",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 4,
-      "pricing": "미정",
-      "status": "나중에 검토",
-      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Microsoft Research",
-      "sourceCheckedAt": "2026-12-07T09:00:09.743668+00:00",
-      "relatedSources": [
-        "Microsoft Research"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-ca05aa11881f9341a83a94",
-      "externalId": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-      "topic": "모델 출시",
-      "region": "해외",
-      "date": "2026-11-30",
-      "summary": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).… The post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on The GitHub Blog .",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-        "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 4,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-01T16:41:31.172411+00:00",
-      "relatedSources": [
-        "GitHub Copilot"
-      ],
-      "duplicateCount": 1
     }
   ],
   "quality": {
     "freshIntakeDays": 7,
     "archiveDays": 35,
     "nearDuplicateRule": "strict-title-and-number",
-    "incoming": 86,
+    "incoming": 90,
     "unique": 500,
     "previous": 500
   }
