@@ -1,15 +1,15 @@
 {
   "schema": "signal-desk-briefing-v1",
-  "generatedAt": "2026-12-20T05:15:40.658665+00:00",
-  "newsGeneratedAt": "2026-12-20T05:15:19.694649+00:00",
+  "generatedAt": "2026-12-20T05:45:08.868170+00:00",
+  "newsGeneratedAt": "2026-12-20T05:42:32.545574+00:00",
   "headline": "AI 변화 브리핑 · 최근 7일",
   "coverage": "최근 7일 중 중요 후보, 뉴스 수집 대상 범위 내에서만 작성",
   "mode": "ai-assisted",
   "aiAnalyzed": 8,
-  "aiCalls": 3,
-  "aiErrors": 0,
-  "aiFailureCode": null,
-  "cacheHits": 5,
+  "aiCalls": 1,
+  "aiErrors": 1,
+  "aiFailureCode": "ValueError",
+  "cacheHits": 8,
   "modelConfigured": true,
   "storyCount": 8,
   "items": [
@@ -121,7 +121,7 @@
       "voiceMood": "curious",
       "voiceHook": "새로운 업데이트가 나왔네, MCP 서버 스킬이 드디어 일반 사용자도 쓸 수 있게 풀렸어.",
       "voiceTake": "단순히 기능 몇 개 추가된 게 아니라, 그동안 샌드박스랑 세션 관리에서 꼬였던 버그들을 대거 쳐낸 모양이야. 툴팁이나 이미지 썸네일 같은 사소한 디테일이 얼마나 실무에서 쾌적함을 줄지 직접 테스트해 볼 가치는 있겠네.",
-      "imageCheckedAt": "2026-12-20T05:15:40.658665+00:00",
+      "imageCheckedAt": "2026-12-20T05:45:08.868170+00:00",
       "fingerprint": "899f6ffa8aebf55f136f40ca"
     },
     {
@@ -266,7 +266,7 @@
       "voiceMood": "curious",
       "voiceHook": "구글이 AI 코딩 에이전트의 토큰 낭비를 잡겠다며 스패너CG를 들고 나왔는데, 이게 정말 실무 환경에서도 그만큼의 효율을 보여줄지 궁금하지 않아?",
       "voiceTake": "토큰 비용 절감은 매력적이지만, 실제 복잡한 코드베이스에서 검색 정확도가 유지되는지가 관건이야. 무작정 도입하기 전에 특정 프로젝트의 검색 결과와 기존 방식의 토큰 소비량을 직접 비교 검증해 보는 게 좋겠어.",
-      "imageCheckedAt": "2026-12-20T05:15:40.658665+00:00",
+      "imageCheckedAt": "2026-12-20T05:45:08.868170+00:00",
       "fingerprint": "b7db81b4d334ad9e8d30d352"
     },
     {
@@ -303,7 +303,7 @@
       "voiceMood": "curious",
       "voiceHook": "카카오가 이번 컨퍼런스에서 디지털카드를 단순한 입장권 이상으로 활용하겠다고 나섰는데, 이게 정말 사용자들에게 의미 있는 기록으로 남을지 궁금하지 않아?",
       "voiceTake": "단순히 기능을 확장했다는 사실만으로는 부족해. 이 디지털카드가 행사가 끝난 뒤에도 사용자에게 어떤 가치를 제공할지, 혹은 단순한 일회성 이벤트로 그칠지 그 실효성을 따져봐야겠어.",
-      "imageCheckedAt": "2026-12-20T05:15:40.658665+00:00",
+      "imageCheckedAt": "2026-12-20T05:45:08.868170+00:00",
       "fingerprint": "e7e653668b98d1705887e4db"
     }
   ],
