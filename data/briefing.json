@@ -1,7 +1,7 @@
 {
   "schema": "signal-desk-briefing-v1",
-  "generatedAt": "2026-12-23T06:36:15.912897+00:00",
-  "newsGeneratedAt": "2026-12-23T06:35:59.299351+00:00",
+  "generatedAt": "2026-12-24T06:23:13.440847+00:00",
+  "newsGeneratedAt": "2026-12-24T06:20:33.919062+00:00",
   "headline": "AI 변화 브리핑 · 최근 7일",
   "coverage": "최근 7일 중 중요 후보, 뉴스 수집 대상 범위 내에서만 작성",
   "mode": "ai-assisted",
@@ -14,6 +14,43 @@
   "storyCount": 8,
   "items": [
     {
+      "id": "feed-a46483623ae7e39eecb4f0",
+      "title": "AI 에이전트와 함께 한 2026년, D2 연말결산",
+      "date": "2026-12-24",
+      "topic": "에이전트",
+      "region": "한국",
+      "sourceLabel": "네이버 D2",
+      "sourceType": "primary",
+      "urls": [
+        "https://d2.naver.com/news/8635019"
+      ],
+      "score": 83,
+      "majorLaunch": false,
+      "imageUrl": "",
+      "imageSource": "",
+      "summary": "2026년 네이버 D2 연말결산으로, AI 에이전트가 단순 도구를 넘어 실제 운영 환경에서 동료로서 장애 분석, 테스트 작성, 서비스 구현 등을 수행한 사례와 그에 따른 인프라 및 검증 기술의 중요성을 다룸.",
+      "difference": "미확인",
+      "why": "AI 에이전트 도입으로 업무 자동화 범위가 확장됨에 따라, 결과를 검증할 테스트 하네스 구축과 시스템 안정성을 위한 인프라 최적화가 필수적인 과제로 부상함.",
+      "usage": "AI 에이전트의 운영 환경 도입 시, 팀 내 문서화된 지식 공유 체계 구축과 AI 산출물을 반증할 수 있는 평가 및 테스트 워크플로를 병행해야 함.",
+      "cost": "미확인",
+      "performance": "미확인",
+      "strengths": "AI 에이전트를 활용한 장애 분석 및 운영 자동화, 대규모 시스템의 무중단 전환 경험 공유.",
+      "limitations": "AI가 생성한 결과물에 대한 신뢰성 확보를 위해 별도의 검증 장치와 명확한 스펙 정의가 추가로 요구됨.",
+      "mode": "ai-assisted",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        "AI 에이전트가 실험 단계를 넘어 실제 업무와 운영 환경에서 일하기 시작했다는 것입니다.",
+        "AI를 잘 쓰는 것만큼 결과를 평가하고 반증하는 장치가 필요하다고 말합니다."
+      ],
+      "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
+      "confidence": "검토 필요",
+      "voiceMood": "serious",
+      "voiceHook": "2026년 한 해 동안 AI가 우리 곁에서 단순한 도구를 넘어 어떤 동료로 성장했는지, 그 현장의 기록을 꼼꼼히 뜯어봤어.",
+      "voiceTake": "AI에게 일을 맡기는 건 좋은데, 결국 그 결과물을 검증하고 책임지는 건 사람의 몫이야. 기술이 화려해질수록 기본기와 평가 체계라는 튼튼한 안전장치가 없으면 사상누각일 뿐이라는 걸 잊지 마.",
+      "imageCheckedAt": "2026-12-24T06:23:13.440847+00:00",
+      "fingerprint": "558e6c16470ab02b0eca4e1d"
+    },
+    {
       "id": "feed-fa3c8684c50bfb01e77e92",
       "title": "Codex · 0.180.0",
       "date": "2026-12-23",
@@ -24,7 +61,7 @@
       "urls": [
         "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
       ],
-      "score": 81,
+      "score": 76,
       "majorLaunch": false,
       "imageUrl": "",
       "imageSource": "",
@@ -46,7 +83,7 @@
       "voiceMood": "curious",
       "voiceHook": "이번 Codex 업데이트, CLI 제어권이 꽤 촘촘해졌던데 네 작업 흐름에 얼마나 도움이 될지 궁금하지 않아?",
       "voiceTake": "단순한 기능 추가보다는 샌드박스 권한이나 세션 관리 같은 내실 다지기에 집중한 모양이야. 이게 정말 개발 생산성을 높여줄지, 아니면 설정만 복잡해진 건지 직접 테스트해 볼 가치는 있겠네.",
-      "imageCheckedAt": "2026-12-23T06:36:15.912897+00:00",
+      "imageCheckedAt": "2026-12-24T06:23:13.440847+00:00",
       "fingerprint": "f8d3a7f150d20a30c55e88a6"
     },
     {
@@ -60,7 +97,7 @@
       "urls": [
         "https://openai.com/index/chatgpt-financial-services-updates"
       ],
-      "score": 81,
+      "score": 76,
       "majorLaunch": false,
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
       "imageSource": "공식 원문 대표 이미지",
@@ -97,7 +134,7 @@
       "urls": [
         "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
       ],
-      "score": 81,
+      "score": 76,
       "majorLaunch": false,
       "imageUrl": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
       "imageSource": "RSS 이미지",
@@ -134,7 +171,7 @@
       "urls": [
         "https://github.com/anthropics/claude-code/releases/tag/v2.1.357"
       ],
-      "score": 76,
+      "score": 71,
       "majorLaunch": false,
       "imageUrl": "",
       "imageSource": "",
@@ -156,154 +193,119 @@
       "voiceMood": "skeptical",
       "voiceHook": "Claude Code 업데이트 소식인데, 정작 중요한 변경 사항은 하나도 안 적혀 있어서 좀 당황스럽네. 도대체 뭘 고쳤다는 건지 직접 확인해 봐야겠어.",
       "voiceTake": "단순히 신뢰성 개선이라는 말만으로는 사용자가 체감할 변화를 알기 어렵지. 기술적 세부 사항이 빠진 릴리즈 노트는 개발자에게 불친절할 뿐이야.",
-      "imageCheckedAt": "2026-12-23T06:36:15.912897+00:00",
+      "imageCheckedAt": "2026-12-24T06:23:13.440847+00:00",
       "fingerprint": "204fb474514fab655cbeec73"
     },
     {
-      "id": "feed-aced24637e4d14324bc15d",
-      "title": "Claude Code · v2.1.356",
-      "date": "2026-12-22",
-      "topic": "코딩 도구",
-      "region": "해외",
-      "sourceLabel": "GitHub · Claude Code",
-      "sourceType": "primary",
-      "urls": [
-        "https://github.com/anthropics/claude-code/releases/tag/v2.1.356"
-      ],
-      "score": 71,
-      "majorLaunch": false,
-      "imageUrl": "",
-      "imageSource": "",
-      "summary": "Claude Code v2.1.356 버전이 릴리스되었으며, 주요 내용은 버그 수정 및 안정성 개선입니다.",
-      "difference": "미확인",
-      "why": "소프트웨어의 안정적인 동작을 위해 기존의 오류를 해결하고 시스템 신뢰도를 높이기 위함입니다.",
-      "usage": "실무 검증 아이디어: 기존 프로젝트의 코드베이스에 해당 버전을 적용한 후, 이전 버전 대비 자동화된 테스트 스위트의 성공률 변화를 모니터링하세요.",
-      "cost": "미확인",
-      "performance": "미확인",
-      "strengths": "버그 수정 및 안정성 개선",
-      "limitations": "구체적인 변경 사항이나 기술적 세부 정보가 명시되지 않음",
-      "mode": "ai-assisted",
-      "model": "gemini-3.1-flash-lite",
-      "evidence": [
-        "Bug fixes and reliability improvements"
-      ],
-      "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
-      "confidence": "검토 필요",
-      "voiceMood": "skeptical",
-      "voiceHook": "Claude Code가 또 업데이트됐는데, 이번엔 대체 뭐가 바뀐 건지 알 수가 없네. 버그 좀 잡았다는 말 말고는 정보가 너무 빈약한 거 아냐?",
-      "voiceTake": "단순히 안정성을 개선했다는 말만으로는 개발자가 체감할 변화를 알기 어렵지. 구체적인 수정 내역 없이 릴리스만 반복하는 건 실무자 입장에서 조금 답답한 처사라고 생각해.",
-      "imageCheckedAt": "2026-12-23T06:36:15.912897+00:00",
-      "fingerprint": "b9d15e96a15839dff94652b1"
-    },
-    {
-      "id": "feed-8d12fe1fc95325c9ac779a",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "date": "2026-12-21",
-      "topic": "모델 출시",
-      "region": "해외",
-      "sourceLabel": "OpenAI 공식 발표",
-      "sourceType": "primary",
-      "urls": [
-        "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
-      ],
-      "score": 71,
-      "majorLaunch": false,
-      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
-      "imageSource": "공식 원문 대표 이미지",
-      "summary": "Hebbia는 GPT-6.3 Astra 모델을 도입하여 금융 분석 작업의 효율성을 개선하고 복잡한 문서 간 데이터 연동 및 계산 과정을 최적화함.",
-      "difference": "이전 OpenAI 모델 대비 특정 금융 분석 작업 단계가 9단계에서 5단계로 감소함.",
-      "why": "GPT-6.3 Astra가 문서 간 정의를 적용하고 복잡한 재무 데이터 계산 및 대출 계약 조항 분석에 더 결정적인 성능을 보이기 때문임.",
-      "usage": "투자 은행, 컨설턴트 및 변호사가 재무제표 분석, 계약서 검토 및 대출 약정 검토 업무에 활용함.",
-      "cost": "미확인",
-      "performance": "특정 재무 분석 작업 시 40% 적은 단계로 정확한 답변 도출.",
-      "strengths": "서로 다른 문서의 정의를 교차 적용하여 대출 약정 등 복잡한 금융 계산 및 근거 추적 가능.",
-      "limitations": "Hebbia 자체 머신러닝 모델이 파싱한 데이터에 의존하며, 모델의 범용적 성능에 대한 독립적 검증은 원문에 근거 없음.",
-      "mode": "ai-assisted",
-      "model": "gemini-3.1-flash-lite",
-      "evidence": [
-        "Hebbia gets the right answer in 40% fewer steps with GPT-6.3"
-      ],
-      "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
-      "confidence": "검토 필요",
-      "voiceMood": "skeptical",
-      "voiceHook": "GPT-6.3이라니, 이름만 거창하게 붙여놓고 실제로는 얼마나 똑똑하게 굴지 궁금해서 들여다봤어.",
-      "voiceTake": "단계를 줄였다는 게 곧 품질을 보장하는 건 아니잖아? 특히 금융 데이터는 작은 오차도 치명적인데, 모델이 계산 과정을 투명하게 보여주는지 아니면 그저 '결과'만 던지는지부터 꼼꼼히 따져봐야 할 거야.",
-      "imageCheckedAt": "2026-12-22T06:50:11.592490+00:00",
-      "fingerprint": "da2814d95d3b8a63354be8fc"
-    },
-    {
-      "id": "feed-fb845c860b9c3128c555ef",
-      "title": "오픈AI, AI 추론 연구에 안전 승인 의무화...에이전트 실험도 6주 중단",
-      "date": "2026-12-23",
-      "topic": "에이전트",
-      "region": "한국",
-      "sourceLabel": "AI타임스 (보도)",
-      "sourceType": "secondary",
-      "urls": [
-        "https://www.aitimes.com/news/articleView.html?idxno=218790"
-      ],
-      "score": 62,
-      "majorLaunch": false,
-      "imageUrl": "",
-      "imageSource": "",
-      "summary": "오픈AI가 AI 추론 연구에 대한 사전 안전성 검증 의무화와 중앙 관리 시스템 도입을 발표했습니다.",
-      "difference": "미확인",
-      "why": "AI 모델의 추론 기능 활용 연구 시 안전성 검증서 승인을 필수 조건으로 설정하여 위험 요소를 사전에 차단하기 위함입니다.",
-      "usage": "내부 연구 프로젝트의 중앙 관리 시스템인 '컨트롤 룸'을 통한 실험 요건 승인 및 자동 차단 시스템 적용.",
-      "cost": "미확인",
-      "performance": "미확인",
-      "strengths": "중앙 관리 시스템을 통해 안전성 요건을 충족하지 못한 실험을 자동으로 차단할 수 있습니다.",
-      "limitations": "안전성 검증서 승인 절차로 인해 연구 속도 및 유연성이 제한될 가능성이 있습니다.",
-      "mode": "ai-assisted",
-      "model": "gemini-3.1-flash-lite",
-      "evidence": [
-        "오픈AI가 AI 모델의 추론 기능을 활용하는 모든 내부 연구에 사전 안전성 검증을 의무화했다.",
-        "중앙 관리 시스템인 '컨트롤 룸(Control Room)'을 통해 요건을 충족하지 못한 실험은 자동으로 차단한다."
-      ],
-      "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
-      "confidence": "검토 필요",
-      "voiceMood": "serious",
-      "voiceHook": "오픈AI가 추론 연구에 안전성 검증서를 의무화하고 컨트롤 룸을 통해 통제를 강화하겠다고 나섰어. 기술적 성과보다 안전을 우선순위에 두겠다는 의지가 엿보이는데, 이게 과연 실질적인 보안 강화로 이어질지 지켜볼 필요가 있겠네.",
-      "voiceTake": "성과를 내고도 6주간 실험을 멈췄다는 건 그만큼 내부적으로 통제 불가능한 변수를 경계하고 있다는 뜻이야. 시스템이 자동 차단 기능을 갖췄다지만, 결국 검증서의 기준을 누가 어떻게 설정하느냐가 이번 정책의 성패를 가를 핵심이 되겠지.",
-      "imageCheckedAt": "2026-12-23T06:36:15.912897+00:00",
-      "fingerprint": "5a1fc5e210d1acb43a9dece8"
-    },
-    {
-      "id": "feed-f690a509286c164f40872a",
-      "title": "엔비디아 AI 칩 밀수에 '폐기물 위장'까지...한국 서버 거래 의혹도",
-      "date": "2026-12-23",
+      "id": "feed-6dc306f9e1e3b0a187a442",
+      "title": "Z.ai, 루프 트랜스포머 'GLM-5.4' 가중치 공개...엔비디아도 가세",
+      "date": "2026-12-24",
       "topic": "반도체",
       "region": "한국",
       "sourceLabel": "AI타임스 (보도)",
       "sourceType": "secondary",
       "urls": [
-        "https://www.aitimes.com/news/articleView.html?idxno=218803"
+        "https://www.aitimes.com/news/articleView.html?idxno=218835"
       ],
-      "score": 62,
+      "score": 67,
       "majorLaunch": false,
       "imageUrl": "",
       "imageSource": "",
-      "summary": "미국의 대중국 반도체 수출 통제가 강화됨에 따라, 엔비디아 AI 서버를 전자 폐기물로 위장해 밀수하는 새로운 수법이 포착되었으며 한국 내 서버가 거래 대상으로 거론됨.",
-      "difference": "기존의 데이터센터 서버 탈취 방식에서 전자 폐기물 위장 방식으로 수법이 진화함.",
-      "why": "미국 당국의 단속과 엔비디아의 장비 추적 기술이 강화되면서 기존 방식의 위험성이 높아졌기 때문임.",
-      "usage": "미확인",
+      "summary": "Z.ai가 루프 트랜스포머 기술을 적용한 모델 GLM-5.4의 가중치를 허깅페이스에 공개했으며, 엔비디아 또한 유사한 연산 방식의 모델을 선보이며 경쟁에 합류했습니다.",
+      "difference": "기존 모델 대비 추론 능력 향상을 위해 동일한 신경망 레이어를 반복 실행하는 루프 트랜스포머 구조를 채택했습니다.",
+      "why": "매개변수 확대와 더불어 모델 내부의 연산 깊이를 늘리는 방식이 새로운 개발 트렌드로 부상하고 있기 때문입니다.",
+      "usage": "공개된 FP8 및 BF16 버전 가중치를 활용해 반복 연산 횟수 조절이 모델 추론 성능에 미치는 영향을 실증적으로 테스트해야 합니다.",
       "cost": "미확인",
       "performance": "미확인",
-      "strengths": "원문에 근거 없음",
-      "limitations": "한국 내 서버가 밀수 대상이라는 주장에 대한 구체적인 증거는 제시되지 않음.",
+      "strengths": "동일한 신경망 레이어를 반복 실행하여 추론 능력을 높이는 구조적 효율성을 확보했습니다.",
+      "limitations": "원문에 근거 없음",
       "mode": "ai-assisted",
       "model": "gemini-3.1-flash-lite",
       "evidence": [
-        "엔비디아의 고성능 AI 칩을 중국으로 밀수하기 위해 정상 작동하는 서버를 전자 폐기물로 위장하는 수법이 등장했다.",
-        "한국에 설치된 엔비디아 서버도 이 같은 밀수 거래 대상으로 거론됐다는 주장이 나왔다."
+        "동일한 신경망 레이어를 반복 실행해 추론 능력을 높이는 '루프 트랜스포머(Loop Transformer)' 기반의 플래그십 모델 'GLM-5.4' 가중치를 공개했다.",
+        "엔비디아도 반복 연산 횟수를 조절할 수 있는 소형 모델을 선보이는 등 매개변수 확대와 함께 내부 연산 깊이를 늘리는 모델 개발 경쟁이 본격화하고 있다."
       ],
       "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
       "confidence": "검토 필요",
-      "voiceMood": "skeptical",
-      "voiceHook": "미국이 눈을 부릅뜨고 감시하니까 이제는 아예 고철인 척 연기를 시작했다는 소식이 들려오네, 정말 기가 막히지 않니?",
-      "voiceTake": "단순히 수법이 교묘해졌다는 사실보다 한국 서버가 밀수 경로로 지목됐다는 의혹이 더 찜찜해. 실제 유출 경로가 존재하는지, 아니면 단순한 루머인지 데이터센터 보안 로그를 전수 조사해서 팩트부터 확실히 밝혀야 할 거야.",
-      "imageCheckedAt": "2026-12-23T06:36:15.912897+00:00",
-      "fingerprint": "963771c5cb299f53dc0c62b5"
+      "voiceMood": "curious",
+      "voiceHook": "덩치만 키우던 모델들이 이제는 생각의 깊이를 더하는 루프 구조에 눈을 돌리기 시작했나 봐, Z.ai가 공개한 GLM-5.4의 행보가 꽤 흥미로워.",
+      "voiceTake": "단순히 매개변수 숫자 놀음에서 벗어나 연산 깊이를 조절하는 방식으로 넘어가는 건 환영할 일이야. 다만 이 루프 구조가 실제 추론 효율에서 얼마나 유의미한 이득을 줄지는 직접 돌려보기 전까진 모르는 거니까 너무 성급하게 기대하진 마.",
+      "imageCheckedAt": "2026-12-24T06:23:13.440847+00:00",
+      "fingerprint": "4e07937ab33373531b606fff"
+    },
+    {
+      "id": "feed-7c825765ca7384c2b9af20",
+      "title": "Animating worlds",
+      "date": "2026-12-23",
+      "topic": "미정",
+      "region": "해외",
+      "sourceLabel": "OpenAI 공식 발표",
+      "sourceType": "primary",
+      "urls": [
+        "https://openai.com/index/animating-worlds"
+      ],
+      "score": 66,
+      "majorLaunch": false,
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
+      "imageSource": "공식 원문 대표 이미지",
+      "summary": "GPT-Ada 모델을 활용하여 예술가가 3D 툴과 코드를 통해 편집 가능한 애니메이션 세계를 생성하고 세부 사항을 수정하는 기술을 공개함.",
+      "difference": "미확인",
+      "why": "AI가 코드와 전문 3D 툴을 사용하여 조명, 카메라 움직임, 캐릭터 등 애니메이션 요소를 생성하고 예술가가 이를 독립적으로 편집할 수 있도록 지원하기 때문임.",
+      "usage": "예술가가 프롬프트를 통해 3D 환경과 캐릭터를 생성하고, 이후 수동 편집이나 추가 프롬프트를 통해 세부 사항을 지속적으로 수정하는 방식.",
+      "cost": "미확인",
+      "performance": "원문에서 확인 가능한 수치 없음",
+      "strengths": "장면의 조명, 카메라, 캐릭터 외형 등을 독립적으로 편집할 수 있어 창작 과정에서 유연한 수정과 실험이 가능함.",
+      "limitations": "현재 일부 기업과 연구 기관에 제한적으로 접근 권한이 제공되며, 일반 대중의 사용 범위는 명시되지 않음.",
+      "mode": "ai-assisted",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        "GPT‑Ada, a model that can write code and use professional 3D tools to create the characters, environments, and camera movements that make up an animat",
+        "Because artists can edit each of these elements independently, they can revisit their creative decisions throughout production, experiment with differ"
+      ],
+      "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
+      "confidence": "검토 필요",
+      "voiceMood": "curious",
+      "voiceHook": "AI가 3D 툴을 직접 다뤄서 애니메이션을 만든다니, 이게 정말 예술가의 손길을 대체할 수 있을지 궁금하네.",
+      "voiceTake": "단순 영상 생성을 넘어 3D 환경을 통째로 코드로 제어한다는 점은 흥미롭지만, 결국 예술가의 의도를 얼마나 정교하게 반영할지가 관건이겠지. 실무에서 기존 3D 파이프라인과 얼마나 매끄럽게 통합되는지 워크플로우 검증이 필요해 보여.",
+      "imageCheckedAt": "2026-12-24T06:23:13.440847+00:00",
+      "fingerprint": "5343dfdbde4ee83d778aa90b"
+    },
+    {
+      "id": "feed-6c5be4802a9f7756eec971",
+      "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+      "date": "2026-12-23",
+      "topic": "미정",
+      "region": "해외",
+      "sourceLabel": "GitHub Copilot",
+      "sourceType": "primary",
+      "urls": [
+        "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors"
+      ],
+      "score": 66,
+      "majorLaunch": false,
+      "imageUrl": "https://blog.github.com/changelog-social/improvements.jpg",
+      "imageSource": "공식 원문 대표 이미지",
+      "summary": "GitHub 시크릿 스캔 기능이 CrowdStrike와 GoDaddy 토큰 탐지를 지원하도록 업데이트되었습니다.",
+      "difference": "미확인",
+      "why": "리포지토리 내 보안 토큰 노출을 방지하여 보안 사고를 예방하기 위함입니다.",
+      "usage": "GitHub Secret Protection을 활성화하거나 푸시 보호 설정을 통해 사용할 수 있습니다.",
+      "cost": "공개 리포지토리는 무료이며, 조직 소유 리포지토리는 GitHub Secret Protection 구독이 필요합니다.",
+      "performance": "미확인",
+      "strengths": "CrowdStrike CID 및 Falcon 토큰, GoDaddy 개인 액세스 토큰 탐지 기능이 추가되었습니다.",
+      "limitations": "원문에 근거 없음",
+      "mode": "ai-assisted",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        "Secret scanning now alerts you when it detects CrowdStrike CIDs, CrowdStrike Falcon tokens, and GoDaddy personal access tokens in your repositories.",
+        "When push protection is enabled, it now blocks Buildkite, Cloudflare, Docker, Firebase, Flickr, GitLab, and Siemens secrets by default."
+      ],
+      "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
+      "confidence": "검토 필요",
+      "voiceMood": "serious",
+      "voiceHook": "GitHub이 보안 스캔 범위를 넓혔다는데, CrowdStrike와 GoDaddy 토큰까지 잡아낼 수 있게 됐어.",
+      "voiceTake": "단순히 탐지 목록을 늘리는 것만으로는 부족해. 실제 운영 환경에서 푸시 보호가 얼마나 누락 없이 작동하는지, 기존 파이프라인과의 호환성 테스트부터 꼼꼼히 챙겨보는 게 좋겠어.",
+      "imageCheckedAt": "2026-12-24T06:23:13.440847+00:00",
+      "fingerprint": "1c66c6bf5ab58885666c2dab"
     }
   ],
   "disclaimer": "원문 기반 정보 정리입니다. AI 보조 분석은 사실 검증을 대체하지 않으며 가격·성능·이전 기술과의 차이가 확인되지 않으면 미확인으로 표시합니다."
