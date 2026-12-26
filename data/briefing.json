@@ -1,18 +1,52 @@
 {
   "schema": "signal-desk-briefing-v1",
-  "generatedAt": "2026-12-25T07:03:14.810992+00:00",
-  "newsGeneratedAt": "2026-12-25T07:02:52.574029+00:00",
+  "generatedAt": "2026-12-26T06:10:05.028924+00:00",
+  "newsGeneratedAt": "2026-12-26T06:09:43.209843+00:00",
   "headline": "AI 변화 브리핑 · 최근 7일",
   "coverage": "최근 7일 중 중요 후보, 뉴스 수집 대상 범위 내에서만 작성",
   "mode": "ai-assisted",
   "aiAnalyzed": 8,
-  "aiCalls": 0,
+  "aiCalls": 2,
   "aiErrors": 0,
   "aiFailureCode": null,
-  "cacheHits": 8,
+  "cacheHits": 6,
   "modelConfigured": true,
   "storyCount": 8,
   "items": [
+    {
+      "id": "feed-47c6116e32c6db8637760d",
+      "title": "vLLM · v0.36.0",
+      "date": "2026-12-25",
+      "topic": "AI 인프라",
+      "region": "해외",
+      "sourceLabel": "GitHub · vLLM",
+      "sourceType": "primary",
+      "urls": [
+        "https://github.com/vllm-project/vllm/releases/tag/v0.36.0"
+      ],
+      "score": 76,
+      "majorLaunch": false,
+      "imageUrl": "",
+      "imageSource": "",
+      "summary": "vLLM v0.36.0 릴리스는 Qwen4 MoE, Amazon-FMR Ergo 등 신규 모델 지원과 NVIDIA Hopper 아키텍처 및 AMD ROCm 환경에서의 성능 최적화에 집중했습니다.",
+      "difference": "미확인",
+      "why": "다양한 하드웨어 가속기(NVIDIA, AMD, Intel XPU)에 대한 모델 호환성 확장과 추론 성능 향상을 위한 커널 최적화가 포함되었습니다.",
+      "usage": "실무 환경에서는 특정 모델(Qwen4, Amazon-FMR 등)의 배포 시 하드웨어별 최적화 커널이 적용되는지 벤치마크 테스트를 통해 실제 처리량 변화를 확인해야 합니다.",
+      "cost": "미확인",
+      "performance": "GLM-5.3-Flash 모델의 경우 Hopper 아키텍처에서 E2E 처리량이 11.8~12.0% 향상되었으며, 특정 샘플러는 약 3배 빨라졌습니다.",
+      "strengths": "폭넓은 하드웨어 지원(NVIDIA, AMD, Intel)과 FP8 KV 캐시 및 FlashAttention 4를 통한 추론 최적화가 강점입니다.",
+      "limitations": "원문에 근거 없음",
+      "mode": "ai-assisted",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        "Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes",
+        "GLM-5.3-Flash full specialized decode on Hopper (+11.8–12.0% E2E throughput, )"
+      ],
+      "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
+      "confidence": "검토 필요",
+      "imageCheckedAt": "2026-12-26T06:10:05.028924+00:00",
+      "fingerprint": "ac8abe5a7b0827c45418c7f4"
+    },
     {
       "id": "feed-a46483623ae7e39eecb4f0",
       "title": "AI 에이전트와 함께 한 2026년, D2 연말결산",
@@ -24,7 +58,7 @@
       "urls": [
         "https://d2.naver.com/news/8635019"
       ],
-      "score": 78,
+      "score": 73,
       "majorLaunch": false,
       "imageUrl": "",
       "imageSource": "",
@@ -47,7 +81,7 @@
       "voiceMood": "serious",
       "voiceHook": "2026년 한 해 동안 AI가 우리 곁에서 단순한 도구를 넘어 어떤 동료로 성장했는지, 그 현장의 기록을 꼼꼼히 뜯어봤어.",
       "voiceTake": "AI에게 일을 맡기는 건 좋은데, 결국 그 결과물을 검증하고 책임지는 건 사람의 몫이야. 기술이 화려해질수록 기본기와 평가 체계라는 튼튼한 안전장치가 없으면 사상누각일 뿐이라는 걸 잊지 마.",
-      "imageCheckedAt": "2026-12-25T07:03:14.810992+00:00",
+      "imageCheckedAt": "2026-12-26T06:10:05.028924+00:00",
       "fingerprint": "558e6c16470ab02b0eca4e1d"
     },
     {
@@ -61,7 +95,7 @@
       "urls": [
         "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains"
       ],
-      "score": 76,
+      "score": 71,
       "majorLaunch": false,
       "imageUrl": "https://blog.github.com/media/changelog/automations-cron-trigger-and-more-in-copilot-for-jetbrains/header.png",
       "imageSource": "공식 원문 대표 이미지",
@@ -98,7 +132,7 @@
       "urls": [
         "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
       ],
-      "score": 76,
+      "score": 71,
       "majorLaunch": false,
       "imageUrl": "",
       "imageSource": "",
@@ -121,8 +155,45 @@
       "voiceMood": "serious",
       "voiceHook": "이번 Claude Code 업데이트는 Windows 사용자를 위한 작은 배려가 담겨 있네. Git Bash에서 매번 묻던 귀찮은 과정이 조금은 줄어들 것 같으니, 실제 작업 흐름에서 얼마나 매끄러워졌는지 직접 테스트해 봐.",
       "voiceTake": "단순히 삭제 명령어를 자동화한 것에 불과하지만, 개발 도구에서 이런 사소한 인터럽트가 작업 효율을 얼마나 갉아먹는지 잘 알고 있다는 뜻이겠지. 다만, 자동화된 rm 명령어가 의도치 않은 경로를 건드릴 위험은 없는지 샌드박스 환경에서 먼저 검증해 보는 게 좋겠어.",
-      "imageCheckedAt": "2026-12-25T07:03:14.810992+00:00",
+      "imageCheckedAt": "2026-12-26T06:10:05.028924+00:00",
       "fingerprint": "e7bfeaecb4bd00abdf7bf77f"
+    },
+    {
+      "id": "feed-d4ab2454b53a1d55222e76",
+      "title": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월",
+      "date": "2026-12-26",
+      "topic": "에이전트",
+      "region": "한국",
+      "sourceLabel": "AI타임스 (보도)",
+      "sourceType": "secondary",
+      "urls": [
+        "https://www.aitimes.com/news/articleView.html?idxno=218878"
+      ],
+      "score": 67,
+      "majorLaunch": false,
+      "imageUrl": "",
+      "imageSource": "",
+      "summary": "마이크로소프트가 중앙 관리자 없이 자율적으로 협업하는 멀티 에이전트 개발 프레임워크 '아젠시(Agensh) 1.5'를 공개함.",
+      "difference": "단일 에이전트의 장시간 가동 방식 대비 16개 에이전트의 동시 병렬 작업 효율성을 강조함.",
+      "why": "에이전트 간의 자율적인 작업 분담과 협업 구조를 통해 동일한 총 가동 시간 내에서 성능 향상을 도모함.",
+      "usage": "실제 복잡한 소프트웨어 개발 프로젝트의 미완료 작업 할당 및 코드 작성 자동화에 활용 가능함.",
+      "cost": "미확인",
+      "performance": "단일 에이전트 96시간 작업 분량을 16개 에이전트가 6시간 만에 수행 가능하다고 주장함.",
+      "strengths": "중앙 관리자 없이 에이전트들이 스스로 작업을 분담하여 협업하는 구조를 갖춤.",
+      "limitations": "원문에 근거 없음",
+      "mode": "ai-assisted",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        "AI 코딩 에이전트 한 개를 96시간 가동하는 것보다 16개를 6시간씩 동시에 가동하는 것이 더 높은 성능을 낸다는 연구 결과가 나왔다.",
+        "아젠시는 별도의 중앙 관리자 없이 여러 에이전트가 자율적으로 작업을 분담하는 개발 프레임워크다."
+      ],
+      "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
+      "confidence": "검토 필요",
+      "voiceMood": "curious",
+      "voiceHook": "마이크로소프트가 선보인 '아젠시 1.5'가 정말 중앙 관리자 없이도 효율적인 협업을 해낼 수 있을지 궁금해지네. 16개의 에이전트가 어떻게 서로 소통하며 코드를 완성해 나가는 건지 그 내부 메커니즘을 자세히 뜯어볼 필요가 있겠어.",
+      "voiceTake": "단순히 에이전트 숫자를 늘리는 것보다 중요한 건 그들 사이의 유기적인 협업 방식이야. 중앙 통제 없이도 일관성 있는 코드를 산출할 수 있는지, 그 과정에서 발생하는 충돌을 어떻게 해결하는지가 이 기술의 진짜 가치를 결정할 거야.",
+      "imageCheckedAt": "2026-12-26T06:10:05.028924+00:00",
+      "fingerprint": "a7aae2f39331f7c7795b5a52"
     },
     {
       "id": "feed-fa3c8684c50bfb01e77e92",
@@ -135,7 +206,7 @@
       "urls": [
         "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
       ],
-      "score": 71,
+      "score": 66,
       "majorLaunch": false,
       "imageUrl": "",
       "imageSource": "",
@@ -157,7 +228,7 @@
       "voiceMood": "curious",
       "voiceHook": "이번 Codex 업데이트, CLI 제어권이 꽤 촘촘해졌던데 네 작업 흐름에 얼마나 도움이 될지 궁금하지 않아?",
       "voiceTake": "단순한 기능 추가보다는 샌드박스 권한이나 세션 관리 같은 내실 다지기에 집중한 모양이야. 이게 정말 개발 생산성을 높여줄지, 아니면 설정만 복잡해진 건지 직접 테스트해 볼 가치는 있겠네.",
-      "imageCheckedAt": "2026-12-25T07:03:14.810992+00:00",
+      "imageCheckedAt": "2026-12-26T06:10:05.028924+00:00",
       "fingerprint": "f8d3a7f150d20a30c55e88a6"
     },
     {
@@ -171,7 +242,7 @@
       "urls": [
         "https://openai.com/index/chatgpt-financial-services-updates"
       ],
-      "score": 71,
+      "score": 66,
       "majorLaunch": false,
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
       "imageSource": "공식 원문 대표 이미지",
@@ -208,7 +279,7 @@
       "urls": [
         "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
       ],
-      "score": 71,
+      "score": 66,
       "majorLaunch": false,
       "imageUrl": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
       "imageSource": "RSS 이미지",
@@ -233,80 +304,6 @@
       "voiceTake": "AI에게 보안을 맡기는 건 늘 불안한 법인데, 규칙과 추론을 섞었다는 이 방식이 정말로 공격자의 교묘한 수법을 다 걸러낼 수 있을까? 실제 배포 환경에서 성능이 입증되기 전까진 너무 낙관하진 말자고.",
       "imageCheckedAt": "2026-12-23T06:13:14.327400+00:00",
       "fingerprint": "81ece0f886fa5103bcec4636"
-    },
-    {
-      "id": "feed-905a2d31fe51174a1a21ee",
-      "title": "Ollama · v0.40.26",
-      "date": "2026-12-24",
-      "topic": "무료 도구",
-      "region": "해외",
-      "sourceLabel": "GitHub · Ollama",
-      "sourceType": "primary",
-      "urls": [
-        "https://github.com/ollama/ollama/releases/tag/v0.40.26"
-      ],
-      "score": 66,
-      "majorLaunch": false,
-      "imageUrl": "",
-      "imageSource": "",
-      "summary": "Ollama v0.40.26 버전은 도구 호출 안정성 향상, MLX 러너의 프롬프트 캐싱 최적화, 스트리밍 성능 개선 및 macOS 설치 오류 수정을 포함한 업데이트입니다.",
-      "difference": "이전 버전 대비 도구 호출의 신뢰성이 개선되었으며, Claude Code 사용 시 프롬프트 캐시 유지 방식이 변경되었습니다.",
-      "why": "Muse Glimmer 모델의 도구 호출 지원 강화와 OpenAI 호환 API의 스트리밍 효율을 높이기 위해 업데이트되었습니다.",
-      "usage": "실제 워크플로우에서 도구 호출 시 빈 인자가 전달될 때 발생하는 오류가 해결되었는지 로컬 환경에서 테스트해 보세요.",
-      "cost": "미확인",
-      "performance": "미확인",
-      "strengths": "도구 호출 안정성 확보 및 긴 응답 스트리밍 속도 개선, macOS 설치 스크립트 오류 해결.",
-      "limitations": "성능 수치나 구체적인 벤치마크 데이터는 원문에 근거 없음.",
-      "mode": "ai-assisted",
-      "model": "gemini-3.1-flash-lite",
-      "evidence": [
-        "More reliable tool calling with Muse Glimmer 1.0 and 1.5",
-        "Faster streaming of long responses through the OpenAI-compatible Responses API"
-      ],
-      "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
-      "confidence": "검토 필요",
-      "voiceMood": "serious",
-      "voiceHook": "Ollama가 v0.40.26으로 업데이트됐는데, 이번엔 도구 호출 안정성이랑 스트리밍 속도에 좀 신경을 쓴 모양이야.",
-      "voiceTake": "도구 호출 오류를 잡고 프롬프트 캐싱을 최적화한 건 실용적인 개선이지만, 정작 사용자 체감 성능을 증명할 수치는 어디에도 없네. 겉만 번지르르한 패치인지 아니면 정말로 쾌적해진 건지, 직접 돌려보지 않으면 알 수 없는 노릇이지.",
-      "imageCheckedAt": "2026-12-25T07:03:14.810992+00:00",
-      "fingerprint": "cc75cd16e77c95efc1eee103"
-    },
-    {
-      "id": "feed-c6c2f1211a0b04c4ef72c5",
-      "title": "오픈AI, 챗GPT·코덱스에 사운드 생성 AI 도입...게임·영상에 음향까지",
-      "date": "2026-12-25",
-      "topic": "모델 출시",
-      "region": "한국",
-      "sourceLabel": "AI타임스 (보도)",
-      "sourceType": "secondary",
-      "urls": [
-        "https://www.aitimes.com/news/articleView.html?idxno=218864"
-      ],
-      "score": 62,
-      "majorLaunch": false,
-      "imageUrl": "",
-      "imageSource": "",
-      "summary": "오픈AI가 챗GPT와 코덱스에 효과음, 배경음악, 음성 생성이 가능한 오디오 전용 모델을 통합했습니다.",
-      "difference": "미확인",
-      "why": "게임 및 애니메이션 제작 시 화면 움직임에 최적화된 사운드 생성 및 배치를 지원하기 위함입니다.",
-      "usage": "실제 게임 엔진이나 영상 편집 툴과 연동하여 텍스트 프롬프트로 생성된 오디오가 의도한 시각적 타이밍에 정확히 일치하는지 교차 검증이 필요합니다.",
-      "cost": "미확인",
-      "performance": "미확인",
-      "strengths": "텍스트를 오디오로 변환하도록 별도로 학습된 신규 모델을 기반으로 효과음과 환경음 생성이 가능합니다.",
-      "limitations": "원문에 근거 없음",
-      "mode": "ai-assisted",
-      "model": "gemini-3.1-flash-lite",
-      "evidence": [
-        "오픈AI가 '챗GPT'와 '코덱스'에 효과음과 배경음악, 음성 등을 생성하는 전용 AI 모델을 도입했다.",
-        "텍스트를 오디오로 변환하도록 별도로 학습한 신규 모델을 기반으로 한다."
-      ],
-      "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
-      "confidence": "검토 필요",
-      "voiceMood": "curious",
-      "voiceHook": "오픈AI가 이번엔 챗GPT와 코덱스에 사운드 생성 기능을 얹었다는데, 눈으로 보는 걸 넘어 귀까지 즐겁게 만들 셈인가 봐?",
-      "voiceTake": "화면 속 움직임에 맞춰 소리를 배치하는 기능이라니, 이게 단순히 효과음을 만드는 걸 넘어 실제 영상 제작 워크플로우를 얼마나 효율적으로 바꿀 수 있을지 궁금하네. 결국 모델이 얼마나 정교하게 상황을 이해하고 소리를 뽑아내느냐가 관건이겠지.",
-      "imageCheckedAt": "2026-12-25T07:03:14.810992+00:00",
-      "fingerprint": "2208db15200acdc9eeaaf6a2"
     }
   ],
   "disclaimer": "원문 기반 정보 정리입니다. AI 보조 분석은 사실 검증을 대체하지 않으며 가격·성능·이전 기술과의 차이가 확인되지 않으면 미확인으로 표시합니다."
