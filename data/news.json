@@ -1,8 +1,8 @@
 {
   "schema": "signal-desk-public-feed-v1",
-  "generatedAt": "2026-12-31T06:44:40.595954+00:00",
-  "successfulSources": 21,
-  "failedSources": 1,
+  "generatedAt": "2026-12-31T07:27:03.369016+00:00",
+  "successfulSources": 22,
+  "failedSources": 0,
   "sources": [
     {
       "source": "Codex 릴리스",
@@ -56,8 +56,8 @@
     },
     {
       "source": "Google DeepMind",
-      "ok": false,
-      "error": "not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "count": 1
     },
     {
       "source": "카카오테크",
@@ -142,11 +142,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-12-31T06:44:40.595954+00:00",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-a3fd55052cb09de42a64de",
@@ -174,11 +175,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-12-31T06:44:40.595954+00:00",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-9ab15b55d8bbd2bea1c756",
@@ -206,11 +208,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-12-31T06:44:40.595954+00:00",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-68d81e555390d132321914",
@@ -238,11 +241,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-12-31T06:44:40.595954+00:00",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-4c3425bcd9a09e7d8d7385",
@@ -270,11 +274,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-12-31T06:44:40.595954+00:00",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-1bb17313068070cd39a25a",
@@ -302,11 +307,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-12-31T06:44:40.595954+00:00",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-ff2d9868953f64a29a0d62",
@@ -405,6 +411,68 @@
       ]
     },
     {
+      "id": "feed-e0c9c3a8e209d25f9ed971",
+      "externalId": "arxiv:2612.48898",
+      "title": "PAMPA: Photos And Multilingual Polygon Annotations",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-12-30",
+      "summary": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from either captions of very high resolution imagery or land cover maps, limiting their vocabulary and geographic coverage. We introduce PAMPA, an open, multilingual release of 118M geolocated texts describing the Earth's surface. Its first component is a corpus of 99.9M sentences in 88 languages tied to 2.",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2612.48898"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "id": "feed-db998b43c1ca5149d11620",
+      "externalId": "arxiv:2612.48821",
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-12-30",
+      "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast pol",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2612.48821"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
       "id": "feed-d9ce604be8be11e230d714",
       "externalId": "https://www.aitimes.com/news/articleView.html?idxno=219000",
       "title": "가상도로 3만번 달린 자율주행 AI…KAIST 연구진, 엔비디아 국제대회 혁신상",
@@ -493,10 +561,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-31T06:44:40.595954+00:00",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-b00a690e19488929fe3f1c",
@@ -557,7 +626,39 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-31T06:44:40.595954+00:00",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
+      ],
+      "duplicateCount": 1
+    },
+    {
+      "id": "feed-9d4d83117b21fed61dbcf5",
+      "externalId": "arxiv:2612.48799",
+      "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-12-30",
+      "summary": "Generating coherent long-form audio-visual narratives requires preserving character and scene identities while maintaining the continuity of motion and sound across shots. This calls for training data annotations that connect local events across a narrative and a memory mechanism that retrieves useful context from an expanding, imperfect generation history. To this end, we construct CineLong-709K, a long-video dataset comprising 708,794 videos totaling approximately 20k hours, with individual se",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2612.48799"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
       ]
@@ -620,10 +721,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-31T06:44:40.595954+00:00",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-5752664cc0ce541a98f3d9",
@@ -651,10 +753,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-31T06:44:40.595954+00:00",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-54efa741928a08d7cd9944",
@@ -714,10 +817,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-31T06:44:40.595954+00:00",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-18993bce5c1f576a1bb854",
@@ -937,7 +1041,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-31T06:44:40.595954+00:00",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -1001,7 +1105,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-31T06:44:40.595954+00:00",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -1352,10 +1456,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-31T06:44:40.595954+00:00",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-9d218d3df1b282f3e7b862",
@@ -1415,7 +1520,39 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-31T06:44:40.595954+00:00",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
+      "relatedSources": [
+        "Hugging Face Daily Papers"
+      ],
+      "duplicateCount": 1
+    },
+    {
+      "id": "feed-77d9c99d11fa1aecbac914",
+      "externalId": "arxiv:2612.46857",
+      "title": "Soft-Matte Sky Purification for Low-Frequency Mottling in AI-Generated Images",
+      "topic": "연구·논문",
+      "region": "해외",
+      "date": "2026-12-29",
+      "summary": "AI-generated images can exhibit faint, non-periodic luminance blotches across large flat skies. Replacing the sky through a hard mask can leave adjacent sky pixels under different processing rules, creating a gray-blue canopy halo that global edge metrics miss. We present soft-matte sky purification (SMSP), a training-free post-processing method that fits a robust quadratic sky field, composites it through a continuous color-likelihood matte, recalls foliage-enclosed sky under chroma and vertica",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://arxiv.org/abs/2612.46857"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 3,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
       ]
@@ -1636,10 +1773,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-31T06:44:40.595954+00:00",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-09969416169d0c65f29995",
@@ -2054,7 +2192,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2026-12-31T06:44:40.595954+00:00",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -2214,7 +2352,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google DeepMind",
-      "sourceCheckedAt": "2026-12-30T07:22:08.558273+00:00",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
       "relatedSources": [
         "Google DeepMind"
       ],
@@ -2442,7 +2580,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-31T06:44:40.595954+00:00",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -2867,7 +3005,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · vLLM",
-      "sourceCheckedAt": "2026-12-31T06:44:40.595954+00:00",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
       "relatedSources": [
         "GitHub · vLLM"
       ],
@@ -3254,7 +3392,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2026-12-31T06:44:40.595954+00:00",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -3416,7 +3554,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "네이버 D2",
-      "sourceCheckedAt": "2026-12-31T06:44:40.595954+00:00",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
       "relatedSources": [
         "네이버 D2"
       ],
@@ -3479,7 +3617,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Ollama",
-      "sourceCheckedAt": "2026-12-31T06:44:40.595954+00:00",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
       "relatedSources": [
         "GitHub · Ollama"
       ],
@@ -3511,7 +3649,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · Claude Code",
-      "sourceCheckedAt": "2026-12-31T06:44:40.595954+00:00",
+      "sourceCheckedAt": "2026-12-31T07:27:03.369016+00:00",
       "relatedSources": [
         "GitHub · Claude Code"
       ],
@@ -16047,141 +16185,13 @@
         "Microsoft Research"
       ],
       "duplicateCount": 1
-    },
-    {
-      "id": "feed-93430afbf4836cd723baf3",
-      "externalId": "arxiv:2612.18270",
-      "title": "Continual Facial Deepfake Detection Using Relative Representations",
-      "topic": "연구·논문",
-      "region": "해외",
-      "date": "2026-12-11",
-      "summary": "Facial deepfake detection is increasingly challenged by the rapid emergence of new generative models, whose artifacts may differ substantially from those observed during training. While existing detectors often achieve strong closed-set performance, adapting them to new forgery domains can cause catastrophic forgetting. In this work, we formulate facial image deepfake detection as a dataset-incremental learning problem, where the binary task remains fixed but the fake distribution changes over t",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://arxiv.org/abs/2612.18270"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 3,
-      "pricing": "미정",
-      "status": "나중에 검토",
-      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-15T19:52:02.023021+00:00",
-      "relatedSources": [
-        "Hugging Face Daily Papers"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-9029e90f0ae5da96440490",
-      "externalId": "github:openai/codex:478976751",
-      "title": "Codex · 0.177.3",
-      "topic": "코딩 도구",
-      "region": "해외",
-      "date": "2026-12-11",
-      "summary": "## New Features - GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276) ## Bug Fixes - Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. (#67276) ## Changelog Full Changelog: https://github.com/openai/codex/compare/rust-v0.177.1...rust-v0.177.3",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://github.com/openai/codex/releases/tag/rust-v0.177.3"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 4,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "GitHub · Codex",
-      "sourceCheckedAt": "2026-12-12T14:54:18.248921+00:00",
-      "relatedSources": [
-        "GitHub · Codex"
-      ]
-    },
-    {
-      "id": "feed-8fe8160e374a8750c1cfce",
-      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=218334",
-      "title": "\"GPU 장애, AI한테 맡겨도 될까\"...베슬AI, 장애대응 벤치마크 공개",
-      "topic": "반도체",
-      "region": "한국",
-      "date": "2026-12-11",
-      "summary": "베슬AI(대표 안재만)는 AI 에이전트의 GPU 클러스터 장애대응 능력을 평가하는 벤치마크 'GC-벤치(GC-Bench)'를 공개했다고 11일 밝혔다.클러스터 내 동일한 'GPU 드라이버 시간 초과 오류' 경고 알림인 경우에도 드라이버 버그, GPU 카드 불량, 최근 승인된 변경 작업, 모니터링 시스템 자체의 오류 등으로 원인이 다양하고, 원인마다 대응책도 달라진다. GC-벤치는 이 같은 상황에서 에이전트가 실제 원인을 찾아내 권한 범위 내에서 조치를 취하며, 보고 내용에 대한 근거를 제시할 수 있는지를 평가하는 지표이다. 개별 G",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://www.aitimes.com/news/articleView.html?idxno=218334"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 2,
-      "pricing": "미정",
-      "status": "오늘 읽을 것",
-      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2026-12-11T15:51:37.399545+00:00",
-      "sourceType": "secondary",
-      "relatedSources": [
-        "AI타임스 (보도)"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-7ca95df875c0ffa18ab1a4",
-      "externalId": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-      "title": "Easing power grid congestion",
-      "topic": "미정",
-      "region": "해외",
-      "date": "2026-12-11",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion"
-      ],
-      "imageUrl": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
-      "importance": 3,
-      "reliability": 4,
-      "pricing": "미정",
-      "status": "나중에 검토",
-      "notes": "자동 수집 메타데이터. 공식 정보와 주장에 대한 독립 검증은 별도 필요.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Google DeepMind",
-      "sourceCheckedAt": "2026-12-18T05:57:13.982096+00:00",
-      "relatedSources": [
-        "Google DeepMind"
-      ],
-      "duplicateCount": 1
     }
   ],
   "quality": {
     "freshIntakeDays": 7,
     "archiveDays": 35,
     "nearDuplicateRule": "strict-title-and-number",
-    "incoming": 27,
+    "incoming": 28,
     "unique": 500,
     "previous": 500
   }

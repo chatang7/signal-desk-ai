@@ -1,15 +1,15 @@
 {
   "schema": "signal-desk-briefing-v1",
-  "generatedAt": "2026-12-31T06:45:01.156278+00:00",
-  "newsGeneratedAt": "2026-12-31T06:44:40.595954+00:00",
+  "generatedAt": "2026-12-31T07:27:25.903963+00:00",
+  "newsGeneratedAt": "2026-12-31T07:27:03.369016+00:00",
   "headline": "AI 변화 브리핑 · 최근 7일",
   "coverage": "최근 7일 중 중요 후보, 뉴스 수집 대상 범위 내에서만 작성",
   "mode": "ai-assisted",
   "aiAnalyzed": 8,
-  "aiCalls": 4,
+  "aiCalls": 0,
   "aiErrors": 0,
   "aiFailureCode": null,
-  "cacheHits": 4,
+  "cacheHits": 8,
   "modelConfigured": true,
   "storyCount": 8,
   "items": [
@@ -121,7 +121,7 @@
       "voiceMood": "skeptical",
       "voiceHook": "미국의 제재를 뚫고 매출 1조 위안을 넘겼다니, 화웨이가 꽤나 공격적인 성적표를 들고 나왔네?",
       "voiceTake": "매출 수치만 보면 화려해 보이지만, 제재 이전 수준을 완전히 회복했는지와 AI 인프라 투자가 실제 기술적 자립으로 이어질지는 좀 더 지켜봐야겠어. 말뿐인 성장세인지 실질적인 내실을 다진 건지, 다음 분기 보고서가 나오면 그때 다시 따져보자고.",
-      "imageCheckedAt": "2026-12-31T06:45:01.156278+00:00",
+      "imageCheckedAt": "2026-12-31T07:27:25.903963+00:00",
       "fingerprint": "88943e599da04002026aa577"
     },
     {
@@ -158,7 +158,7 @@
       "voiceMood": "skeptical",
       "voiceHook": "미국이 아무리 빗장을 걸어 잠가도 정작 현지에서는 규제가 딴 세상 이야기처럼 들리나 봐, 이 상황을 어떻게 봐야 할까?",
       "voiceTake": "수출 통제라는 거창한 이름표가 무색하게도, 밀수 기업이 버젓이 지방 정부의 지원까지 받으며 사업을 키우고 있다니 실효성 논란은 당연한 수순이지. 규제의 빈틈을 메우는 게 우선인지, 아니면 애초에 통제 자체가 불가능한 영역인지 냉정하게 따져볼 필요가 있어.",
-      "imageCheckedAt": "2026-12-31T06:45:01.156278+00:00",
+      "imageCheckedAt": "2026-12-31T07:27:25.903963+00:00",
       "fingerprint": "1aae936dc5f91ecd9d4dccef"
     },
     {
@@ -302,7 +302,7 @@
       ],
       "status": "AI 보조 분석 · 원문 대조 및 독립 검증 필요",
       "confidence": "검토 필요",
-      "imageCheckedAt": "2026-12-31T06:45:01.156278+00:00",
+      "imageCheckedAt": "2026-12-31T07:27:25.903963+00:00",
       "fingerprint": "ac8abe5a7b0827c45418c7f4",
       "voiceMood": "curious",
       "voiceHook": "이번 vLLM v0.36.0 업데이트, 지원하는 모델이랑 하드웨어 범위가 꽤 넓어졌는데 네 환경에서도 제대로 성능이 나올지 궁금하지 않아?",
