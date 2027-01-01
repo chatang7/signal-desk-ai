@@ -1,6 +1,6 @@
 {
   "schema": "signal-desk-public-feed-v1",
-  "generatedAt": "2027-01-01T07:10:45.566442+00:00",
+  "generatedAt": "2027-01-01T07:41:58.055173+00:00",
   "successfulSources": 20,
   "failedSources": 2,
   "sources": [
@@ -142,11 +142,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-e6978ba961e7c06690da6a",
@@ -174,11 +175,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-c6f5f7ad981f184814cf0c",
@@ -206,11 +208,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-c343703493a7f9dcf81599",
@@ -245,6 +248,38 @@
       ]
     },
     {
+      "id": "feed-bb29bfff13785b43f3d8b1",
+      "externalId": "https://www.aitimes.com/news/articleView.html?idxno=219097",
+      "title": "[신년사] 허양호 베스핀글로벌 대표 \"AI 성과 증명의 해...실행형 AX 파트너로\"",
+      "topic": "미정",
+      "region": "한국",
+      "date": "2027-01-01",
+      "summary": "베스핀글로벌(대표 허양호)이 2027년 AI 투자를 기업의 실질적인 성과로 연결하는 데 집중한다. 기업별 AX 전략 수립부터 에이전트 구축, 운영 및 보안까지 지원하는 실행형 AX 파트너로 도약한다는 계획이다.허양호 베스핀글로벌 대표는 1일 신년사를 통해 지난해 AI 시장의 관심이 '얼마나 도입했는가'에서 '무엇을 바꿨는가'로 옮겨갔다고 진단했다.생성 AI가 직접 업무를 수행하는 에이전트로 발전하면서 기업의 AI 도입도 개념검증(PoC)을 넘어 전사적인 활용 단계에 접어들었다는 설명이다. 이에 따라 클라우드 관리 서비스(MSP) 기",
+      "difference": "",
+      "why": "",
+      "usage": "",
+      "cost": "",
+      "performance": "",
+      "urls": [
+        "https://www.aitimes.com/news/articleView.html?idxno=219097"
+      ],
+      "imageUrl": "",
+      "importance": 3,
+      "reliability": 2,
+      "pricing": "미정",
+      "status": "오늘 읽을 것",
+      "notes": "언론 보도 원문. 사실 및 수치의 공식 1차 출처 확인 필요.",
+      "selected": false,
+      "groupKey": "",
+      "importedFrom": "public-api",
+      "sourceLabel": "AI타임스 (보도)",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
+      "sourceType": "secondary",
+      "relatedSources": [
+        "AI타임스 (보도)"
+      ]
+    },
+    {
       "id": "feed-41c3766f55ee9110d2f181",
       "externalId": "https://www.aitimes.com/news/articleView.html?idxno=219087",
       "title": "MS, GPT-6 사이버에 육박하는 보안 모델 출시...추론 비용 9분의 1",
@@ -270,11 +305,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-09fdb06be14a1f06b486b9",
@@ -302,11 +338,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-fc9d5511a676d888e549fe",
@@ -367,10 +404,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · llama.cpp",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "relatedSources": [
         "GitHub · llama.cpp"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-a3fd55052cb09de42a64de",
@@ -497,10 +535,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-4c3425bcd9a09e7d8d7385",
@@ -815,10 +854,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-b3ebd4f6141f45de6ecd16",
@@ -974,10 +1014,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-8ce8b8c44bb8f3946c5d0f",
@@ -1005,10 +1046,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-791187756be8a40dcf95a5",
@@ -1068,10 +1110,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-5f05044cf5ee8d5d883446",
@@ -1227,10 +1270,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-48d43978c26ced6b6dfafc",
@@ -1258,10 +1302,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-464ea16c9b7bb742870610",
@@ -1289,10 +1334,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-18993bce5c1f576a1bb854",
@@ -1385,10 +1431,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-01d9e2eecb993c874a2207",
@@ -1543,7 +1590,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -1607,7 +1654,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -1958,10 +2005,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-9e05f453691e1f60b9a1d2",
@@ -2148,10 +2196,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-51f441babd77d428989aa0",
@@ -2273,10 +2322,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-10a1acd0c970447e52ed18",
@@ -2787,7 +2837,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -2819,10 +2869,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-02c9598360c5b7c5f42721",
@@ -2978,7 +3029,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google DeepMind",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "relatedSources": [
         "Google DeepMind"
       ],
@@ -3206,7 +3257,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
@@ -3631,7 +3682,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub · vLLM",
-      "sourceCheckedAt": "2027-01-01T07:10:45.566442+00:00",
+      "sourceCheckedAt": "2027-01-01T07:41:58.055173+00:00",
       "relatedSources": [
         "GitHub · vLLM"
       ],
@@ -16132,38 +16183,6 @@
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ],
-      "duplicateCount": 1
-    },
-    {
-      "id": "feed-b49fbfcfcd8a626e30dfea",
-      "externalId": "arxiv:2607.27955",
-      "title": "SciSchema.org: A Multidisciplinary Collection of Schemas for Structured Scientific Process Descriptions",
-      "topic": "연구·논문",
-      "region": "해외",
-      "date": "2026-12-12",
-      "summary": "Scientific processes are often described in heterogeneous article discourse, with details needed for comparison, reproducibility, reuse, and automation dispersed across prose, tables, figures, protocols, and supplementary files. We present SciSchema.org, a multidisciplinary collection of 16 expert-annotated schemas spanning Biology & Biotechnology, Materials & Chemistry, Imaging & Measurement, Physics, and Psychology. Each schema defines reusable fields for describing process instances, includin",
-      "difference": "",
-      "why": "",
-      "usage": "",
-      "cost": "",
-      "performance": "",
-      "urls": [
-        "https://arxiv.org/abs/2607.27955"
-      ],
-      "imageUrl": "",
-      "importance": 3,
-      "reliability": 3,
-      "pricing": "미정",
-      "status": "나중에 검토",
-      "notes": "학술 초록/논문 메타데이터입니다. 동료평가·재현 검증은 미확인.",
-      "selected": false,
-      "groupKey": "",
-      "importedFrom": "public-api",
-      "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2026-12-15T19:52:02.023021+00:00",
-      "relatedSources": [
-        "Hugging Face Daily Papers"
       ],
       "duplicateCount": 1
     }
