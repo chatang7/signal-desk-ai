@@ -1,15 +1,15 @@
 {
   "schema": "signal-desk-briefing-v1",
-  "generatedAt": "2027-01-02T06:42:26.308014+00:00",
-  "newsGeneratedAt": "2027-01-02T06:42:04.100586+00:00",
+  "generatedAt": "2027-01-02T07:14:45.580839+00:00",
+  "newsGeneratedAt": "2027-01-02T07:14:24.139745+00:00",
   "headline": "AI 변화 브리핑 · 최근 7일",
   "coverage": "최근 7일 중 중요 후보, 뉴스 수집 대상 범위 내에서만 작성",
   "mode": "ai-assisted",
   "aiAnalyzed": 8,
-  "aiCalls": 4,
+  "aiCalls": 0,
   "aiErrors": 0,
   "aiFailureCode": null,
-  "cacheHits": 4,
+  "cacheHits": 8,
   "modelConfigured": true,
   "storyCount": 8,
   "items": [
@@ -47,7 +47,7 @@
       "voiceMood": "curious",
       "voiceHook": "LG전자가 이번엔 자동차를 AI 중심으로 완전히 뜯어고치겠다고 나섰는데, 과연 그들이 말하는 AIDV가 실제 도로 위에서 얼마나 똑똑하게 움직일지 궁금해지네.",
       "voiceTake": "단순 부품 공급업체에서 플랫폼 사업자로 체질 개선을 시도하는 건 좋지만, 엔비디아나 구글 같은 거대 기업들과의 협업 속에서 LG만의 독자적인 기술적 해자가 무엇인지 증명하는 게 관건이야. 파트너십의 화려함보다 실질적인 통합 제어의 안정성을 먼저 보여줬으면 좋겠어.",
-      "imageCheckedAt": "2027-01-02T06:42:26.308014+00:00",
+      "imageCheckedAt": "2027-01-02T07:14:45.580839+00:00",
       "fingerprint": "a6ca38750703422469417eaf"
     },
     {
@@ -121,7 +121,7 @@
       "voiceMood": "skeptical",
       "voiceHook": "마이크로소프트가 또 보안 모델을 들고 나왔는데, 비용을 9분의 1로 줄였다니 솔직히 좀 의심스럽지 않아?",
       "voiceTake": "비용 절감은 환영할 일이지만, 내부 평가 결과만으로 성능을 단정 짓기엔 이르지. 실제 공격 환경에서 얼마나 견고하게 버텨줄지, 그 실체부터 차근차근 뜯어볼 필요가 있어.",
-      "imageCheckedAt": "2027-01-02T06:42:26.308014+00:00",
+      "imageCheckedAt": "2027-01-02T07:14:45.580839+00:00",
       "fingerprint": "0044af5978f2414403a8e826"
     },
     {
@@ -158,7 +158,7 @@
       "voiceMood": "curious",
       "voiceHook": "llama.cpp가 v1.3.0으로 올라왔는데, 이번엔 지원하는 모델 라인업이랑 캐싱 방식이 꽤 흥미롭게 바뀌었네?",
       "voiceTake": "단순히 모델만 늘린 게 아니라 MoE 캐싱이나 서버 API 같은 실무적인 인프라를 건드린 게 눈에 띄어. 이게 실제 워크로드에서 얼마나 유의미한 효율을 낼지는 직접 돌려봐야 알겠지?",
-      "imageCheckedAt": "2027-01-02T06:42:26.308014+00:00",
+      "imageCheckedAt": "2027-01-02T07:14:45.580839+00:00",
       "fingerprint": "e4ce6823e38efcafb3f51b84"
     },
     {

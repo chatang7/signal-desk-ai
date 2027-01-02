@@ -1,6 +1,6 @@
 {
   "schema": "signal-desk-public-feed-v1",
-  "generatedAt": "2027-01-02T06:42:04.100586+00:00",
+  "generatedAt": "2027-01-02T07:14:24.139745+00:00",
   "successfulSources": 22,
   "failedSources": 0,
   "sources": [
@@ -142,11 +142,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2027-01-02T06:42:04.100586+00:00",
+      "sourceCheckedAt": "2027-01-02T07:14:24.139745+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-5863e96b85455e5365aef5",
@@ -174,11 +175,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2027-01-02T06:42:04.100586+00:00",
+      "sourceCheckedAt": "2027-01-02T07:14:24.139745+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-28d1fed16d5890fa7c80be",
@@ -206,11 +208,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2027-01-02T06:42:04.100586+00:00",
+      "sourceCheckedAt": "2027-01-02T07:14:24.139745+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-275f2e363b3e5498b2864a",
@@ -238,11 +241,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2027-01-02T06:42:04.100586+00:00",
+      "sourceCheckedAt": "2027-01-02T07:14:24.139745+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-ec008d72caa6004a886717",
@@ -336,11 +340,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2027-01-02T06:42:04.100586+00:00",
+      "sourceCheckedAt": "2027-01-02T07:14:24.139745+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-c6f5f7ad981f184814cf0c",
@@ -465,11 +470,12 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "AI타임스 (보도)",
-      "sourceCheckedAt": "2027-01-02T06:42:04.100586+00:00",
+      "sourceCheckedAt": "2027-01-02T07:14:24.139745+00:00",
       "sourceType": "secondary",
       "relatedSources": [
         "AI타임스 (보도)"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-41c3766f55ee9110d2f181",
@@ -596,10 +602,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2027-01-02T06:42:04.100586+00:00",
+      "sourceCheckedAt": "2027-01-02T07:14:24.139745+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-d6fe2034235b4ee3d4e8be",
@@ -659,10 +666,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2027-01-02T06:42:04.100586+00:00",
+      "sourceCheckedAt": "2027-01-02T07:14:24.139745+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-bd9980bea6647d2dc4f8e8",
@@ -690,7 +698,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face 블로그",
-      "sourceCheckedAt": "2027-01-02T06:42:04.100586+00:00",
+      "sourceCheckedAt": "2027-01-02T07:14:24.139745+00:00",
       "relatedSources": [
         "Hugging Face 블로그"
       ],
@@ -755,10 +763,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2027-01-02T06:42:04.100586+00:00",
+      "sourceCheckedAt": "2027-01-02T07:14:24.139745+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-9ab15b55d8bbd2bea1c756",
@@ -819,10 +828,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2027-01-02T06:42:04.100586+00:00",
+      "sourceCheckedAt": "2027-01-02T07:14:24.139745+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-68d81e555390d132321914",
@@ -1014,10 +1024,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2027-01-02T06:42:04.100586+00:00",
+      "sourceCheckedAt": "2027-01-02T07:14:24.139745+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-f4dd0a62466fdfd47c4e19",
@@ -1108,10 +1119,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2027-01-02T06:42:04.100586+00:00",
+      "sourceCheckedAt": "2027-01-02T07:14:24.139745+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-e0c9c3a8e209d25f9ed971",
@@ -1264,10 +1276,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2027-01-02T06:42:04.100586+00:00",
+      "sourceCheckedAt": "2027-01-02T07:14:24.139745+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-b3ebd4f6141f45de6ecd16",
@@ -1775,10 +1788,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2027-01-02T06:42:04.100586+00:00",
+      "sourceCheckedAt": "2027-01-02T07:14:24.139745+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-2190190cf982ee992ed6a3",
@@ -1806,10 +1820,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2027-01-02T06:42:04.100586+00:00",
+      "sourceCheckedAt": "2027-01-02T07:14:24.139745+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-1fac963831b95fa3750c16",
@@ -1837,10 +1852,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2027-01-02T06:42:04.100586+00:00",
+      "sourceCheckedAt": "2027-01-02T07:14:24.139745+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-18993bce5c1f576a1bb854",
@@ -1933,10 +1949,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2027-01-02T06:42:04.100586+00:00",
+      "sourceCheckedAt": "2027-01-02T07:14:24.139745+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-0675498ee324c47caa1031",
@@ -2123,7 +2140,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2027-01-02T06:42:04.100586+00:00",
+      "sourceCheckedAt": "2027-01-02T07:14:24.139745+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -2187,7 +2204,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2027-01-02T06:42:04.100586+00:00",
+      "sourceCheckedAt": "2027-01-02T07:14:24.139745+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -2634,10 +2651,11 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Hugging Face Daily Papers",
-      "sourceCheckedAt": "2027-01-02T06:42:04.100586+00:00",
+      "sourceCheckedAt": "2027-01-02T07:14:24.139745+00:00",
       "relatedSources": [
         "Hugging Face Daily Papers"
-      ]
+      ],
+      "duplicateCount": 1
     },
     {
       "id": "feed-7c1bac5e037fa8156ab03b",
@@ -3401,7 +3419,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google AI 블로그",
-      "sourceCheckedAt": "2027-01-02T06:42:04.100586+00:00",
+      "sourceCheckedAt": "2027-01-02T07:14:24.139745+00:00",
       "relatedSources": [
         "Google AI 블로그"
       ],
@@ -3593,7 +3611,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "Google DeepMind",
-      "sourceCheckedAt": "2027-01-02T06:42:04.100586+00:00",
+      "sourceCheckedAt": "2027-01-02T07:14:24.139745+00:00",
       "relatedSources": [
         "Google DeepMind"
       ],
@@ -3821,7 +3839,7 @@
       "groupKey": "",
       "importedFrom": "public-api",
       "sourceLabel": "GitHub Copilot",
-      "sourceCheckedAt": "2027-01-02T06:42:04.100586+00:00",
+      "sourceCheckedAt": "2027-01-02T07:14:24.139745+00:00",
       "relatedSources": [
         "GitHub Copilot"
       ],
